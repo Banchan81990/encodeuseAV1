@@ -33,7 +33,7 @@ En recherche automatique, les extraits durent 12 s par défaut. Leur nombre dép
 
 ## 2. Maintenance et vérification
 
-Vérifier la syntaxe PowerShell après une modification du script. Choisir ensuite les essais correspondant au comportement modifié. Les tests de cette révision se trouvent dans [la suite NVENC/VMAF](./Encodeuse.NvencVmaf.Tests.ps1) et [la suite rapports et purges](./Encodeuse.ReportPurge.Tests.ps1).
+Vérifier la syntaxe PowerShell après une modification du script. Choisir ensuite les essais correspondant au comportement modifié. Les tests de cette révision se trouvent dans [la suite NVENC/VMAF](https://github.com/Banchan81990/encodeuseAV1/blob/ea22be362a31694409304054cc0d3241e0de59d0/Encodeuse.NvencVmaf.Tests.ps1) et [la suite rapports et purges](https://github.com/Banchan81990/encodeuseAV1/blob/ea22be362a31694409304054cc0d3241e0de59d0/Encodeuse.ReportPurge.Tests.ps1).
 
 | Suite | Ce qu’elle vérifie |
 |---|---|

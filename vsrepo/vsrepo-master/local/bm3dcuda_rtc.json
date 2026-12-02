@@ -1,0 +1,266 @@
+{
+	"name": "BM3DCUDA RTC",
+	"type": "VSPlugin",
+	"category": "Denoising",
+	"description": "BM3D denoising filter for VapourSynth, implemented in CUDA. The RTC version compiles GPU code at runtime, which might run faster at the cost of a slight overhead.",
+	"github": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA",
+	"identifier": "com.wolframrhodium.bm3dcuda_rtc",
+	"namespace": "bm3dcuda_rtc",
+	"device": [
+		"cuda"
+	],
+	"ignore": [
+		"R2.2",
+		"R2.3"
+	],
+	"releases": [
+		{
+			"version": "R2.15",
+			"published": "2025-08-23T01:25:50Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.15/VapourSynth-BM3DCUDA_RTC-R2.15.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.15/bm3dcuda_rtc.dll",
+						"7bf2a70856306d7d2a4cf610e55cb6ba159e35d06cb660573a50721a14fa9827"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.14",
+			"published": "2023-11-11T07:13:42Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.14/VapourSynth-BM3DCUDA_RTC-R2.14.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.14/bm3dcuda_rtc.dll",
+						"3dfb019eec57e2724ebbc5197f722fc7a4d10032bcc4bcfb1fdcb90abb9de28d"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.13",
+			"published": "2023-10-25T23:26:57Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.13/VapourSynth-BM3DCUDA_RTC-R2.13.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.13/bm3dcuda_rtc.dll",
+						"0978e544207201fdf52b64fb839a37a81f914d8b622672a27f3597110fb8d0a1"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.12-cuda118",
+			"published": "2023-01-21T03:46:42Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.12-cuda118/VapourSynth-BM3DCUDA_RTC-R2.12-cuda118.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.12-cuda118/bm3dcuda_rtc.dll",
+						"a4fda844762967d4c0e07eed66b7899e0db4b925c23dad7f8b5c29a711bf489f"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.12",
+			"published": "2022-12-13T11:40:00Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.12/VapourSynth-BM3DCUDA_RTC-R2.12.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.12/bm3dcuda_rtc.dll",
+						"d66f420b8e5658aa42ed09e9f50bba03a568d9aa621cb8ff8e2098c5c9539e9d"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.11",
+			"published": "2022-10-04T01:59:28Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.11/VapourSynth-BM3DCUDA_RTC-R2.11.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.11/bm3dcuda_rtc.dll",
+						"186e6746ee1f41ce7401652ba3c564da183ad5007fbbd181dc24c0ac41f7b5ab"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.10",
+			"published": "2022-07-15T05:53:57Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.10/VapourSynth-BM3DCUDA_RTC-R2.10.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.10/bm3dcuda_rtc.dll",
+						"c4bac9193882ee56d712c79198bc6ebcbeaefaeea55202c8f12bcc39de7543bc"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.9",
+			"published": "2022-07-12T14:00:04Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.9/VapourSynth-BM3DCUDA_RTC-R2.9.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.9/bm3dcuda_rtc.dll",
+						"a8a861b1edd514963940612d2f287979f8d826d956b4aa0ef5647408584f56fb"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.8",
+			"published": "2022-06-17T09:48:52Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.8/VapourSynth-BM3DCUDA_RTC-R2.8.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-R2.8/bm3dcuda_rtc.dll",
+						"77841074f5592a20fbc7dda063d0a46f1b9f724c46c7a8e46fbdf4567ba781f2"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.7",
+			"published": "2022-04-10T09:20:57Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.7/VapourSynth-BM3DCUDA_RTC-r2.7.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.7/bm3dcuda_rtc.dll",
+						"3d708e167f022903da4d64c183424cda3ebbeb54b7374964d6fca4c74f8a76a1"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.6",
+			"published": "2022-01-16T05:46:44Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.6/VapourSynth-BM3DCUDA_RTC-r2.6.7z",
+				"files": {
+					"bm3dcuda_rtc.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.6/bm3dcuda_rtc.dll",
+						"b7b65e986554dcfef9b791686e09c44c4cdfbb01bf96cfdbfe0875f2f6a9061d"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.5",
+			"published": "2021-10-17T03:37:31Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.5/VapourSynth-BM3DCUDA_RTC-r2.5.7z",
+				"files": {
+					"BM3DCUDA_RTC.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.5/BM3DCUDA_RTC.dll",
+						"be6db576f72b496d08d76200ba2e3fed390f00547e9068043fe4e70eb7e87fc2"
+					],
+					"nvrtc-builtins64_114.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.5/nvrtc-builtins64_114.dll",
+						"d57dfce80f18062ad32c23835c8083dc1efb5e1aaa578af8d737d30fcaba67e6"
+					],
+					"nvrtc64_112_0.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.5/nvrtc64_112_0.dll",
+						"de0670417fe30f136f4d92edff6d955e7223cfb3efee1e0a33e24e54e956e46f"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.4",
+			"published": "2021-08-07T15:36:03Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.4/VapourSynth-BM3DCUDA_RTC-r2.4.7z",
+				"files": {
+					"BM3DCUDA_RTC.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.4/BM3DCUDA_RTC.dll",
+						"bc4af97c9dd75f1c17196e05ec7b253d8e754753dc9b4c4cb03562936118be27"
+					],
+					"nvrtc-builtins64_114.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.4/nvrtc-builtins64_114.dll",
+						"a6ea9924faaabbdd8013192813aa11881e897dd227ed38baf97d10761bbc2388"
+					],
+					"nvrtc64_112_0.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.4/nvrtc64_112_0.dll",
+						"bcfd27cfa26ba3b7a6cd134be6743214b60f4a68f6b0fca0c6850dfb55679d6d"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2.1",
+			"published": "2021-07-01T10:36:23Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2.1/VapourSynth-BM3DCUDA_RTC-r2.1.rar",
+				"files": {
+					"BM3DCUDA_RTC.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.1/BM3DCUDA_RTC.dll",
+						"d1b8b402e2b3a1b55737de77e887f22c1c4b3a652dca039bd8340feb72e2b477"
+					],
+					"nvrtc-builtins64_114.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.1/nvrtc-builtins64_114.dll",
+						"a6ea9924faaabbdd8013192813aa11881e897dd227ed38baf97d10761bbc2388"
+					],
+					"nvrtc64_112_0.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2.1/nvrtc64_112_0.dll",
+						"bcfd27cfa26ba3b7a6cd134be6743214b60f4a68f6b0fca0c6850dfb55679d6d"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2",
+			"published": "2021-06-11T16:16:49Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R2/VapourSynth-BM3DCUDA_RTC-r2.rar",
+				"files": {
+					"BM3DCUDA_RTC.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2/BM3DCUDA_RTC.dll",
+						"977d706c950d6ff59efe1d4aa6fdd18a74ae348db7560dbbb0af959ce1f3d39c"
+					],
+					"nvrtc-builtins64_113.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2/nvrtc-builtins64_113.dll",
+						"a0c62643f330a1a8b320e711c3042c3942eb83302e6f8824e3aaf3b66a088955"
+					],
+					"nvrtc64_112_0.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r2/nvrtc64_112_0.dll",
+						"d0289c110cc59b792ada75d6b89f0f83df8c78292e763b0a6c4c51ea3f3b98cb"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1",
+			"published": "2021-06-01T12:36:38Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-BM3DCUDA/releases/download/R1/VapourSynth-BM3DCUDA_RTC-r1.rar",
+				"files": {
+					"BM3DCUDA_RTC.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r1/BM3DCUDA_RTC.dll",
+						"bd11fbb72ec393b1ed555b18f31eddf8d76ef70ca630463ff1ef5eac0af0ab06"
+					],
+					"nvrtc-builtins64_113.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r1/nvrtc-builtins64_113.dll",
+						"a0c62643f330a1a8b320e711c3042c3942eb83302e6f8824e3aaf3b66a088955"
+					],
+					"nvrtc64_112_0.dll": [
+						"VapourSynth-BM3DCUDA_RTC-r1/nvrtc64_112_0.dll",
+						"d0289c110cc59b792ada75d6b89f0f83df8c78292e763b0a6c4c51ea3f3b98cb"
+					]
+				}
+			}
+		}
+	]
+}

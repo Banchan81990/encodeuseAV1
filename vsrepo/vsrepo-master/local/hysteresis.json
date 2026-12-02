@@ -1,0 +1,222 @@
+{
+	"name": "Hysteresis",
+	"type": "VSPlugin",
+	"category": "Other",
+	"description": "Hysteresis filter as a VapourSynth plugin, with the same API as misc.Hysteresis() from vs-miscfilters-obsolete",
+	"github": "https://github.com/sgt0/vapoursynth-hysteresis",
+	"pypiname": "vapoursynth-hysteresis",
+	"identifier": "sgt.hysteresis",
+	"namespace": "hysteresis",
+	"releases": [
+		{
+			"version": "v1.1.3",
+			"published": "2026-04-12T20:43:50Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.1.3/hysteresis-x86_64-pc-windows-gnu-x86-64.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"aca53135e9357402c1c69383d33ad3a313d3c5c5c84d8187f503afdb8c5c18c6"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.1.2",
+			"published": "2026-04-10T16:47:43Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.1.2/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"228977e182599f5704eac9f3012e96f1bcfc55a0534774774997549bcd03bb90"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.1.1",
+			"published": "2026-04-10T04:46:40Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.1.1/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"d8e3b2fa1a0c082e84943102faaee39824b6973b306297adab7430f40bb60077"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.1.0",
+			"published": "2026-04-10T04:14:35Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.1.0/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"0bb3e608c655cac3764f03b7ecd9cd6912900844d425e5872a224e33532c156a"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.7",
+			"published": "2026-03-02T22:15:48Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.7/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"5a657010647c56d3d7d64bf2f362481bd32aa24d72f93475a91f2df9cd415870"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.6",
+			"published": "2025-09-09T21:41:34Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.6/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"d44b01a94980d7d6e5ae1f6d8640812bb6ac2ae13067098bdaa39a4b5aefee83"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/sgt.hysteresis/v1.0.6/linux-glibc-x86_64/2026-01-18T16.40.59%2B00.00Z/Hysteresis-v1.0.6-linux-glibc-x86_64.zip",
+				"files": {
+					"libhysteresis.so": [
+						"libhysteresis.so",
+						"014a28aa5c8dcb521b4e80c549ad4cdc55d044ee09afb144d85b2b9a61dbd33c"
+					]
+				}
+			},
+			"linux-glibc-x86_64-v3": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/sgt.hysteresis/v1.0.6/linux-glibc-x86_64-v3/2026-01-18T16.40.54%2B00.00Z/Hysteresis-v1.0.6-linux-glibc-x86_64-v3.zip",
+				"files": {
+					"libhysteresis.so": [
+						"libhysteresis.so",
+						"9e20a6235617bca9e92042dd17cb0a43a8f75a9ab98e537367cee5a452d340fb"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/sgt.hysteresis/v1.0.6/darwin-x86_64/2026-01-18T16.41.21%2B00.00Z/Hysteresis-v1.0.6-darwin-x86_64.zip",
+				"files": {
+					"libhysteresis.dylib": [
+						"libhysteresis.dylib",
+						"d9655739bdb2221e2bfc903a83b043409996ce968221918b62b5234aa3ee75b9"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/sgt.hysteresis/v1.0.6/darwin-aarch64/2026-01-18T16.40.57%2B00.00Z/Hysteresis-v1.0.6-darwin-aarch64.zip",
+				"files": {
+					"libhysteresis.dylib": [
+						"libhysteresis.dylib",
+						"1e30f69adbfd6edb097e0f5e7c376d35ac98f9b047a1c478c4cc908dba5b19f1"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.5",
+			"published": "2025-03-27T16:08:50Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.5/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"0734cdf0adab09b4ecccec1fe4e0ec33a7b6d43bae884e438f3908457449ee62"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.4",
+			"published": "2025-02-04T17:02:33Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.4/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"ae1274cda827650e3590e12fc611305b00142607a56be991d4629321f621eaeb"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.3",
+			"published": "2025-01-14T21:03:17Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.3/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"6342d2b429872aa0974928297107ab85f0acae9346407db13a7385e99d319755"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.2",
+			"published": "2024-12-28T22:49:18Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.2/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"f93cabd89ff5ec802df9238792f7fa62aaa8ae47914d97b6b02cf5457fd1d3c1"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.1",
+			"published": "2024-09-22T16:31:00Z",
+			"darwin-x86_64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.1/hysteresis-x86_64-apple-darwin.zip",
+				"files": {
+					"libhysteresis.dylib": [
+						"libhysteresis.dylib",
+						"3954edb4f2b16ad8d8a4e84e2db9c49b12b97d0a97df3061657203360f63670a"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.1/hysteresis-x86_64-unknown-linux-gnu.zip",
+				"files": {
+					"libhysteresis.so": [
+						"libhysteresis.so",
+						"81f2e766e4e84965a4b89d49d208f6a9b54ab2c8db8364b813d6e4bbd4613b6e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.1/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"125f2c97f2078d5af3b9a825530a5d7408256b4ea0a1226c630f8a273ba0fb7d"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.0.0",
+			"published": "2024-07-09T22:35:34Z",
+			"win64": {
+				"url": "https://github.com/sgt0/vapoursynth-hysteresis/releases/download/v1.0.0/hysteresis-x86_64-pc-windows-gnu.zip",
+				"files": {
+					"hysteresis.dll": [
+						"hysteresis.dll",
+						"743c1c1bb82ce84200dd302f6932b2ea73dcdbddbf98fc13b9a378bd01b77fab"
+					]
+				}
+			}
+		}
+	]
+}

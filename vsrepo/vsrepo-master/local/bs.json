@@ -1,0 +1,342 @@
+{
+	"name": "BestSource",
+	"type": "VSPlugin",
+	"category": "Source/Output",
+	"description": "A general source plugin based on FFmpeg with focus on accurate 'seeking'",
+	"doom9": "https://forum.doom9.org/showthread.php?p=1972253",
+	"github": "https://github.com/vapoursynth/bestsource",
+	"pypiname": "vapoursynth-bestsource",
+	"identifier": "com.vapoursynth.bestsource",
+	"namespace": "bs",
+	"releases": [
+		{
+			"version": "R17",
+			"published": "2026-04-06T09:53:02Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R17/BestSource-R17.7z",
+				"files": {
+					"bestsource.dll": [
+						"BestSource.dll",
+						"7df000a7f3fc2940167d57c66a8fbdb9989a6a942a2a88123e9f2b6e67b9f604"
+					]
+				}
+			}
+		},
+		{
+			"version": "R16",
+			"published": "2026-01-07T18:16:12Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R16/BestSource-R16-VS-only-ci.7z",
+				"files": {
+					"bestsource.dll": [
+						"bestsource.dll",
+						"9ea0a9fa7474390244ad2cf880789f7ab887ef304bdc0ee7d139f04c850c2868"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R16/linux-glibc-x86_64/2026-01-10T19.01.50%2B00.00Z/BestSource-R16-linux-glibc-x86_64.zip",
+				"files": {
+					"bestsource.so": [
+						"bestsource.so",
+						"1e04f8feb03d4f658ad1e07698b39e4d22b43fa5539c41faef3ddd71caabc0c7"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R16/darwin-x86_64/2026-01-10T19.07.30%2B00.00Z/BestSource-R16-darwin-x86_64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"1edee264672ad84c6bba41c40989424f17ce852f92ce5edf433ef3d43689ece4"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R16/darwin-aarch64/2026-01-10T18.55.40%2B00.00Z/BestSource-R16-darwin-aarch64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"185e2b2dd93086aa0d858c9d56ce61a8ae6279d95da6fecc7e4f2681a3266ccd"
+					]
+				}
+			}
+		},
+		{
+			"version": "R15",
+			"published": "2025-11-20T07:14:43Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R15/BestSource-R15-VS-only-ci.7z",
+				"files": {
+					"bestsource.dll": [
+						"bestsource.dll",
+						"fa4f2d71877b800ee92a0b090dc606eecbd16f2bb68d00f90337424276cb7e25"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R15/linux-glibc-x86_64/2026-01-06T23.35.08%2B00.00Z/BestSource-R15-linux-glibc-x86_64.zip",
+				"files": {
+					"bestsource.so": [
+						"bestsource.so",
+						"4a2e0655cddbca7bb4982d4b48007370ba3001003b6a4637991fc4a68b0ae092"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R15/darwin-x86_64/2026-01-06T23.50.49%2B00.00Z/BestSource-R15-darwin-x86_64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"9e1bed5229916f7e75f6491d91852fae56bb4ca2bee7a1cea594a2abb602888b"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R15/darwin-aarch64/2026-01-06T23.39.50%2B00.00Z/BestSource-R15-darwin-aarch64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"2a3bb3061a9697b5dd3be4c131c1cb9c489dbd9b2c09f3b45ef221759bf18fab"
+					]
+				}
+			}
+		},
+		{
+			"version": "R14",
+			"published": "2025-10-27T07:19:49Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R14/BestSource-R14-VS-only-ci.7z",
+				"files": {
+					"bestsource.dll": [
+						"bestsource.dll",
+						"8a1841ff671989de0d327cab67e5ef923d19cb4ea444c96d2e10921f05ef3bda"
+					]
+				}
+			}
+		},
+		{
+			"version": "R13",
+			"published": "2025-07-15T13:07:51Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R13/BestSource-R13.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"dfddcdced11a7bed3f58c45c28b54930a902eefe262b16fadd4f49991e1b5347"
+					]
+				}
+			}
+		},
+		{
+			"version": "R12",
+			"published": "2025-06-02T14:39:12Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R12/BestSource-R12.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"cdd5fe8b610f7a7b4c0d8c4526b7acf3cc8d5131aed851dd47c2cb674156d3cb"
+					]
+				}
+			}
+		},
+		{
+			"version": "R11",
+			"published": "2025-03-06T21:20:37Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R11/BestSource-R11.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"d747a2c8fb7a1f534ab25daae432a5e44f04fed7d7aaea82487d5697d2596375"
+					]
+				}
+			}
+		},
+		{
+			"version": "R10",
+			"published": "2025-01-01T12:11:49Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R10/BestSource-R10.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"f8698d598852948fce377c491c52bcb17bf030bc6b9e7676d5e88409e46ce712"
+					]
+				}
+			}
+		},
+		{
+			"version": "R9",
+			"published": "2024-12-30T22:51:45Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R9/BestSource-R9.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"953426a2011016e644e025c0d50faa2cfebed11d0f242f812ca6f2866a8154a0"
+					]
+				}
+			}
+		},
+		{
+			"version": "R8",
+			"published": "2024-10-23T18:42:53Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R8/BestSource-R8.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"e82aace947e2643dfdf47b5f30d77b33f575e8acbd2e64be3b235acb9573e1cf"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R8/linux-glibc-x86_64/2024-12-12T18.37.59%2B00.00Z/BestSource-R8-linux-glibc-x86_64.zip",
+				"files": {
+					"bestsource.so": [
+						"bestsource.so",
+						"57b37a2fa0f7c489e366b21b34c22faa9b14347e7f1d6848ad09a9089eae92e1"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R8/darwin-x86_64/2024-12-12T18.41.40%2B00.00Z/BestSource-R8-darwin-x86_64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"bac97526b5a5060ca1e81b71b5ac92b2157f4f1185ee82f496493dc6598d11c2"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R8/darwin-aarch64/2024-12-12T19.11.10%2B00.00Z/BestSource-R8-darwin-aarch64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"eb8edc04cb48d44ca3fda97e9aeecd298747242a959cb5c9aa9caa8894630c23"
+					]
+				}
+			}
+		},
+		{
+			"version": "R7",
+			"published": "2024-09-19T17:12:07Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R7/BestSource-R7.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"e8970079a7d388be57c0756470f9627547561116f8955b55413808601e72ac48"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R7/darwin-x86_64/2024-10-01T19.44.38%2B00.00Z/BestSource-R7-darwin-x86_64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"7f35efbb152e617ac9298b6c9915168cd12302392a0bd0bfae9f26705f4465da"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R7/darwin-aarch64/2024-10-01T15.44.50%2B00.00Z/BestSource-R7-darwin-aarch64.zip",
+				"files": {
+					"bestsource.dylib": [
+						"bestsource.dylib",
+						"2a4ba6a721c143358eec60375acf87a8386c31f1bf0b42c7f9f816d547aaf305"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.bestsource/R7/linux-glibc-x86_64/2024-10-07T02.01.15%2B00.00Z/BestSource-R7-linux-glibc-x86_64.zip",
+				"files": {
+					"bestsource.so": [
+						"bestsource.so",
+						"ee18d847a752335a87b621cae88e6270b6796896198ce9a6409d4412d954eaff"
+					]
+				}
+			}
+		},
+		{
+			"version": "R6",
+			"published": "2024-07-14T16:01:45Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R6/BestSource-R6.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"66147cbda2a1787a766dc3c9904beb908462afffeca82e4b0bfcdfbcc2b70768"
+					]
+				}
+			}
+		},
+		{
+			"version": "R5",
+			"published": "2024-06-01T19:07:04Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R5/BestSource-R5.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"1226d339803e18b25bc3130dd50aa43acf252df6cc8a18a4cc510ce975c6dafd"
+					]
+				}
+			}
+		},
+		{
+			"version": "R4",
+			"published": "2024-04-25T08:02:27Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R4/BestSource-R4-x64.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"cefa88874b2165a880fda2878528a043c6bb5659f14444267394b74a693226ca"
+					]
+				}
+			}
+		},
+		{
+			"version": "R3",
+			"published": "2024-04-20T07:22:01Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R3/BestSource-R3-x64.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"11b6408d8fd006417cbd75628c8878dbe815dfcfb255058e60b5d4f21f9bdf38"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2",
+			"published": "2024-04-17T08:31:46Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R2/BestSource-R2-x64.7z",
+				"files": {
+					"BestSource.dll": [
+						"BestSource.dll",
+						"5359236bd401db14d93b3b27f3a17b2ecfca30a4724cbe2b564858b3182d3396"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1",
+			"published": "2024-03-07T20:00:54Z",
+			"win64": {
+				"url": "https://github.com/vapoursynth/bestsource/releases/download/R1/BestSource-R1.7z",
+				"files": {
+					"BestSource.dll": [
+						"x64/BestSource.dll",
+						"c71ce3a363b8cbb7a9096c498783c1611f0bb3d66e75d03f492b8d7f237d72a3"
+					]
+				}
+			}
+		}
+	]
+}

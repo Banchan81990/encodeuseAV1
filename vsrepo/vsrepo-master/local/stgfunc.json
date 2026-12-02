@@ -1,0 +1,154 @@
+{
+	"name": "stgfunc",
+	"type": "PyWheel",
+	"category": "Other",
+	"description": "Various functions and utils",
+	"github": "https://github.com/Setsugennoao/stgfunc",
+	"pypiname": "stgfunc",
+	"identifier": "stgfunc",
+	"modulename": "stgfunc",
+	"wheelname": "stgfunc",
+	"dependencies": [
+		"vsutil",
+		"vsexprtools",
+		"vskernels"
+	],
+	"releases": [
+		{
+			"version": "3.1.2",
+			"published": "2025-02-13T15:25:42.226708Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/90/87/08833ba0238f953edafce593190ec890a4713bc1f7d9d9c5354865004641/stgfunc-3.1.2-py3-none-any.whl",
+				"hash": "d9f671d5fb910dad64c58620e365b7e8d13263cc72fa2419293da2338a2f0d8e"
+			}
+		},
+		{
+			"version": "3.1.1",
+			"published": "2024-06-17T13:47:48.776014Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/21/f2/08a32d59d6159d42fe26a6aa78ef09dc387b1ab62cce8a5f506fe8776d17/stgfunc-3.1.1-py3-none-any.whl",
+				"hash": "cb18b0d8100020df999dc2f8b919b640217c7f1966673aa8c559707d0ab50008"
+			}
+		},
+		{
+			"version": "3.1.0",
+			"published": "2023-12-17T18:39:17.193934Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/86/1e/2395dc534c8457c5949776e958fd4644f0687f40dcb75be1d639bf13c0fe/stgfunc-3.1.0-py3-none-any.whl",
+				"hash": "9b2d21bd62fef6f4157ef83f6d42d847f7a206ac3d3bb765cf605faa907884dc"
+			}
+		},
+		{
+			"version": "3.0.1",
+			"published": "2023-03-26T17:42:04.465289Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/38/58/d665acf1911fe0cf49620273d9f75b46c77b7875c6d79db28416e9d645b7/stgfunc-3.0.1-py3-none-any.whl",
+				"hash": "03982729b56a4eeb8b8d70c6b124c42537ac42bc1d9a5066f127c68f055cd5c0"
+			}
+		},
+		{
+			"version": "3.0.0",
+			"published": "2022-11-23T22:04:10.973028Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ad/8c/44f0d95fa8c49fe6c2fe246b4bc27f4ec1ceef64a1f7a905deec5c523736/stgfunc-3.0.0-py3-none-any.whl",
+				"hash": "0ed932a213ca99e8767e636ad31aff4c40a68f1658a6efe3747d68a65dc1234e"
+			}
+		},
+		{
+			"version": "2.2.0",
+			"published": "2022-11-03T18:04:18.427511Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c7/e8/6664c3c859716ad7bd778def0899ee5cb568488459484e6822388457976c/stgfunc-2.2.0-py3-none-any.whl",
+				"hash": "a30099565ad23ce1fa40f9e1b36e147510830c98e6da79a0007ca34c89d917c7"
+			}
+		},
+		{
+			"version": "2.1.0",
+			"published": "2022-10-17T10:30:01.523327Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c4/70/1d2412dfe3ff3934a7ebcad08b4a2899c959154c0b05ba57d5a72c9d44ed/stgfunc-2.1.0-py3-none-any.whl",
+				"hash": "9a4ca6d4f7bb7de50d1cdbfe67bfc96bf5704162e7752655ae70bad409e8c0a1"
+			}
+		},
+		{
+			"version": "2.0.1",
+			"published": "2022-10-14T21:02:00.758902Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/a6/e4/ad8ebe6a36884a9633f932c740624ff1c5331371a958967d1cf63310b19d/stgfunc-2.0.1-py3-none-any.whl",
+				"hash": "cd01f741a0ae2508f8f6cf80e1eaa224c10041bd5cc8cf08ca10a399384026a8"
+			}
+		},
+		{
+			"version": "2.0.0",
+			"published": "2022-10-02T11:49:35.788718Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/57/18/bd2cfd06f956fd80022a4c6a4171bf563028839f6f9563d5874112970a2c/stgfunc-2.0.0-py3-none-any.whl",
+				"hash": "f3b84c76764af2a3278e164802d8fa38cb40e9eff70402d1a1b73c35fb317ece"
+			}
+		},
+		{
+			"version": "1.0.1",
+			"published": "2022-08-08T18:50:37.528581Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/52/f0/09eb9c363910b5dfeafc130c5f6b6d47d9561bc7888787212d8820569149/stgfunc-1.0.1-py3-none-any.whl",
+				"hash": "d2bfe03202dc3821098069153aefc8cb75937ef4cd7591e173296bab3d62619a"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2022-08-01T23:02:11.027495Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/8e/49/081ffc19f167d22a2a443670d2463475376dd2f3635614c3f304266fdc9c/stgfunc-1.0.0-py3-none-any.whl",
+				"hash": "25d2a3a05d0fac25e79a7d5612755491d6d4b11eba68840cde6904942369ec6c"
+			}
+		},
+		{
+			"version": "0.2.0",
+			"published": "2022-07-26T17:26:59.661002Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/1a/bd/f1ee6dfd6327ea39dc5ec94a510b516102639ae110ee434e0b2148c6af83/stgfunc-0.2.0-py3-none-any.whl",
+				"hash": "c1b4c37160fb525d68a4614d2487937d6e573b9692890e2e2076b1bbbca14884"
+			}
+		},
+		{
+			"version": "0.1.4",
+			"published": "2022-06-25T18:34:56.075222Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/be/65/1a02bf8d94d685d3c9e0c711abe09b1dfaef400a56f69721803d497a461c/stgfunc-0.1.4-py3-none-any.whl",
+				"hash": "0eb7f5920a7e4fdd7d136af253e73d06159ba446968cfb285b34e47f0b5f9c05"
+			}
+		},
+		{
+			"version": "0.1.3",
+			"published": "2022-06-24T12:39:41.103536Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/13/90/94f7b584cf319c7ccff7ee977263fc274061bffe256581655776741e5bdc/stgfunc-0.1.3a-py3-none-any.whl",
+				"hash": "37281b3639c8d8d99ecc7f617208a6573e9e7e1096aa3285e072c725052d38f6"
+			}
+		},
+		{
+			"version": "0.1.2",
+			"published": "2022-06-18T21:42:50.182154Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/7c/57/fb849c36b14004087e7fab9eaff04f4c2bfac3244cd206b6f3e78c7f9711/stgfunc-0.1.2-py3-none-any.whl",
+				"hash": "b65295c8e57b0e1ca5f20c43f7b3558845489f23d9053e4e656235c72ef5093d"
+			}
+		},
+		{
+			"version": "0.1.1",
+			"published": "2022-06-01T17:44:30.516738Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/76/84/644ae97e1bc8c0614207e494e4fcf5f34cd6ccfdf394fa7620f18a39057c/stgfunc-0.1.1-py3-none-any.whl",
+				"hash": "3a8087eb1c6f3e05a1c4cfd33f06ef31b550e286d44c88a8a1d06837db1a2fb8"
+			}
+		},
+		{
+			"version": "0.1.0",
+			"published": "2022-05-31T22:50:51.501411Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c4/6a/9078e9ee35c81ce8ba4bede64d1933b313b838fd4cfd9505f04dc545be43/stgfunc-0.1.0-py3-none-any.whl",
+				"hash": "872190e9d3e1fbc92891aaf3646ba0d4cde46944ea118f0a0343b2b8426f309e"
+			}
+		}
+	]
+}

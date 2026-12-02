@@ -1,0 +1,128 @@
+{
+	"name": "ColorBars",
+	"type": "VSPlugin",
+	"description": "SMPTE RP 219-2:2016 and ITU-R BT.2111 color bar generator for VapourSynth.",
+	"website": "https://github.com/ifb/vapoursynth-colorbars",
+	"category": "Source/Output",
+	"identifier": "com.ifb.colorbars",
+	"namespace": "colorbars",
+	"github": "https://github.com/ifb/vapoursynth-colorbars",
+	"pypiname": "vapoursynth-colorbars",
+	"releases": [
+		{
+			"version": "R4",
+			"published": "2023-01-05T20:23:17Z",
+			"win32": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R4/colorbars-R4.7z",
+				"files": {
+					"colorbars.dll": [
+						"colorbars-R4/Win32/colorbars.dll",
+						"3873f34eb107e85547bc9f32ef292fe94aa1cd86f4dc270d9d2f7c48246fe8cc"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R4/colorbars-R4.7z",
+				"files": {
+					"colorbars.dll": [
+						"colorbars-R4/Win64/colorbars.dll",
+						"7bffc1a1dae0a34fd41795ce58d1c9b3c3f3971c4351b586c68b50a8bc63dbba"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/colorbars-5d3144a0436c55075733cdf1d587fb72929eaff1/ColorBars-R4-linux-glibc-x86_64.zip",
+				"files": {
+					"libcolorbars.so": [
+						"libcolorbars.so",
+						"c70aa2a2569d2997fa2ad0edc0818a8fafaf0a31bde6005d12d6f71fb5028824"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/colorbars-2d2de22687dcead00d395fdf2f88c33ec2c3ab7e/ColorBars-R4-darwin-x86_64.zip",
+				"files": {
+					"libcolorbars.dylib": [
+						"libcolorbars.dylib",
+						"8df5b67e1a7245a0a09cc66ab83b9df88aa350607cd186e4c8063fe3a9623ae6"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.ifb.colorbars/R4/darwin-aarch64/2024-07-23T14.46.34Z/ColorBars-R4-darwin-aarch64.zip",
+				"files": {
+					"libcolorbars.dylib": [
+						"libcolorbars.dylib",
+						"2f644580bfc5da0e6faf2e883a94d670776f5b864d10f677905bbfbbeba0829e"
+					]
+				}
+			}
+		},
+		{
+			"version": "R3",
+			"published": "2022-03-04T01:11:39Z",
+			"win32": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R3/colorbars-R3.7z",
+				"files": {
+					"colorbars.dll": [
+						"Win32/colorbars.dll",
+						"a8f74373b483c34d0a45dac61d705f6cb350878b6cd1cffdf5d7610e42998560"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R3/colorbars-R3.7z",
+				"files": {
+					"colorbars.dll": [
+						"Win64/colorbars.dll",
+						"ce09adc6995f500f62459ce5b2343c0a55385e9beb69e1dbad825c4b4cb4b829"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2",
+			"published": "2018-05-28T03:23:24Z",
+			"win32": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R2/colorbars-R2.7z",
+				"files": {
+					"colorbars.dll": [
+						"Win32/colorbars.dll",
+						"acf9ff10995d37b19b4e2a38c8a539bfa07a1ab08c86e21d172b45c4fccf4886"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R2/colorbars-R2.7z",
+				"files": {
+					"colorbars.dll": [
+						"Win64/colorbars.dll",
+						"eda2b63b72128d44a74aa146059f783ebd9942c745031388486083151011ce42"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1",
+			"published": "2018-04-05T14:27:35Z",
+			"win32": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R1/colorbars-R1.7z",
+				"files": {
+					"colorbars.dll": [
+						"Win32/colorbars.dll",
+						"d5d11ca83014d4debc4158741dfe0f1ca8d76c12b68b5ec42bd99b3568f49d1b"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/ifb/vapoursynth-colorbars/releases/download/R1/colorbars-R1.7z",
+				"files": {
+					"colorbars.dll": [
+						"Win64/colorbars.dll",
+						"1964a12a98fe5c1f8e5d66d3212b9f77248bf245f50f13b537de9d351a21c7ba"
+					]
+				}
+			}
+		}
+	]
+}

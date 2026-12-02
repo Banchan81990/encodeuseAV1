@@ -1,0 +1,1789 @@
+{
+	"name": "vsmlrt-vsov",
+	"type": "VSPlugin",
+	"category": "Other",
+	"description": "OpenVINO ML Filter Runtime. Optimized for CPU.",
+	"website": "https://github.com/AmusementClub/vs-mlrt/wiki",
+	"github": "https://github.com/AmusementClub/vs-mlrt",
+	"identifier": "io.github.amusementclub.vs_openvino",
+	"namespace": "ov",
+	"dependencies": [
+		"io.github.amusementclub.vsmlrt_script",
+		"io.github.amusementclub.vsmlrt_models",
+		"io.github.amusementclub.vsmlrt_ext_models",
+		"io.github.amusementclub.vsmlrt_contrib_models"
+	],
+	"ignore": [
+		"model-20211209",
+		"v8",
+		"v7",
+		"v6",
+		"v5",
+		"v4",
+		"v3",
+		"v2",
+		"v1",
+		"v0"
+	],
+	"releases": [
+		{
+			"version": "v15.16",
+			"published": "2026-03-26T01:50:18Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.16/VSOV-Windows-x64.v15.16.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"0fe152ef45df7561d2e682e1d0ba214a568216cb659e4b5dd8def961b3c2bedc"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.15",
+			"published": "2026-02-05T01:37:57Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.15/VSOV-Windows-x64.v15.15.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"05d017d383a3ce7660a1dc75f459199c244a0358d1058a43dfce1e30e3fd7622"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.14",
+			"published": "2025-11-08T02:41:21Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.14/VSOV-Windows-x64.v15.14.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"d9d1fe4d939d53a43c6b0c82148e8a40f0b3eb9e8358a94ff8abbf9560f5ccd3"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.13",
+			"published": "2025-07-24T02:08:20Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.13/VSOV-Windows-x64.v15.13.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"39a1188eaa606e645a7124a6707deecb125648bb1a48ddcc242604850ab88842"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.12",
+			"published": "2025-06-13T02:44:25Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.12/VSOV-Windows-x64.v15.12.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"730309cb6fe6330609fbd125686c1d0a3f754faa5ef5c16babe7e44dff340a8a"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.11",
+			"published": "2025-05-15T02:44:34Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.11/VSOV-Windows-x64.v15.11.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"04d22cd9a3bc7f9db8bc6d2320c53395cbd42d11c57362530e142a7d260ea7c9"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.10",
+			"published": "2025-05-01T23:37:33Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.10/VSOV-Windows-x64.v15.10.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"fdfdc36be5f9aeaecff6e9e201e631dea17b3e838492f2fe5668c7aba742f59e"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.9",
+			"published": "2025-03-05T22:52:41Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.9/VSOV-Windows-x64.v15.9.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"905fb26eaced8eeaa3205c7dc081619e82d907748daaabda81ad56577e45804b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.8",
+			"published": "2025-01-24T15:33:37Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.8/VSOV-Windows-x64.v15.8.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"46d960b3a977f52f0f31dafa804c00ed2f25b1cca0304948915575ff1ca1de26"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.7",
+			"published": "2024-12-03T11:03:06Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.7/VSOV-Windows-x64.v15.7.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"79d62f434ea6b19b06f43191c2ad5eb895753042726a54a38a819042553fd861"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.6",
+			"published": "2024-11-01T23:35:39Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.6/VSOV-Windows-x64.v15.6.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"b85055c8a90783b31e93beceb8489945c363b34c60895e6854e97fc1c54f1586"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"6183f41acd04fcd33f630105bba0b322cc45b9dd979ca3d8314dc29275a7d2c2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"19b507468815dba9786a9f6112033d4e882c2dd023a43965cf370043f44844cb"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"a1464bd80c50bf59d6b77f7e84eb78e01576620d1eb1198287031f5277fcd099"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"e970b10d6c9b4ae2b2fe9b2ee112e47bb3a65d6b346d0b7ac2c18e6d28ef1f4a"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"eb9b971f50fc3e38472c30c9a43fbc3b0d917c092a31a9b709f5505946ade461"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"84245078be491f42a1db91b0064f0833de0d470eba3778a5734bad4645176bb0"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"0f8a583959540112d002a2c6ca38962dbc099a62b8566016ab3b98859422f782"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"b61a3cbcee5e30df777cc11bdc15e2272ab258a5c073403a7d91b93dce68089b"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"cdd3be1e65f1a2b7661cb9b652a77c3867da2b5aabb9f6d24c48e33e34f6efb6"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"b1d6bdc28473e9472f9140524feeaa16518a0e129fb0f3435d3fb4e0081bef83"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.5",
+			"published": "2024-10-01T00:12:31Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.5/VSOV-Windows-x64.v15.5.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"41b92e78a542ac7effabf955b85e0ca9f661ed55866a1ac3163ae2c2b60b7b39"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"47a55a2d6a2895e296ba1378d8f995e0062a75636b3f0ba41308c5cf1c105f19"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.4",
+			"published": "2024-09-07T01:05:26Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.4/VSOV-Windows-x64.v15.4.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"6a53c32d38f99a9b761e30eae047eef4f666543bef935a1ab6839fb58e76c5cf"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"47a55a2d6a2895e296ba1378d8f995e0062a75636b3f0ba41308c5cf1c105f19"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.3",
+			"published": "2024-08-21T07:23:43Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.3/VSOV-Windows-x64.v15.3.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"47549c9eb22b4a89f13819d39048d3f03faba48057fc75e07b9032fe15732cae"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"47a55a2d6a2895e296ba1378d8f995e0062a75636b3f0ba41308c5cf1c105f19"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.2",
+			"published": "2024-08-07T06:42:45Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.2/VSOV-Windows-x64.v15.2.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"46212d18cd5f710f8479e7b3487207d9b9f452720291029707e5c8c1026c7c84"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"47a55a2d6a2895e296ba1378d8f995e0062a75636b3f0ba41308c5cf1c105f19"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15.1",
+			"published": "2024-07-04T00:53:40Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15.1/VSOV-Windows-x64.v15.1.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"024e23177d987ba2d1860f674bfc787340b500c78357b00c4ea48948b01f3dce"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"47a55a2d6a2895e296ba1378d8f995e0062a75636b3f0ba41308c5cf1c105f19"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v15",
+			"published": "2024-06-15T02:11:46Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v15/VSOV-Windows-x64.v15.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"460665f5645e2fb6ec5fa11bf33f17e20e66f19c7da0e08a78a12b9a59b14641"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v14",
+			"published": "2024-04-25T01:01:19Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v14/VSOV-Windows-x64.v14.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"1b51542aedbb8cb0c39d9c6f2297df5610872f6f8b01c422a5dd05eef39343ce"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"8db78bcdbf112dea271181864446b4444f1a091a1b09b64edf9d6a2ee297aa24"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"82e823a6adf76951983d288e9dfbf3d68257d0123b39849e37b974de481b18e8"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"82c5a9ef48f2091bf503439254de039cf5564790c869cafb2c2e8d1fbe080cd7"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"cc0c14b1e3db9683a5b90b1af884d396f4516828ff1f95c86b47c73672330dfd"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"b1802c82b0da0181e8fda306701ba465b5ca9da9e4aabbff2f769b8df0fc3cc0"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"a09ff28f3f79cf0f6dc5233695fe3acf1e60af57e96e476c987b84c6a6b1234c"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"bf9aa2a3f4aef130e7576acf7ab7f85181a75dd4f3829c3a1a4a710812e58ae1"
+					],
+					"vsov/openvino_intel_npu_plugin.dll": [
+						"vsov/openvino_intel_npu_plugin.dll",
+						"c71736affe805139294a4141bdc99953ac6c6adc4fde3665b0870ed92ab20e10"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"2d10125d5d3a402aea7ccab755901a78c403355ceb7a316dde6240b242b81927"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"6a222f991cf6a6aa034a8735a57281375ee5b5aa54dc0ab65d05a124b602fbd7"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"8f959a092e096b7aef79c8aa696bf7346c145b68592b66d59ddc18575f8f748a"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"5d5cd35cdf1e07af5271aaa2e55d48525075eb4eebdf614ad2d257b0a7a0f546"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"e7468082271e23557095403cb1e4e06bba2bc6de04128ad5240f2ee875b3787c"
+					],
+					"vsov/tbb12.dll": [
+						"vsov/tbb12.dll",
+						"bf54a0d90f426c55f0f22c2c87ca37eb1666042462fcfbee27f2e81d4c9b205b"
+					]
+				}
+			}
+		},
+		{
+			"version": "v13.2",
+			"published": "2023-05-28T15:01:17Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v13.2/VSOV-Windows-x64.v13.2.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"0fd7d95667f46603c1d3b5cd43d5351a7c978912792dfb883d595ae998cbdf01"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"c957a46529396d3b3b662f0ade5a56af7897ae9742c86be0d7af8a67351044e2"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"269137072b1f77b152386a64adc3eb766baadf8f4af3f13ad9c267948a536f29"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"e1470336ceb515d06420be611853503cba3c677f38757054956a31c7a16b4d09"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"99359bcf1752f385e9fc3cdd248994bf2014ea8cc8d76c19d3d3c52fff7b4219"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"6e0535c30c0927b28eb0c4e8603a678db288358f7268d42dfecd458364381ccc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"dc9e1291a6e9f31ff80890fd8f477c2a06545da9f0778319d26656777626d0fa"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"c9178dcad68e98e75948d6a52afe2e077040f06c5170793cc150059f8815250f"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"f364b5531a18298b7cad4596eff11270a8a7aec324365497a68d4236d824ed84"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"064109a94c99a089edffa885725edc1a575c04d3570a6e0bb607f8df9e6bec9e"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"ae8a91738f5ae50607f8c09287185884c72435b60c7a38f13630058ef7f31806"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"0b7c0dd3929b031df6869c7ade77cafb4a458dd8b743329ab1a29f468776c5c9"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"2f174b880cfc7e92589d3257271463f06288c8658344bdab436e7576ac9b3608"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"2b893859f87e5b71b96b21a7e905d01bf95bb3d1670e52d2dab2af5b62957d60"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"7d46d20175870c9694cdfc3a62e6b60d44aad5a29a54400a8628fa92e5bf04ec"
+					]
+				}
+			}
+		},
+		{
+			"version": "v13.1",
+			"published": "2023-01-29T15:00:56Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v13.1/VSOV-Windows-x64.v13.1.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"e81aecb06d064a0115d0045193dc58107969cb33248bf1f92ca32466793683ab"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"c957a46529396d3b3b662f0ade5a56af7897ae9742c86be0d7af8a67351044e2"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"269137072b1f77b152386a64adc3eb766baadf8f4af3f13ad9c267948a536f29"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"e1470336ceb515d06420be611853503cba3c677f38757054956a31c7a16b4d09"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"99359bcf1752f385e9fc3cdd248994bf2014ea8cc8d76c19d3d3c52fff7b4219"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"6e0535c30c0927b28eb0c4e8603a678db288358f7268d42dfecd458364381ccc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"dc9e1291a6e9f31ff80890fd8f477c2a06545da9f0778319d26656777626d0fa"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"c9178dcad68e98e75948d6a52afe2e077040f06c5170793cc150059f8815250f"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"f364b5531a18298b7cad4596eff11270a8a7aec324365497a68d4236d824ed84"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"064109a94c99a089edffa885725edc1a575c04d3570a6e0bb607f8df9e6bec9e"
+					],
+					"vsov/openvino_pytorch_frontend.dll": [
+						"vsov/openvino_pytorch_frontend.dll",
+						"ae8a91738f5ae50607f8c09287185884c72435b60c7a38f13630058ef7f31806"
+					],
+					"vsov/openvino_tensorflow_frontend.dll": [
+						"vsov/openvino_tensorflow_frontend.dll",
+						"0b7c0dd3929b031df6869c7ade77cafb4a458dd8b743329ab1a29f468776c5c9"
+					],
+					"vsov/openvino_tensorflow_lite_frontend.dll": [
+						"vsov/openvino_tensorflow_lite_frontend.dll",
+						"2f174b880cfc7e92589d3257271463f06288c8658344bdab436e7576ac9b3608"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"2b893859f87e5b71b96b21a7e905d01bf95bb3d1670e52d2dab2af5b62957d60"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"7d46d20175870c9694cdfc3a62e6b60d44aad5a29a54400a8628fa92e5bf04ec"
+					]
+				}
+			}
+		},
+		{
+			"version": "v13",
+			"published": "2023-01-14T10:49:47Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v13/VSOV-Windows-x64.v13.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"94039f3c3f1af2fab51f4d9101e8012ef3e3ac46742a3789e78e0bc442efcd80"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		},
+		{
+			"version": "v12",
+			"published": "2022-11-01T10:57:20Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v12/VSOV-Windows-x64.v12.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"2981c3b5a945a217722e47098d3137b8ded0af9e87fc5b0dfbdf6a8e733942dc"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		},
+		{
+			"version": "v11",
+			"published": "2022-10-26T00:37:56Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v11/VSOV-Windows-x64.v11.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"b7776c2d92fd59ab1dab96eea5613ba380d24d74727c8f77cc662a983d721035"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		},
+		{
+			"version": "v10",
+			"published": "2022-09-15T11:02:08Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v10/VSOV-Windows-x64.v10.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"08a74736e3b202737293009b4bf397f53a4b73b9d2c4ae973573d70ab7be3302"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		},
+		{
+			"version": "v9.2",
+			"published": "2022-08-07T07:48:21Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v9.2/VSOV-Windows-x64.v9.2.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"e6d90ebd3599d1b0615edc2d1d1e9de7350964cc8dd2c9d6d4bb247ff281e7fd"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		},
+		{
+			"version": "v9.1",
+			"published": "2022-07-28T07:25:18Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v9.1/VSOV-Windows-x64.v9.1.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"ff4f56bd9966d75a0256e262299ee09f31032f0a10daac70ac72917fa1574fe2"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		},
+		{
+			"version": "v9",
+			"published": "2022-03-25T10:46:13Z",
+			"win64": {
+				"url": "https://github.com/AmusementClub/vs-mlrt/releases/download/v9/VSOV-Windows-x64.v9.7z",
+				"files": {
+					"vsov.dll": [
+						"vsov.dll",
+						"de329f04e4244f2f9c63c1e6f852bd3246d3138d2cc9571148075ce2cc131eb6"
+					],
+					"vsov/cache.json": [
+						"vsov/cache.json",
+						"02ff26281180dc08ec2746406cd2af6383d39d1b7a6437b2d46dceb3f4f0964b"
+					],
+					"vsov/openvino.dll": [
+						"vsov/openvino.dll",
+						"b32097fb84b0da074b2ebffb6bd38cc87fc101b033e31e014a648fe9cc8ee17e"
+					],
+					"vsov/openvino_auto_batch_plugin.dll": [
+						"vsov/openvino_auto_batch_plugin.dll",
+						"5fe17a63a8abbdd7c2f388cb2b76cfd77bca30383113c7280f3995f4b4199347"
+					],
+					"vsov/openvino_auto_plugin.dll": [
+						"vsov/openvino_auto_plugin.dll",
+						"00a6d238b8bdda94b7f172f778555305b46179b9070045b74c4c56d816af4995"
+					],
+					"vsov/openvino_c.dll": [
+						"vsov/openvino_c.dll",
+						"dbe57e51eb5543e3dedb0f05382be8e62a2d18548ad1ae04dbed7dd20e107329"
+					],
+					"vsov/openvino_hetero_plugin.dll": [
+						"vsov/openvino_hetero_plugin.dll",
+						"bd603cc540aecab065156ddd4b2e7451181edddcb5071fc6f4ea2aec19ed58bc"
+					],
+					"vsov/openvino_intel_cpu_plugin.dll": [
+						"vsov/openvino_intel_cpu_plugin.dll",
+						"05a62d564af3ed67cb17ab2259a20013acbb3f7f34f82230289573f2bc1dc209"
+					],
+					"vsov/openvino_intel_gpu_plugin.dll": [
+						"vsov/openvino_intel_gpu_plugin.dll",
+						"3b1bcc51766f7c9caf8cc8b17f9087cea700c85775b7d17fe44924b42b082617"
+					],
+					"vsov/openvino_ir_frontend.dll": [
+						"vsov/openvino_ir_frontend.dll",
+						"1e1e39cfd5ec443f32b136722e1c9e8ec711a27cedc3f93f4406e38ab22a206c"
+					],
+					"vsov/openvino_onnx_frontend.dll": [
+						"vsov/openvino_onnx_frontend.dll",
+						"f4456857bc68753e4adce0db34d30583bfcef6ef07b4d5bea486c37f9a6d2b27"
+					],
+					"vsov/openvino_ov_c.dll": [
+						"vsov/openvino_ov_c.dll",
+						"95e846400b977afeb43d0d0b4ecb3aaf053cb36a4e8f12f9e047642e47fb2739"
+					],
+					"vsov/openvino_tensorflow_fe.dll": [
+						"vsov/openvino_tensorflow_fe.dll",
+						"af0f0bfe1f61fecf80fa489c899566d2a03fa92fa7f0d00c0f1cb09c09644741"
+					],
+					"vsov/plugins.xml": [
+						"vsov/plugins.xml",
+						"c22a0538f49359eed802ad2a0efd14b750b192fe301ad918d6716ec93a884e77"
+					],
+					"vsov/tbb.dll": [
+						"vsov/tbb.dll",
+						"57742065adfbac614a7e2cca7c11c293830bfabdb188e06e5a02f50506439f52"
+					]
+				}
+			}
+		}
+	]
+}

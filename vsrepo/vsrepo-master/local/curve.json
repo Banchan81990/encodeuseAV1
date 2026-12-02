@@ -1,0 +1,78 @@
+{
+	"name": "Curve",
+	"type": "VSPlugin",
+	"description": "Apply color adjustments using curves similar to Adobe Photoshop and GIMP curves tools.",
+	"github": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Curve",
+	"doom9": "https://forum.doom9.org/showthread.php?t=175988",
+	"category": "Color/Levels",
+	"identifier": "com.holywu.curve",
+	"namespace": "curve",
+	"releases": [
+		{
+			"version": "r3",
+			"published": "2019-08-14T04:55:36Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Curve/releases/download/r3/Curve-r3.7z",
+				"files": {
+					"Curve.dll": [
+						"plugins64/Curve.dll",
+						"66a012ae993e0f1f89e047052666f4cd399519bd42c087dfe0e5ea54dc338694"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.curve/r3/linux-glibc-x86_64/2024-09-30T20.52.22%2B00.00Z/Curve-r3-linux-glibc-x86_64.zip",
+				"files": {
+					"libcurve.so": [
+						"libcurve.so",
+						"053193e5cc7d42bc5d00d6a161304dece128d3ed491213e6c29f9a6b8c7536f9"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.curve/r3/darwin-x86_64/2024-09-30T20.54.12%2B00.00Z/Curve-r3-darwin-x86_64.zip",
+				"files": {
+					"libcurve.dylib": [
+						"libcurve.dylib",
+						"284e1f510af96b7315fa4fb20070209ce2637f47e7a65509696402149ee4c61a"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.curve/r3/darwin-aarch64/2024-09-30T20.52.46%2B00.00Z/Curve-r3-darwin-aarch64.zip",
+				"files": {
+					"libcurve.dylib": [
+						"libcurve.dylib",
+						"be7aa1aa264abc4be100e40a7ab319a893024891de0d39c69682c53d1b304569"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2019-04-12T04:13:39Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Curve/releases/download/r2/Curve-r2.7z",
+				"files": {
+					"Curve.dll": [
+						"plugins64/Curve.dll",
+						"7addd537f208cdaa910bb7686d552eaf5938628ecc432f0beac72345daeccce5"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2019-01-01T07:22:07Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Curve/releases/download/r1/Curve-r1.7z",
+				"files": {
+					"Curve.dll": [
+						"plugins64/Curve.dll",
+						"1065b120f4fce5e04f43ac2d0c82bdff07432c321156fa0698e9111230df7b82"
+					]
+				}
+			}
+		}
+	]
+}

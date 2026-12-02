@@ -1,0 +1,256 @@
+{
+	"name": "Expr",
+	"type": "VSPlugin",
+	"category": "Other",
+	"description": "Akarin's experimental VapourSynth plugin that provides an LLVM-based enhanced Expr (aka lexpr), and NVidia Deep Learning based super-resolution (DLISR) and video effect (DLVFX) filters",
+	"github": "https://github.com/AkarinVS/vapoursynth-plugin",
+	"identifier": "info.akarin.vsplugin",
+	"namespace": "akarin",
+	"pypiname": "vapoursynth-akarin",
+	"device": [
+		"cpu",
+		"cuda"
+	],
+	"releases": [
+		{
+			"version": "v0.96",
+			"published": "2022-11-20T10:48:31Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.96/akarin-release-lexpr-amd64-v0.96g3.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"d86a2aa5a6a95447bdf084481b2b6734a3be4886a5a85e0d6295233bb9aa57dc"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.95",
+			"published": "2022-10-09T08:42:07Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.95/akarin-release-lexpr-amd64-v0.95.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"e9a0f5f477ba353cb288a9f3091210c3543a50412f4ce7ffa46e67205d9fafc6"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.94",
+			"published": "2022-07-11T12:48:21Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.94/akarin-release-lexpr-amd64-v0.94.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"1258f347eb128cf83417da17314777a4624e3f7137369fb4b79f2f898fa4ffcd"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.92",
+			"published": "2021-11-15T11:10:13Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.92/akarin-release-lexpr-amd64-v0.92b.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"c932d70789852779ca2e3fcadc2bde4a213c6045de154623f8fd0948d89a627e"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.90",
+			"published": "2021-10-14T04:37:56Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.90/akarin-release-lexpr-amd64-v0.90.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"52fbb45b265383d0b41bea6f9a2e9c9c255c0ca8e3cf174644bede1ba765534e"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.75b",
+			"published": "2021-09-01T08:02:50Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.75b/akarin-release-lexpr-amd64-v0.75b.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"c53851563a6314e4dd3d787b2249573761cda0a33db615e6e12bf3e31bacb8ac"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.70",
+			"published": "2021-08-01T07:18:03Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.70/akarin-release-lexpr-amd64-v0.70.7z",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"e1f89da98d58f3ed9c0460479eb77827168b7f1023bc4d2768110e939236d78c"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.61b",
+			"published": "2021-07-24T01:05:16Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.61b/akarin-release-lexpr-amd64-v0.61b.zip",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"b5f16406004d3a0990c01e860a9ab0728403f95261c07a705708277656802348"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.60",
+			"published": "2021-06-30T09:26:24Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.60/akarin-release-lexpr-amd64-v0.60.zip",
+				"files": {
+					"akarin.dll": [
+						"akarin.dll",
+						"4e7afd398b0b298e8f30d2cc11cc6d5420a1f9bb9edd67a54bc74a020522272c"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.51",
+			"published": "2021-06-30T01:31:37Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.51/akarin-legacy-x86.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"112828f9ed6d4a274e2c049052208e2bc68f2deb1071cdcf966fb97adce49be8"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.35",
+			"published": "2021-05-26T16:10:46Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.35/akarin-release-x86.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"677dcc1a731ed874ae9da2015838e409fbacdfa5111dfbf82966f9b63ae2b528"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.35/akarin-release-amd64.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"29d7757a1e733364a3481a2e9bf9579db764a4304a397d5f3e9dfde01d635bb1"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.3",
+			"published": "2021-05-26T15:24:22Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.3/akarin-release-x86.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"42734db6615c09e7e837d05b6f2559038ae52be66bfe87629c09d6c8aa4c5473"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.3/akarin-release-amd64.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"60ca10caa70684b9bb489f857c065b750ee7ae2d70c90cea3d3c1469ce9b08ea"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.25",
+			"published": "2021-05-26T13:06:59Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.25/akarin-release-x86.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"4556bea87b957a3fffdf2b24850399c7e21201ebf3e667162183b9bf1c06980f"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.25/akarin-release-amd64.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"69dd316838d8a58d5d004e057322d73a74f02c0dc4961b68c254cec9f8f66632"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.2",
+			"published": "2021-05-23T11:46:31Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.2/akarin-release-x86.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"fdcc81f99631f36c9868d354a363535079553be5fb05df12e43b33a7bf310a35"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.2/akarin-release-amd64.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"f5e5b83848c2ae5d6f1ceb3c182e9218af1a421502926039f83c961fa4eea429"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.1",
+			"published": "2021-05-20T10:24:03Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.2/akarin-release-x86.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"fdcc81f99631f36c9868d354a363535079553be5fb05df12e43b33a7bf310a35"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/vapoursynth-plugin/releases/download/v0.1/akarin-release-amd64.zip",
+				"files": {
+					"libakarin.dll": [
+						"libakarin.dll",
+						"14d4d18b27f46ad116527c582d2e70ff0873b25b1288cdad195e29dc36ecb3b3"
+					]
+				}
+			}
+		}
+	]
+}

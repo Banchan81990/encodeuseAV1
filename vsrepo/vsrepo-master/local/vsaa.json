@@ -1,0 +1,260 @@
+{
+	"name": "vs-aa",
+	"type": "PyWheel",
+	"category": "Resizing and Format Conversion",
+	"description": "Wrappers for aa/scaling plugins and functions, aimed to have compatibility with vs-kernels scalers.",
+	"github": "https://github.com/Jaded-Encoding-Thaumaturgy/vs-aa",
+	"pypiname": "vsaa",
+	"identifier": "vsaa",
+	"modulename": "vsaa",
+	"wheelname": "vsaa",
+	"dependencies": [
+		"vsutil",
+		"vskernels",
+		"vsrgtools",
+		"vsmask",
+		"vsexprtools"
+	],
+	"releases": [
+		{
+			"version": "1.12.3",
+			"published": "2025-11-05T12:44:57.613808Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/12/f2/b4090922d134b2879eb4073b76e32171b740de67bc488622c62903cceb1e/vsaa-1.12.3-py3-none-any.whl",
+				"hash": "59b8a5d85a3af4f97a69237df1539881ed6396e5851b3b39f3420f7ae6595363"
+			}
+		},
+		{
+			"version": "1.12.2",
+			"published": "2025-02-13T14:30:04.845352Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/8c/e3/cac0797f6e6354a153fe8e1db63d7659628b0eab21c1ddd73994b57bc03c/vsaa-1.12.2-py3-none-any.whl",
+				"hash": "f9e3ff6883517767f5320298b528fad90231a2894e3840865c7858e7a9764e73"
+			}
+		},
+		{
+			"version": "1.12.1",
+			"published": "2025-02-10T02:00:40.948413Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/24/05/5bd9b4b24f2ed72521765299133edd3cad5ab5388edfe801dcf7f7f2952a/vsaa-1.12.1-py3-none-any.whl",
+				"hash": "57dc674991c20ce9f8a9d8559b227449880044ec155209ad3b9dccb7fbe9fc1c"
+			}
+		},
+		{
+			"version": "1.12.0",
+			"published": "2025-02-09T23:29:54.406444Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/b1/2e/293e197a3e7b6e28ee98bcd838d2f222567fbcf62fc947fd36424624188f/vsaa-1.12.0-py3-none-any.whl",
+				"hash": "62d5a1ca9d42e9a848acaf188030b73a70e5b8a688e367411965fac574172818"
+			}
+		},
+		{
+			"version": "1.11.2",
+			"published": "2025-01-17T10:53:49.162444Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/04/98/edcafb11b8f2ca9649a08bb14837e52ef59d7040e69b2bd24bea37ca563c/vsaa-1.11.2-py3-none-any.whl",
+				"hash": "1c970b993eb536a9e2801ec82fb8b3ced621cda7429efae3cbeb9a423359098c"
+			}
+		},
+		{
+			"version": "1.11.1",
+			"published": "2024-12-06T07:07:16.425552Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/dd/b3/dff96d8ea6609beed4172a444896b7de1459b46d087682d6958cde75e6d9/vsaa-1.11.1-py3-none-any.whl",
+				"hash": "e1415a883970a16d203da0d77da60017cc710ce4775654c68b655f7aaeb7316a"
+			}
+		},
+		{
+			"version": "1.11.0",
+			"published": "2024-10-10T17:52:29.597353Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f6/4a/5b102a02727d4503538be8fd7b83a1587cea597196278a8847f36597597f/vsaa-1.11.0-py3-none-any.whl",
+				"hash": "1b8d3500457e38fe80cc4d07f7cfab476f9b7816786204cf8323aa13d6580157"
+			}
+		},
+		{
+			"version": "1.10.0",
+			"published": "2024-06-17T13:46:28.478578Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/8f/ed/01203e0e1f7fae12b1e273536e373a3ddbfdcdfa9b65672c3611f1251dfd/vsaa-1.10.0-py3-none-any.whl",
+				"hash": "d20624d50efe3f77adab1fbc2f4fa5e394ce5efaf05256a8e87b684a413d5692"
+			}
+		},
+		{
+			"version": "1.9.1",
+			"published": "2023-10-30T15:46:57.943469Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/7c/f3/d6a4dc28dd05712f18dc779efe1ab80a6a88b4fa01ae0d13a3d1b32a997a/vsaa-1.9.1-py3-none-any.whl",
+				"hash": "b63b7ce4442f3dae24c663767122c2c03fe97f6ebc2dc70a8ecac503a9a427d4"
+			}
+		},
+		{
+			"version": "1.9.0",
+			"published": "2023-10-29T18:36:11.108824Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/b0/55/7b32a21485a48e7f4494fe2db1d900e5a6bebf172129044f7c8d87185809/vsaa-1.9.0-py3-none-any.whl",
+				"hash": "f3f710c5b450a1221be9219f58c7e972bfe36f8a2c9117c2d37f6472af0f43e2"
+			}
+		},
+		{
+			"version": "1.8.2",
+			"published": "2023-06-20T14:47:03.975523Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/b2/94/f4c67df3c8d2377eafebf13d90d69fd049b6adc12b49290249ac44653316/vsaa-1.8.2-py3-none-any.whl",
+				"hash": "8a5c7233f52505f430a1cd6b76b04fa09d59e35749a74747190087e3aba43977"
+			}
+		},
+		{
+			"version": "1.8.1",
+			"published": "2023-06-20T14:42:09.712467Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fe/50/63d72951e19baabc1aaf2e9415fc0d53eb9910ce8b6529435ee9ceed1ce8/vsaa-1.8.1-py3-none-any.whl",
+				"hash": "6b3413af1202ea61e930cc3068a15d894a937bbb47f8b2943ace371d29aba8f8"
+			}
+		},
+		{
+			"version": "1.8.0",
+			"published": "2023-06-05T14:02:42.506610Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/37/41/1b3905c9bdd759eee579b734526eedbd52390e27dab2f7bc62253d8caf56/vsaa-1.8.0-py3-none-any.whl",
+				"hash": "3f596a2df8ab91f67658b8b4b89d78b5047236d509b0aa7931ce32f02f5f7577"
+			}
+		},
+		{
+			"version": "1.7.0",
+			"published": "2023-05-04T21:58:51.504460Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ea/d6/7278da6c4abbe1ae1500aa57cfc95b4882d749cfea256df07f3c678377f8/vsaa-1.7.0-py3-none-any.whl",
+				"hash": "8c21828bff540de23cb66af5dcde8bf88c9f8ea392843a7457afeef4b33f1d89"
+			}
+		},
+		{
+			"version": "1.6.3",
+			"published": "2023-03-26T17:39:15.707034Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/cd/cf/a5516b5645c1b88fb7944d73356f379467dabf15bc7cd431f03dab5d8d3e/vsaa-1.6.3-py3-none-any.whl",
+				"hash": "5f3f6d0fe2febb434de045b3b6bb4964fee93029aacb61ba140b25bfbf047d8d"
+			}
+		},
+		{
+			"version": "1.6.2",
+			"published": "2023-03-18T13:07:07.889895Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/8d/a1/2e143320e5d5c2626de57f7f96a181c4176bac5788fd3759086d3d5c37bd/vsaa-1.6.2-py3-none-any.whl",
+				"hash": "932b5cdaf7ba5dbb830521bd70067afb5cf49b18874c3e50be7a62d03933dfe0"
+			}
+		},
+		{
+			"version": "1.6.1",
+			"published": "2023-02-26T22:29:30.778431Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e3/d6/68efc101c1247843bbe6c0b4a261a05b59d0b0a24fdd1eed20ccc9a6bd23/vsaa-1.6.1-py3-none-any.whl",
+				"hash": "dba78ca7b07abcefee1a87d7d48fb26108e5671ebd06a087e73c411f0dec39cc"
+			}
+		},
+		{
+			"version": "1.6.0",
+			"published": "2023-02-10T11:30:53.476719Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/7c/eb/279e800fabe89310de1964b1f78299042ad732c52b45c06ccd155052a553/vsaa-1.6.0-py3-none-any.whl",
+				"hash": "0914619cbbc49dc12f7d4aa006be4ea4f7699cbf79a03b6ee968ebf6ff44e3ab"
+			}
+		},
+		{
+			"version": "1.5.1",
+			"published": "2023-01-04T21:59:31.394976Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/31/c2/03b3a27ce927983ce5d1c968db32d7c7405d3e49d1f78c9cc76ab94f5007/vsaa-1.5.1-py3-none-any.whl",
+				"hash": "92025d48d280724f18089c5e70a122977ab7c617af7ca3ee42ad84cd60e4032c"
+			}
+		},
+		{
+			"version": "1.5.0",
+			"published": "2022-12-22T16:13:39.885336Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/0a/5e/03891301589fa900b65314d6e07a44db47d46a3c1c2b139eb3f680dfdced/vsaa-1.5.0-py3-none-any.whl",
+				"hash": "9c8789521788c89de30694a0b89ed2ff92acfdb6db558990fad113aa64e3b851"
+			}
+		},
+		{
+			"version": "1.4.3",
+			"published": "2022-12-08T18:19:50.169021Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d4/3d/49c86daca970e299ec733c99a803fd72ef56243500256b74c57d067fff3b/vsaa-1.4.3-py3-none-any.whl",
+				"hash": "bb856c8c7fb706fb990d10c63d6f7263ebf1e6b35a720ffadfbfefb83f824c22"
+			}
+		},
+		{
+			"version": "1.4.2",
+			"published": "2022-12-04T08:57:03.717966Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c9/3f/3fa7217009712d7e04f3085985e5573b187037fc11c5274cfd926f6d7912/vsaa-1.4.2-py3-none-any.whl",
+				"hash": "e188b53213dee36b7e24bcb24b25e03d606def79d0d7157af733fe32eb51320e"
+			}
+		},
+		{
+			"version": "1.4.1",
+			"published": "2022-11-13T21:20:25.192297Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6e/80/9b4197e3b6bed4241fbd47d74a0e8cdc1ad254cb934bc8c85207eaba6d43/vsaa-1.4.1-py3-none-any.whl",
+				"hash": "c3162ec972b566cb9c3cea4452286757564558ff1803315fe2466005dbe0bbe8"
+			}
+		},
+		{
+			"version": "1.4.0",
+			"published": "2022-11-12T10:44:54.555703Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/86/72/6682762604467189f464cd02a87dfa528a6d716bed43ba984591cbbb6d8a/vsaa-1.4.0-py3-none-any.whl",
+				"hash": "9e3d3143e5ed7ce580a0030557d03bca0d8d81ab7caafa63213bb89e872249a9"
+			}
+		},
+		{
+			"version": "1.3.0",
+			"published": "2022-10-17T10:43:39.576317Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/5f/ab/a80a9e217a526cf2e5528b8f8894821864fbe77a91d78063c6996d04c9b9/vsaa-1.3.0-py3-none-any.whl",
+				"hash": "77f77a1451f31edf509cfbc0478559a57e51bdb5ab27c4db9e718e282678b570"
+			}
+		},
+		{
+			"version": "1.2.1",
+			"published": "2022-10-14T21:15:55.503017Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fb/9a/1b2529cfca9bc8f5a9eef2af42ff66d955646d0f7613962577cebd2182ff/vsaa-1.2.1-py3-none-any.whl",
+				"hash": "9e875109f35fecdc599398d246d6092bd80016b28f3341c32348d9e247259047"
+			}
+		},
+		{
+			"version": "1.2.0",
+			"published": "2022-10-06T11:01:17.892955Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e1/7a/1e912a971e7c69748bfb51726b3dae99bb20c85c09d27ba92fc8d8170611/vsaa-1.2.0-py3-none-any.whl",
+				"hash": "2682008814cacb0f329a06dab3864c2921a85b8b31496dd48e337fb0a9305790"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2022-08-08T18:33:31.219874Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6a/ad/1da641486e00e547411eee9dac91bf5f334f56ac5580d750d093fbfc8c82/vsaa-1.1.0-py3-none-any.whl",
+				"hash": "d9b018ca43f2a66b595dcb3beb8eb6242fb0cd2806c371d8caea7b3a376b3b41"
+			}
+		},
+		{
+			"version": "1.0.1",
+			"published": "2022-07-29T23:18:44.833256Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ef/60/0862fe089b53d754584d2c5cd2daa0fca97d344cfe46bb13c90b7ac6b488/vsaa-1.0.1-py3-none-any.whl",
+				"hash": "2fa5ee2f3b0e0b305c252b2e2ed85e7e5227bc2737642139a4722ab658a5b6b0"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2022-07-26T16:51:45.731531Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6a/6a/33948ae8dba338068ba92ec79a36063cbba51f922c078fea5e162bd94236/vsaa-1.0.0-py3-none-any.whl",
+				"hash": "4fc6e3c2fc2a1b4e9948d18292f789ec45fd4179e6e91403c4154a2b61374472"
+			}
+		}
+	]
+}

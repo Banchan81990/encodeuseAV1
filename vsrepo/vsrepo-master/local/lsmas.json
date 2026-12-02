@@ -1,0 +1,1290 @@
+{
+	"name": "LSMASHSource",
+	"type": "VSPlugin",
+	"description": "A general source plugin based on FFmpeg. Can open MP4, MOV, ISO base media without having to create an index file.",
+	"doom9": "https://forum.doom9.org/showthread.php?t=167435",
+	"category": "Source/Output",
+	"identifier": "systems.innocent.lsmas",
+	"namespace": "lsmas",
+	"github": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works",
+	"ignore": [
+		"r935+2"
+	],
+	"releases": [
+		{
+			"version": "1282",
+			"published": "2026-03-26T19:20:39Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1282/L-SMASH-Works-r1282.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"3604358452864e552803a78baee684a899cf04ff8f123a231f8f0872c92f37fa"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1282/L-SMASH-Works-r1282.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"612942ac919b26ad9bb0929b415d97ff840d834a9d9ebee00fc62a453c8606fc"
+					]
+				}
+			}
+		},
+		{
+			"version": "1278.0.0.0",
+			"published": "2026-02-12T20:56:11Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1278.0.0.0/L-SMASH-Works-r1278.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"fa53ede7e3799edd14f01ff20c50f66b395755979625502d4904d1152a06d24c"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1278.0.0.0/L-SMASH-Works-r1278.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"bdb5439d130bc8351255822c5266837be9c5575f1e8d324f6726740edfd007dc"
+					]
+				}
+			}
+		},
+		{
+			"version": "1266.0.0.0",
+			"published": "2025-07-05T21:20:53Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1266.0.0.0/L-SMASH-Works-r1266.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"d76ed1c719672dbcb496ff8b92f1edb11c96e319e9b5705d2921f272e73b02a4"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1266.0.0.0/L-SMASH-Works-r1266.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"5d5fae67e930558e1e6720da038b0326fc35ff8c10292616c4018c2619e0a2a7"
+					]
+				}
+			}
+		},
+		{
+			"version": "1262.0.0.0",
+			"published": "2025-06-30T19:45:41Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1262.0.0.0/L-SMASH-Works-r1262.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"4bfdfad74bb1181a93efce146ba1fc1ae42b9cfecbd1365a8ac083a14913eb3e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1262.0.0.0/L-SMASH-Works-r1262.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"d164c2e55aa4fb624376c29664b0d7b270ad961a95c434aeea225ce0809445d0"
+					]
+				}
+			}
+		},
+		{
+			"version": "1253.0.0.0",
+			"published": "2025-05-04T21:33:42Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1253.0.0.0/L-SMASH-Works-r1253.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"cb25e62080e35dc73e2f519479c364606b8abfa4922d36188af1d5db8590b717"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1253.0.0.0/L-SMASH-Works-r1253.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"d01e780e75bde18353eb4f4acaf33c0df74aed97fe5dd17ce12e8c99678749e4"
+					]
+				}
+			}
+		},
+		{
+			"version": "1252.0.0.0",
+			"published": "2025-05-01T05:07:59Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1252.0.0.0/L-SMASH-Works-r1252.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"f7306715bb14a42d6adacd68136e8ab3b273c5cd2c7bea30d53fead639cf4e50"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1252.0.0.0/L-SMASH-Works-r1252.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"85ec9de74c6b37dc3b1be2115b365cd632caeb4fde2c0d7ba6e2c610f9f68f39"
+					]
+				}
+			}
+		},
+		{
+			"version": "1194.0.0.0",
+			"published": "2024-04-08T02:14:16Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1194.0.0.0/L-SMASH-Works-r1194.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"deb180ee2b1a854954621f80d8acf28dc529cba9d3fffdc2bc8d794bdcd5a4d7"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1194.0.0.0/L-SMASH-Works-r1194.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"ca008700fb240eff2d5f1012f26a57c4188f4c4e0d893fc981c421a7a194de8b"
+					]
+				}
+			}
+		},
+		{
+			"version": "1192.0.0.0",
+			"published": "2024-04-07T01:25:54Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1192.0.0.0/L-SMASH-Works-r1192.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"02cf581189b9634f0f010474653e75f7227227110292540a7de375f8748c8c41"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1192.0.0.0/L-SMASH-Works-r1192.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"eb21d1c4248c150d7a988630758769e41ae63674b7cd4187edb188488f7a04b1"
+					]
+				}
+			}
+		},
+		{
+			"version": "1187.0.0.0",
+			"published": "2024-04-02T05:17:32Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1187.0.0.0/L-SMASH-Works-r1187.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"704f2fdec217c015eada5f32e76a37773e3dadf8b81b6749406b7c6d924c0a1d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1187.0.0.0/L-SMASH-Works-r1187.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"ba56dc68f5b3334eec9821593bc08a962d02adb3f77c03308a19db568354e4ad"
+					]
+				}
+			}
+		},
+		{
+			"version": "1183.0.0.0",
+			"published": "2024-03-17T15:46:11Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1183.0.0.0/L-SMASH-Works-r1183.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"2db9d6a25536ee06972433b323a60667f09b22715348af3eb76e9242c247ff91"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1183.0.0.0/L-SMASH-Works-r1183.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"70038d8fd8d8f90c7c6d6a76f59c8c559ba80a1f25716709aca56fc011aff20f"
+					]
+				}
+			}
+		},
+		{
+			"version": "1170.0.0.0",
+			"published": "2024-03-04T05:07:02Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1170.0.0.0/L-SMASH-Works-r1170.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"a88f66323dcd93e8d5f267dcbe05b6d57c2cb4598f8e4c34d58508dba843cd4d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1170.0.0.0/L-SMASH-Works-r1170.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"655a835a7a4f16813f20b4ba9c8fe8e60432de4638b1130e74decd6620257b20"
+					]
+				}
+			}
+		},
+		{
+			"version": "1167.0.0.0",
+			"published": "2024-01-12T12:19:03Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1167.0.0.0/L-SMASH-Works-r1167.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"16477167f0c2360545c8be068d544cee82b5296fa40f2be60c32d98c1bd8c10d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1167.0.0.0/L-SMASH-Works-r1167.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"f77624ec1d72a452d7fb90aa3899936187975c21f80e342a835aaef94d142c89"
+					]
+				}
+			}
+		},
+		{
+			"version": "1164.0.0.0",
+			"published": "2024-01-06T06:03:58Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1164.0.0.0/L-SMASH-Works-r1164.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"d25bc38bbaafd298d6331db194f885caeb142ff9d90045ff2b4ef10cd999f652"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1164.0.0.0/L-SMASH-Works-r1164.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"f151e5d5e22e1289c63d6db0d984443099851420cba85901f02fd4322ea5474b"
+					]
+				}
+			}
+		},
+		{
+			"version": "1161.0.0.0",
+			"published": "2023-12-24T02:38:06Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1161.0.0.0/L-SMASH-Works-r1161.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"9c52a57a4412e0d897e8efa23f6fd034167a8bd3c109c71f8797a91521854291"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1161.0.0.0/L-SMASH-Works-r1161.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"5150a1109ed7b066e63eb66c26081d8018c05be1ddbbcd8bcb393ee94b39867f"
+					]
+				}
+			}
+		},
+		{
+			"version": "1160.0.0.0",
+			"published": "2023-12-14T20:12:02Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1160.0.0.0/L-SMASH-Works-r1160.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"47c4ea80a601929198f0a5161f6b54ee9509988eaf848bac295531c2db7acf27"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1160.0.0.0/L-SMASH-Works-r1160.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"55e773e83791abc43ad368b239075893fe1a1a390aa305788ea87bcf2b082c6c"
+					]
+				}
+			}
+		},
+		{
+			"version": "1156.0.0.0",
+			"published": "2023-11-17T13:10:29Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1156.0.0.0/L-SMASH-Works-r1156.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"0a0396cfb29b7ea01f4c175df0c9566f6e8cc889015a3b07d05c56785e4b002e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1156.0.0.0/L-SMASH-Works-r1156.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"1997a96f7f7da6d667e8eb98a590ec50b8cee3e82f42864dd24fcccd6d096019"
+					]
+				}
+			}
+		},
+		{
+			"version": "1147.0.0.0",
+			"published": "2023-11-06T03:29:14Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1147.0.0.0/L-SMASH-Works-r1147.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"3e586c694dc9bbe8a24d34a24ec4d58143e9e7c58ca1f0c16354e3c8c403b403"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1147.0.0.0/L-SMASH-Works-r1147.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"ff4885691a4950e6536628b4ae4329c4e534d0570fc6056f14f12cc89303019d"
+					]
+				}
+			}
+		},
+		{
+			"version": "1144.0.0.0",
+			"published": "2023-10-09T22:22:50Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1144.0.0.0/L-SMASH-Works-r1144.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"66702a94516070ede1b188263b7dcc7faf793c1e9528d889803d4889f77b7c51"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1144.0.0.0/L-SMASH-Works-r1144.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"944a9eff9c399d56fb834ee0cf6ad0d7f2120f1d67d1ea15520666e89c469341"
+					]
+				}
+			}
+		},
+		{
+			"version": "1141.0.0.0",
+			"published": "2023-10-03T17:25:58Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1141.0.0.0/L-SMASH-Works-r1141.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"865455f0329bd6dcee958d25d25cd12c53f326b2d5f5f45b71d57496a6c80357"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1141.0.0.0/L-SMASH-Works-r1141.0.0.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"59bfdd0b27eb9d8331d56c3601bf8f4201af99d137db622192f48634428cd990"
+					]
+				}
+			}
+		},
+		{
+			"version": "1129.0.1.0",
+			"published": "2023-08-06T16:33:53Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1129.0.1.0/L-SMASH-Works-r1129.0.1.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"f71b0d8b2ade867554e116b4e2ce8cef70201d0cd97c5505963018261c2bb99a"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/1129.0.1.0/L-SMASH-Works-r1129.0.1.0.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"d30593144632f61b915978975b326818154734f0ac6754a4d5328a7314d4210e"
+					]
+				}
+			}
+		},
+		{
+			"version": "20230716",
+			"published": "2023-07-16T08:02:36Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230716/L-SMASH-Works-20230716.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"e40c37a74641352f18652b2acae8a949a199a17991739ed53424d75bb58ca365"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230716/L-SMASH-Works-20230716.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"0f437b19451b6e50983a5f9e6a3cb9dfc2b725deb4071b73c99fbf507ffc56f4"
+					]
+				}
+			}
+		},
+		{
+			"version": "20230611",
+			"published": "2023-06-11T00:56:13Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230611/L-SMASH-Works-20230611.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"bf69d10903eebca8aa687ab48babc57580990c3aa2eb94dff0907568ffd6fbf7"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230611/L-SMASH-Works-20230611.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"6ff085265ed68af7135e1aa3b55327dcb8ddc4a0798864d5fcf9b8d4c1b0960e"
+					]
+				}
+			}
+		},
+		{
+			"version": "20230507",
+			"published": "2023-05-07T22:49:46Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230507/L-SMASH-Works-20230507.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"d00af56644b5c6f9b96a51e4e899780e80fdda30d921b0839315ac6017fa9136"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230507/L-SMASH-Works-20230507.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"721f4574de07fd7c70903027062613e82afe6b6ab5648cea243c2965f15a4ae4"
+					]
+				}
+			}
+		},
+		{
+			"version": "20230430",
+			"published": "2023-04-30T22:41:38Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230430/L-SMASH-Works-20230430.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"a9cb7f90b0d432e78b7a7e94e8e60bcb26f4bb3eb0ecd3575eb89d249118186c"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230430/L-SMASH-Works-20230430.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"a66db9bc2fe5532dbbf42dafccb409ed00afe644f3bfe417d89b0ca943320d8a"
+					]
+				}
+			}
+		},
+		{
+			"version": "20230220",
+			"published": "2023-02-20T17:04:05Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230220/L-SMASH-Works-20230220.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"32b0a3390481ae09392ff0270cc226e72927ca85bb166974483d629a02f8fb6a"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20230220/L-SMASH-Works-20230220.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"b16a1ae2ebe615788a198f0f72c7f1526e4668f73786383ae83a8e5df97b86ad"
+					]
+				}
+			}
+		},
+		{
+			"version": "20221109",
+			"published": "2022-11-09T09:50:53Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20221109/L-SMASH-Works-20221109.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"26bf9f02cf9828693d8c7972ac98fde8fb93f4c995156c1875a4b50aac56bdec"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20221109/L-SMASH-Works-20221109.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"c4cc4aa295ea7cdd00daacf014f3070b92521c4ab9eeeff13ae15433e7c92e11"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3j",
+			"published": "2022-10-09T07:25:47Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3j/release-i686-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"d3964ef843bee67ec584047599dad008a5a853c66134126c5995c85a6ab36418"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3j/release-x86_64-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"b90e00626c4a367dacfab913e8953f19f1f3e20f409c1c230fed62f595dd701f"
+					]
+				}
+			}
+		},
+		{
+			"version": "20220505",
+			"published": "2022-05-05T01:09:23Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20220505/L-SMASH-Works-20220505.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"7c7968550a1006bab31b63bee4b7f3ed9dbbd39b99d16b83dd66b8978204aa5a"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20220505/L-SMASH-Works-20220505.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"0c70dbd3e5ecb11bdb59c76920eac2e9b726c73cb1e6cfbf6a6cfad05682f1d0"
+					]
+				}
+			}
+		},
+		{
+			"version": "20220406",
+			"published": "2022-04-06T21:17:53Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20220406/L-SMASH-Works-20220406.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"7f766ca4ca7d8af686442eace9d83e0f135e37d67a3561c05f27aa5d5ad48bec"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20220406/L-SMASH-Works-20220406.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"70140eeefb4ff267c625b2ce6721ab9c95f3666d52d0312862184e75a9d9750c"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3i",
+			"published": "2022-01-28T01:12:13Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3i/release-i686-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"10c98b320931f780ad548a12bfb5ac72ce3a3245dd115fcf49adf5cc0be3df9f"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3i/release-x86_64-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"88fc52983f82a35890aab3395791cade8f876df2108289c91ef4c1cbbb12b27b"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3h",
+			"published": "2021-11-29T10:17:17Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3h/release-i686-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"37ea42c965c5a55474f9dbcd640899bbc64ad59ee07a1a9ca7149f6bc8e9ab3d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3h/release-x86_64-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"b2bab2b483dd7a010762771ab2ed359fc66424278f7a9129b6d8980782ae6a90"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3g",
+			"published": "2021-09-26T20:07:08Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3g/release-i686-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"38ddb40861d51c523478a85d4864648c6417bf31e3b6e4616687207b3ce1c8bc"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3g/release-x86_64-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"e0190ba85ec8af2b1905a105e7b9a0a899bff16101ec16b86e76d45e09199e44"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3f",
+			"published": "2021-09-08T11:31:01Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3f/release-i686-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"e70a85bd9d065aa1b60804508509c48bc275ab16b3026b8519b529ff043877e5"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3f/release-x86_64-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"3aabd5b1c76b3314e77758120b26ce38a7ba3ce80ce9c3ebb9100cefe263fac7"
+					]
+				}
+			}
+		},
+		{
+			"version": "20210811",
+			"published": "2021-08-10T21:44:45Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20210811/L-SMASH-Works-20210811.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"cb34c8a7270472b0f56d3e807f8af2debccea5ebc782c5e4cfefad174b1dc0ad"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20210811/L-SMASH-Works-20210811.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"c2244d9c689704d6b1f9177168ea817e8580d7da4cec8a6ae5f1974ad54bb5df"
+					]
+				}
+			}
+		},
+		{
+			"version": "20210729",
+			"published": "2021-07-29T12:13:42Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20210729/L-SMASH-Works-20210729.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"9564c93230d251feafe9d241808c8f0193fa6ab6149e162d29f102de28c9b768"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20210729/L-SMASH-Works-20210729.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"bbafd32bd9f055d2dc4f5dc800aaeec75a2682695d7c36434ba6ffb1eb6edb2e"
+					]
+				}
+			}
+		},
+		{
+			"version": "20210728",
+			"published": "2021-07-28T10:42:03Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20210728/L-SMASH-Works-20210728.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x86/LSMASHSource.dll",
+						"99952ab81cae6c05ed9a03d93db5f3987b099282a36af99d48a9006ae11dd70c"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/L-SMASH-Works/releases/download/20210728/L-SMASH-Works-20210728.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"x64/LSMASHSource.dll",
+						"06662388d15a26980912c0488bf80c729a0f135e3d1c2d5dddb044decfc39ee0"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3e",
+			"published": "2021-07-27T19:24:55Z",
+			"win32": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3e/release-i686-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"a5b3bf9e2c87f6e99163a5e57d22176dd3a8e1781032d63699f14e5c14f084ff"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3e/release-x86_64-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"c686d0a17a5131f6f5601836ef104049f5154dac2dc65c02de54dfdfe8bedece"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3b",
+			"published": "2021-07-13T08:26:24Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3b/release-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"0bcb82e3de7bf21011b712b14a332fe767155545569ed43d08a7b9a00ffb655b"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.3",
+			"published": "2021-06-22T23:15:39Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.3/release-cachedir-cwd.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"99192a6d6c5b34e0f7d941b51fbf9d0a9df5d77cdb65e33a7f8887c62a59c805"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.2b",
+			"published": "2021-06-04T12:31:20Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.2b/lsmas-x64-vA.2b.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"31b3a3d7032050cbc6223bec3eb8a2970224ed6c943ece1c40cab81d1150496e"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.2",
+			"published": "2021-06-03T19:00:35Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.2/lsmas-x64.zip",
+				"files": {
+					"libvslsmashsource.dll": [
+						"libvslsmashsource.dll",
+						"5d15609690865280171b2ee7a0644a4dc506d460fb872eb3f68e1d6dc7125142"
+					]
+				}
+			}
+		},
+		{
+			"version": "vA.1",
+			"published": "2021-05-28T17:06:43Z",
+			"win64": {
+				"url": "https://github.com/AkarinVS/L-SMASH-Works/releases/download/vA.1/lsmas-x64.zip",
+				"files": {
+					"LSMASHSource.dll": [
+						"LSMASHSource.dll",
+						"ebe4ef3e9de348fce8d498824ad394a14ada97f69f2cca0571ae19a3deda55d9"
+					]
+				}
+			}
+		},
+		{
+			"version": "20210423",
+			"published": "2021-04-23T04:13:12Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20210423/L-SMASH-Works_20210423.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"94a7824115947a544dbb359bed12a1a287c4d3d812bc9b44abc67826a15dd094"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20210423/L-SMASH-Works_20210423.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"28284eefb03ba5e9e73e5c444db7994ae2b5449596413cfa6326870ba57c444a"
+					]
+				}
+			}
+		},
+		{
+			"version": "20210421",
+			"published": "2021-04-21T12:35:17Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20210421/L-SMASH-Works_20210421.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"22e2ac309b9c62014646251ef693a1081e06ba2a001035c230e9ff15afa9897b"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20210421/L-SMASH-Works_20210421.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"ed4b52409d285d419288998b4853a55b9520090a3a4410f0e83a1caa87bc70de"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200728",
+			"published": "2020-07-28T00:32:59Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200728/L-SMASH-Works_20200728.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"ab92db5702c2a7b8ae9c9f032d3220777a71525073fdee54e0a58ea212de3ce1"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200728/L-SMASH-Works_20200728.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"0f99ac85b10414b18e7bf8bc93b9a3c51d2f45952e813ec2ea29ce87c957fa0a"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200726",
+			"published": "2020-07-26T12:31:04Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200726/L-SMASH-Works_20200726.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"c80ea9fd4e9d7cc4b72b581e51a00b06a88210eaef54d6222ff581de88fd878e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200726/L-SMASH-Works_20200726.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"3a7a49baf123f05e26e50ee84d8e72325984d18be6d74e3803455ef60423255f"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200531",
+			"published": "2020-05-31T12:57:16Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200531/L-SMASH-Works_20200531.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"42d1ee228451b2a6e0e66aeba621131cf7ccb638a9b19955c802c575a5067a74"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200531/L-SMASH-Works_20200531.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"5dc1f1f704bc346bb6b13f9360a63b96f6b797f78a96f5b1b567a85f90bf3c58"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200322",
+			"published": "2020-03-22T09:48:11Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200322/L-SMASH-Works_20200322.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"040c6287c63521c3b091d99b9d277cb604d4b462f38edbc11df7fba020ee701e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200322/L-SMASH-Works_20200322.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"64e96efbd9e6e63b1610dc67cd5c81c09577e6ed04adf5b2fbf23600f3f24aea"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200207",
+			"published": "2020-02-07T12:26:21Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200207/L-SMASH-Works_20200207.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"38faf6a95496b6ec8bc614417fcd516bc6c111245a3fda92305507e687f8dfd0"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200207/L-SMASH-Works_20200207.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"b8be980ff39e84b9a0139c7552a581c052609dffc235e54f7fe16a338646b2cf"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200118",
+			"published": "2020-01-18T15:24:18Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200118/L-SMASH-Works_20200118.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"10a48434d72055bb6544f3c6375ac59ae546ef858c4b9819b856bc1339cd0a8b"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200118/L-SMASH-Works_20200118.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"8a861448dfeda28e066dbfdc02381119f18a94f1a9d5ecf3562f6b49bbc3891f"
+					]
+				}
+			}
+		},
+		{
+			"version": "20200111",
+			"published": "2020-01-11T12:45:44Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200111/L-SMASH-Works_20200111.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"5b649848516fa2af53cf3c6e80e2122aabdc1a6a029099d00c7824879d9d4107"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20200111/L-SMASH-Works_20200111.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"68ea59b964701bbf0a44912fb25c48e4ab52012fd807b58236a8fb7efa443ec0"
+					]
+				}
+			}
+		},
+		{
+			"version": "20191127",
+			"published": "2019-11-27T16:48:40Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20191127/L-SMASH-Works_20191127.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"f04b148b0325024950d63181668b2bab63e7ddc10ba163d261dd4a5388953055"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20191127/L-SMASH-Works_20191127.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"5bf519a18a017bb6faf1ee6a644c527f7688d8b0acc2102a6608fe2b9bf3348e"
+					]
+				}
+			}
+		},
+		{
+			"version": "20191116",
+			"published": "2019-11-16T09:19:28Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20191116/L-SMASH-Works_20191116.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"269f7a41358ada5cf0073a7b559402cc00b366adf8641cdde8caf042f09f6c87"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20191116/L-SMASH-Works_20191116.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"215096b7ec2cb659f2f2b4867efc8cd27ca6180d3e318c505b3c55f461b385b8"
+					]
+				}
+			}
+		},
+		{
+			"version": "20191115",
+			"published": "2019-11-15T08:23:30Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20191115/L-SMASH-Works_20191115.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"2f7392ccc9da63674d3e8bf05849a006c517376a155d3bfeb3d8b3ecf029e987"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20191115/L-SMASH-Works_20191115.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"93836688f8fc67be32087d86c2b44ad48f64631ac521eb27c72ec7ef31a59db0"
+					]
+				}
+			}
+		},
+		{
+			"version": "20190917",
+			"published": "2019-09-17T08:14:38Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190917/L-SMASH-Works_20190917.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"5664d2b8be1a9f3ce543aff443520c188186a4790faffec2a4ab979a56baacb0"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190917/L-SMASH-Works_20190917.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"0603e0b5b5102da061f72875d6f7a960fa6fc9cbc4c596bee92933d37986b7e1"
+					]
+				}
+			}
+		},
+		{
+			"version": "20190914",
+			"published": "2019-09-14T11:50:55Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190914/L-SMASH-Works_20190914.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"e56a0689fa086d3de8effe9c2a0bb3572794f6dc8f98ce0cc55a1fce40d6c500"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190914/L-SMASH-Works_20190914.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"7d97ab72e044f629fab9cad3b7e792123c1fb427b350a3518de7497405cd42ef"
+					]
+				}
+			}
+		},
+		{
+			"version": "20190910.1",
+			"published": "2019-09-10T15:13:25Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190910.1/L-SMASH-Works_20190910.1.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"e0fda3dbb5b0180e66e5b9531a649eb3dc1970e168525316a3aeadedf94d0206"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190910.1/L-SMASH-Works_20190910.1.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"4ec0ea125a7ae286b65c7f6eb2fccd9706d4740930d72e2ee6c1d4ecf6bb071b"
+					]
+				}
+			}
+		},
+		{
+			"version": "20190910",
+			"published": "2019-09-10T07:01:17Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190910/L-SMASH-Works_20190910.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"e3b26cc287f875ccadd507ce399470cd2bf55dca3920ee35c5d1a3b47b898148"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190910/L-SMASH-Works_20190910.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"11fbfe13f9ea54636335b67c230c4d797bbd0ff256664db0eb900800dbc265a4"
+					]
+				}
+			}
+		},
+		{
+			"version": "20190906",
+			"published": "2019-09-06T03:28:39Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190906/L-SMASH-Works-20190906.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"cf53ab0d555d337f79663ab1286c9afecfc1e0c2ae883ff96a1d32527462124d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190906/L-SMASH-Works-20190906.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"eb80f9948a0ed884d9b6706bb0dca4c02e5ca774b3822e8d4461bbaae99a1d86"
+					]
+				}
+			}
+		},
+		{
+			"version": "20190903",
+			"published": "2019-09-03T13:18:52Z",
+			"win32": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190903/L-SMASH-Works_20190903.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins/LSMASHSource.dll",
+						"8f807d9a6f3a1ecf9fbd6e6f1d8060ac68a89dadaa46bce214fefc446dadd265"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HolyWu/L-SMASH-Works/releases/download/20190903/L-SMASH-Works_20190903.7z",
+				"files": {
+					"LSMASHSource.dll": [
+						"plugins64/LSMASHSource.dll",
+						"d4e50bfa71c88fa7538026cc6571c6257c1179930cf74d76dca5dd246c44d6a0"
+					]
+				}
+			}
+		}
+	]
+}

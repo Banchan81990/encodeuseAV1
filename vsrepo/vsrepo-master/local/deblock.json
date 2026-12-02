@@ -1,0 +1,213 @@
+{
+	"name": "Deblock",
+	"type": "VSPlugin",
+	"description": "h.264 style deblocking",
+	"website": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock",
+	"doom9": "https://forum.doom9.org/showthread.php?t=170975",
+	"category": "Other",
+	"identifier": "com.holywu.deblock",
+	"namespace": "deblock",
+	"github": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock",
+	"pypiname": "vapoursynth-deblock",
+	"ignore": [
+		"r1",
+		"r6.1",
+		"r8"
+	],
+	"releases": [
+		{
+			"version": "r7.1",
+			"published": "2025-10-07T16:32:53Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r7.1/Deblock-r7.1.7z",
+				"files": {
+					"Deblock.dll": [
+						"Deblock.dll",
+						"4fa23e644d51cf601f2f719938c7752c45b1f5cd0d84dd2559bbf6f42ea8d771"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.deblock/r7.1/linux-glibc-x86_64/2026-01-06T23.35.16%2B00.00Z/Deblock-r7.1-linux-glibc-x86_64.zip",
+				"files": {
+					"libdeblock.so": [
+						"libdeblock.so",
+						"1a159e889fcbfbd5ab203eebdd91702b1e24e314522cc033ca32019cf7bc09cf"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.deblock/r7.1/darwin-x86_64/2026-01-06T23.51.04%2B00.00Z/Deblock-r7.1-darwin-x86_64.zip",
+				"files": {
+					"libdeblock.dylib": [
+						"libdeblock.dylib",
+						"d21ba667e130df1b19e697480ba3c6d112f934e92ba6feef5c9a25cf30c24946"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.deblock/r7.1/darwin-aarch64/2026-01-06T23.40.01%2B00.00Z/Deblock-r7.1-darwin-aarch64.zip",
+				"files": {
+					"libdeblock.dylib": [
+						"libdeblock.dylib",
+						"1ce9a1de3b9e29defe433304f06eb6f838a44d626bde8fb4723769105e8120eb"
+					]
+				}
+			}
+		},
+		{
+			"version": "r7",
+			"published": "2025-10-04T14:20:17Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r7/Deblock-r7.7z",
+				"files": {
+					"Deblock.dll": [
+						"Deblock.dll",
+						"137b36310acc209ee29489598acaba685c2998c8c4d2dae30c37ec7fa01ffb07"
+					]
+				}
+			}
+		},
+		{
+			"version": "r6.1",
+			"published": "2024-09-30T20:52:26Z",
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.deblock/r6.1/linux-glibc-x86_64/2024-09-30T20.52.25%2B00.00Z/Deblock-r6.1-linux-glibc-x86_64.zip",
+				"files": {
+					"libdeblock.so": [
+						"libdeblock.so",
+						"552d1dda62a6152fde7f63825b92ac63d908867ec6c798594518fa705c5a1f9c"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.deblock/r6.1/darwin-x86_64/2024-09-30T20.54.19%2B00.00Z/Deblock-r6.1-darwin-x86_64.zip",
+				"files": {
+					"libdeblock.dylib": [
+						"libdeblock.dylib",
+						"411bfe6cd87224e8a909f237593d167e4a78be651ad8fafd0325359e41d44c6b"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.deblock/r6.1/darwin-aarch64/2024-09-30T20.52.51%2B00.00Z/Deblock-r6.1-darwin-aarch64.zip",
+				"files": {
+					"libdeblock.dylib": [
+						"libdeblock.dylib",
+						"a22eda1fdb9b9e862a8eb5e9c16f4683fcea5a7e2ebe7636357ccb7f2dc79ac0"
+					]
+				}
+			}
+		},
+		{
+			"version": "r6",
+			"published": "2017-06-13T16:31:36Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r6/Deblock-r6.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win32/Deblock.dll",
+						"fca71dec7607cf1e76295b4d3350c942cdf5e609c5db008ce67998a4f427158e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r6/Deblock-r6.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win64/Deblock.dll",
+						"e08e511dbbef2a21efbd79530085a85f204ef19d7faf3425fe0502c6891cab5f"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5",
+			"published": "2016-11-01T07:00:03Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r5/Deblock-r5.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win32/Deblock.dll",
+						"aeee3684f5dd36ca8e7c9eb5ba913e22063ac6d408439f08d663d4b4f843fd14"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r5/Deblock-r5.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win64/Deblock.dll",
+						"439198610fd1bf95249909eee19c07357e8805a94c4edef1721c8a80711f3a92"
+					]
+				}
+			}
+		},
+		{
+			"version": "r4",
+			"published": "2015-06-09T16:42:44Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r4/Deblock-r4.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win32/Deblock.dll",
+						"06805d2c7b4e8213cad11e3f4df2f8e71311e1a13368d81962d08cff8b1b7f08"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r4/Deblock-r4.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win64/Deblock.dll",
+						"1c19461aa633d1cecf6278cfe6591121d4ef41a9ae1917d8bb967b9a8cf1fc89"
+					]
+				}
+			}
+		},
+		{
+			"version": "r3",
+			"published": "2014-11-30T07:53:32Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r3/Deblock-r3.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win32/Deblock.dll",
+						"124c62f01ad12830755e505e56efe6772607e8a0a03c5a02accc2132f8f9148d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r3/Deblock-r3.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win64/Deblock.dll",
+						"8717939b3c9c66f2541d434cc8e8d36f80e1b49c0170fa198f703ac143eccb4b"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2014-08-04T14:03:14Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r2/Deblock-r2.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win32/Deblock.dll",
+						"00d788d12df4b092988a1adb1c4a5a439916381a953c1110d3aa206e9496e6ee"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-Deblock/releases/download/r2/Deblock-r2.7z",
+				"files": {
+					"Deblock.dll": [
+						"Win64/Deblock.dll",
+						"140651474e9a204829c813396cf17c07b28c2b2bbefb9b3b1d3f0152a14bd6d2"
+					]
+				}
+			}
+		}
+	]
+}

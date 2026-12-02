@@ -1,0 +1,565 @@
+{
+	"name": "havsfunc",
+	"type": "PyScript",
+	"description": "A collection of ported popular Avisynth scripts such as QTGMC",
+	"website": "https://github.com/HomeOfVapourSynthEvolution/havsfunc",
+	"doom9": "https://forum.doom9.org/showthread.php?t=166582",
+	"category": "Scripts",
+	"identifier": "havsfunc",
+	"modulename": "havsfunc",
+	"github": "https://github.com/HomeOfVapourSynthEvolution/havsfunc",
+	"pypiname": "havsfunc",
+	"updatemode": "git-commits",
+	"device": [
+		"cpu",
+		"opencl"
+	],
+	"dependencies": [
+		"adjust",
+		"com.Khanattila.KNLMeansCL",
+		"com.holywu.addgrain",
+		"com.holywu.bwdif",
+		"com.holywu.cas",
+		"com.holywu.ctmf",
+		"com.holywu.dctfilter",
+		"com.holywu.deblock",
+		"com.holywu.dfttest",
+		"com.holywu.eedi2",
+		"com.holywu.eedi3",
+		"com.holywu.nnedi3cl",
+		"com.holywu.ttempsmooth",
+		"com.mio.sangnom",
+		"com.nodame.awarpsharp2",
+		"com.nodame.fluxsmooth",
+		"com.nodame.mvtools",
+		"com.vapoursynth.hqdn3d",
+		"com.vapoursynth.misc",
+		"com.vapoursynth.removegrainvs",
+		"mvsfunc",
+		"nnedi3_resample",
+		"systems.innocent.fft3dfilter",
+		"xxx.abc.znedi3"
+	],
+	"releases": [
+		{
+			"version": "git:5baf9c2",
+			"published": "2023-04-30T01:39:30Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/5baf9c2a1dac9da4de182cf3a4e12041c3e0d48b",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-5baf9c2/havsfunc/havsfunc.py",
+						"95f7342271e688e20845aaaa47d548ed6aede274a514bac666145d5514d0fe58"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:7f0a9a7",
+			"published": "2022-10-23T03:08:47Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/7f0a9a7a37b60a05b9f408024d203e511e544a61",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-7f0a9a7/havsfunc.py",
+						"229fc191c5e7447c867076a0a3e3b008b5b06d04dfa6517796aec949363d8bac"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:ab1efb8",
+			"published": "2022-10-10T09:31:03Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/ab1efb8da0c53ced9eccb8912fe30d8e0652fc52",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-ab1efb8/havsfunc.py",
+						"506a3350e3c3009add9870b03ea2ec09cb7767d9e3bc49eb1ebf0023035c7145"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:1f48347",
+			"published": "2022-09-18T03:09:47Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/1f483478f342aeb10109d956fb826189a060fa0a",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-1f48347/havsfunc.py",
+						"bf390516d470c8d6e13d4756023a2e65625526e4a78188fa976a0f1000d13770"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:ee55cfa",
+			"published": "2022-06-19T04:15:16Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/ee55cfaea1a704c33fdfc33f2a19f76cc7af6716",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-ee55cfa/havsfunc.py",
+						"47628a0835b5ad53871cae297a3ed5070f056a098e40fffed7e741c7a1f4a66a"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:6dfefd8",
+			"published": "2022-05-14T09:17:50Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/6dfefd893f55a14a316c6d9af9b139c2d1bfc69c",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-6dfefd8/havsfunc.py",
+						"b708cb1f7512be85d93deaea6a95f976bf75ebb48412959564d21ae4a7bfde0f"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:d9fbac1",
+			"published": "2022-05-01T05:00:22Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/d9fbac1bd8d7f79f0ecfd8d3793cf7817df970e7",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-d9fbac1/havsfunc.py",
+						"12417a5d80362a678fbaab1c5994f52b58ee3afdfa19632057145a1ec2cd2edc"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:ac7aa10",
+			"published": "2022-02-06T01:27:56Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/ac7aa10119ddb83ce0826385942756b377f8a9bd",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-ac7aa10/havsfunc.py",
+						"0711f95e75877e4ab4ed2240b7ab63a25ca5e4cd6678ad984f3a81806de055f9"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:75ddfcb",
+			"published": "2022-01-16T08:21:39Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/75ddfcb3a315c0ca8cc53eb160b51f33226bb685",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-75ddfcb/havsfunc.py",
+						"6921ac375bb9f8ae7a167391962837d44d13b1e0fa9ba008972af94c26893f85"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:0b14db2",
+			"published": "2022-01-08T14:16:37Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/0b14db2fc19c280926e8e6e8ee052942ae427c88",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-0b14db2/havsfunc.py",
+						"03c46c06243dfad7e6de94f842b6652f1831c3dc81952680bf8b41adf91b4989"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:f8c781e",
+			"published": "2021-12-18T03:55:22Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/f8c781ed05796056aad149b2b811a5a66e56af51",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-f8c781e/havsfunc.py",
+						"862179903605481aa5be2825f421ace4616c04a9bbba5842ea6746b063197100"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:98997de",
+			"published": "2021-11-12T03:15:47Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/98997ded9f11ce7df59cb968eab184ee075413e9",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-98997de/havsfunc.py",
+						"60056699d67fb570dca7f3e58ba0c33cda565dda5a223ada09f6374dd4edff00"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:a35174d",
+			"published": "2021-10-24T03:08:01Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/a35174db8208a0642eeff6482bc19032552e55c6",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-a35174d/havsfunc.py",
+						"4a542af841d5b52ef28fed6f544156329e3c3ba8869cf145e3884c2e684c7cbd"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:b36f5e7",
+			"published": "2021-10-13T12:12:17Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/b36f5e76fc0958a862ef6946faf64232d03aba77",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-b36f5e7/havsfunc.py",
+						"0b8d4d5c692865469a32c24fa64371928c07648bcf9487d7cda85ae6ce30b779"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:64706f7",
+			"published": "2021-07-28T00:32:50Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/64706f7036bb5f7344d723a7f17e2cc39d35970b",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-64706f7/havsfunc.py",
+						"26eaf0d130888d1667615d7c16678f67ef33325e5baccdf1667ca4c0660f58ac"
+					]
+				}
+			}
+		},
+		{
+			"version": "r33",
+			"published": "2020-07-06T08:49:30Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r33",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-7a4f5c7/havsfunc.py",
+						"4da2839544b1ce9382db670b069dc358228251d147dad91f740a860840e04924"
+					]
+				}
+			}
+		},
+		{
+			"version": "r32",
+			"published": "2019-08-06T15:02:48Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r32",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-807c463/havsfunc.py",
+						"99161b839a3ef4a3f349410c8e995e709934fe6c121eaa5b27687e1c530f1bff"
+					]
+				}
+			}
+		},
+		{
+			"version": "r31",
+			"published": "2018-10-28T10:06:56Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r31",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-771ef4b/havsfunc.py",
+						"72df121230408cf49a311416809090eb086b66dcc7e3224deb8f975983e9e055"
+					]
+				}
+			}
+		},
+		{
+			"version": "r30",
+			"published": "2018-04-04T09:35:51Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r30",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-33c2817/havsfunc.py",
+						"b1a6eded17327f6677b915ceab2614c7a2d0092681da7864ff275743ea60e805"
+					]
+				}
+			}
+		},
+		{
+			"version": "r29",
+			"published": "2018-03-29T14:27:11Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r29",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-95db305/havsfunc.py",
+						"79902cfd8cf6ff28994d9e2fe7b9204900ea0da11e2cd33d30fc0dae740ac320"
+					]
+				}
+			}
+		},
+		{
+			"version": "r28",
+			"published": "2018-03-10T15:36:47Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r28",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-222fb2e/havsfunc.py",
+						"57fa6e411df379298df7831427eb312113b19dbf9ab02804be4a5cb9d7e16e11"
+					]
+				}
+			}
+		},
+		{
+			"version": "r27",
+			"published": "2017-10-23T14:01:07Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r27",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-9ad3f1e/havsfunc.py",
+						"f5173fdc78088ce123c391fb42b9e1931992bf80d8536fabbd1312ec9bcf36df"
+					]
+				}
+			}
+		},
+		{
+			"version": "r26",
+			"published": "2017-06-06T13:01:58Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r26",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-932d64a/havsfunc.py",
+						"8ce5cb4aafe8b69a4702d627da10d834ad72079bdfe8885f69e831c01f762131"
+					]
+				}
+			}
+		},
+		{
+			"version": "r25",
+			"published": "2017-04-08T16:56:35Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r25",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-7edb567/havsfunc.py",
+						"211a4d93437b04aff31385b1e569e743e2dc8b797c419dc6f72bb9c223bd7cb1"
+					]
+				}
+			}
+		},
+		{
+			"version": "r24",
+			"published": "2016-09-10T16:22:13Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r24",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-180fafd/havsfunc.py",
+						"080c8e7998378027ec9e26ebca043b84814191911a9399aa83cf84f1a3b0e837"
+					]
+				}
+			}
+		},
+		{
+			"version": "r23",
+			"published": "2016-05-13T13:11:08Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r23",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-1cc35c4/havsfunc.py",
+						"a97c8a398ebe6517c83e4b706e0c8ab30274b4b8f99cf50b6d5c6ce1a7f3be0d"
+					]
+				}
+			}
+		},
+		{
+			"version": "r22",
+			"published": "2016-02-26T16:13:53Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r22",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-d41402c/havsfunc.py",
+						"1bc6d654bab104483893d4dc5abdd527eb10e0c7a71b922ad3dfd3d2dbb17d8c"
+					]
+				}
+			}
+		},
+		{
+			"version": "r21",
+			"published": "2016-02-09T15:16:54Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r21",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-1c17eda/havsfunc.py",
+						"792a28732dffae53cae3df321c0e79fc4c9cb972b283c2ef08ae0022fd55b260"
+					]
+				}
+			}
+		},
+		{
+			"version": "r20",
+			"published": "2016-02-09T15:14:14Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r20",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-f6b2098/havsfunc.py",
+						"a8b118c7a01c935f7fee42f3683cad89e03024576ae95aadece04c4071ba810f"
+					]
+				}
+			}
+		},
+		{
+			"version": "r19",
+			"published": "2016-02-09T15:11:25Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r19",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-1f0c8f0/havsfunc.py",
+						"7fcf2a052397942bf0b2cbffebbf34152bb015a82bf1bd6894675af49512890e"
+					]
+				}
+			}
+		},
+		{
+			"version": "r18",
+			"published": "2016-02-09T15:08:58Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r18",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-cebca61/havsfunc.py",
+						"b28e138705154fd36adabe5d390e87af476db49c75beca538e9c9b584fe55d35"
+					]
+				}
+			}
+		},
+		{
+			"version": "r17",
+			"published": "2016-02-09T15:07:26Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r17",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-0803a78/havsfunc.py",
+						"6f670f084c9602bd89cee971ee020ed79af0a928c590e70dc4d1c3c25c0fb857"
+					]
+				}
+			}
+		},
+		{
+			"version": "r16",
+			"published": "2016-02-09T15:06:07Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r16",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-530b6e2/havsfunc.py",
+						"dbfcfa9f624b66fbffbfdb1ecea9f234197c00bc231979e79b1f23fa879bda00"
+					]
+				}
+			}
+		},
+		{
+			"version": "r15",
+			"published": "2016-02-09T15:03:31Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r15",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-e6be2e5/havsfunc.py",
+						"7e87a374664dcfd2f8f52012e01a196148e60b4140e69f780201c06d388c9797"
+					]
+				}
+			}
+		},
+		{
+			"version": "r14",
+			"published": "2016-02-09T14:52:13Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r14",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-e776678/havsfunc.py",
+						"df22fa90480b880a52e4f538ab6a29ede710377290f62e300a3426f0420cbde7"
+					]
+				}
+			}
+		},
+		{
+			"version": "r13",
+			"published": "2016-02-09T14:50:29Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r13",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-b4ce531/havsfunc.py",
+						"928f504e9889e9124852924bcc79b14033bc75f3de3c6d32feab91f71a61f72f"
+					]
+				}
+			}
+		},
+		{
+			"version": "r12",
+			"published": "2016-02-09T14:48:50Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r12",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-fe23e58/havsfunc.py",
+						"b825068e3ae335610c8f4001b5676b4f4ccfaf450a7cfb2a268bc689c524e678"
+					]
+				}
+			}
+		},
+		{
+			"version": "r11",
+			"published": "2016-02-09T14:46:12Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r11",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-40aeeff/havsfunc.py",
+						"78c86a5ffc263d64441fac9cc41bacebc7e46d615198f953c24a486e35bcea8c"
+					]
+				}
+			}
+		},
+		{
+			"version": "r10",
+			"published": "2016-02-09T14:44:58Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r10",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-a0af2ad/havsfunc.py",
+						"993026e995ca67cb61912c057c8887bf9d09b10426d67dd740080196796749ee"
+					]
+				}
+			}
+		},
+		{
+			"version": "r9",
+			"published": "2016-02-09T14:43:15Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/havsfunc/zipball/r9",
+				"files": {
+					"havsfunc.py": [
+						"HomeOfVapourSynthEvolution-havsfunc-9ab2651/havsfunc.py",
+						"2a915d77c93470e7dabf12f2f18b3e7222bb36bf7343c29a65bc463aae4990a4"
+					]
+				}
+			}
+		}
+	]
+}

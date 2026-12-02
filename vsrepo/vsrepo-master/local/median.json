@@ -1,0 +1,126 @@
+{
+	"name": "Median",
+	"type": "VSPlugin",
+	"description": "",
+	"github": "https://github.com/dubhatervapoursynth/vapoursynth-median",
+	"category": "Other",
+	"identifier": "com.nodame.median",
+	"namespace": "median",
+	"releases": [
+		{
+			"version": "v4",
+			"published": "2019-05-10T17:14:38Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v4/vapoursynth-median-v4-win32.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"b89951384a9b6b7bfebdfd9ff9d386692a1d883ba3a56ea39faadf91cdf57f3e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v4/vapoursynth-median-v4-win64.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"878c0b559eaf48ae11f15ba9907687396e52c8f8e41c303ddec1ec0268802bb6"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.median/v4/linux-glibc-x86_64/2024-09-30T20.54.06%2B00.00Z/Median-v4-linux-glibc-x86_64.zip",
+				"files": {
+					"libmedian.so": [
+						"libmedian.so",
+						"328e45037c8bd8d7f4979984972128088859807087e12d35991ad5390bb9f0f9"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.median/v4/darwin-x86_64/2024-09-30T20.57.46%2B00.00Z/Median-v4-darwin-x86_64.zip",
+				"files": {
+					"libmedian.dylib": [
+						"libmedian.dylib",
+						"5aa96e03fd77ada8f0cc62ee52adcc86769132a3e66cd316903104341dd9c04f"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.median/v4/darwin-aarch64/2024-09-30T20.54.44%2B00.00Z/Median-v4-darwin-aarch64.zip",
+				"files": {
+					"libmedian.dylib": [
+						"libmedian.dylib",
+						"d1fa769e68829e8a2c6afae0019f2407e2ade5c7c34f3117ef1a465410febd32"
+					]
+				}
+			}
+		},
+		{
+			"version": "v3",
+			"published": "2019-05-05T19:17:43Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v3/vapoursynth-median-v3-win32.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"84aa41a1d0d2fb8c611950587f8525c140cd7f3d567d5fd26185b459a856e12e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v3/vapoursynth-median-v3-win64.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"b3d569d202c9c5af3b178d3a70a3acc920c3b051d82c4d529095fc9f6254fe40"
+					]
+				}
+			}
+		},
+		{
+			"version": "v2",
+			"published": "2019-04-26T19:04:51Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v2/vapoursynth-median-v2-win32.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"3833d02abd22a0e24c69146a522a09dd46046c21b6027e1a89d9d19f6ab817d8"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v2/vapoursynth-median-v2-win64.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"2019c56c4b8e82a18a84ecbb9444b44529cc11e922df3f0d356a68c470793469"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1",
+			"published": "2019-04-25T17:10:52Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v1/vapoursynth-median-v1-win32.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"23545007bb2ef3e0b060a69116ea992b3fecaafc7652a061d032ae3c9d866a9a"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-median/releases/download/v1/vapoursynth-median-v1-win64.7z",
+				"files": {
+					"libmedian.dll": [
+						"libmedian.dll",
+						"406ef23765875f4b8a452ffcdc4a8e2eabc4b0f432af6984eabbe0956ce8ad00"
+					]
+				}
+			}
+		}
+	]
+}

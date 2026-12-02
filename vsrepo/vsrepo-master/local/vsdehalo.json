@@ -1,0 +1,267 @@
+{
+	"name": "vs-dehalo",
+	"type": "PyWheel",
+	"category": "Other",
+	"description": "Collection of dehaloing VapourSynth functions",
+	"github": "https://github.com/Jaded-Encoding-Thaumaturgy/vs-dehalo",
+	"pypiname": "vsdehalo",
+	"identifier": "vsdehalo",
+	"modulename": "vsdehalo",
+	"wheelname": "vsdehalo",
+	"dependencies": [
+		"vsmask",
+		"vsutil",
+		"vskernels",
+		"vsexprtools"
+	],
+	"releases": [
+		{
+			"version": "1.10.3",
+			"published": "2025-11-05T12:45:10.622474Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/53/1d/9ebd03f91ad096c3081697f7b889913ea73d39fed5c774374ef30e932e50/vsdehalo-1.10.3-py3-none-any.whl",
+				"hash": "ac1bdfab554fcace2002f85cb1e220cb063253e744bdfa9ffb6988416b968cbd"
+			}
+		},
+		{
+			"version": "1.10.2",
+			"published": "2025-02-13T14:30:22.306735Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/cc/41/8a026f0945d2352aa1ff85d79154e41265ba6e29ba7523a4e5ecd4df3c4c/vsdehalo-1.10.2-py3-none-any.whl",
+				"hash": "1f6fc120c4b574b6ba99d8422aad45afa6ba48a54fa74929ee59d2d2ad31b172"
+			}
+		},
+		{
+			"version": "1.10.1",
+			"published": "2025-02-10T02:11:38.627458Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e9/4a/297ee1a346539e782382faa023616aa96469efe43b46cc0fe0e5e088614e/vsdehalo-1.10.1-py3-none-any.whl",
+				"hash": "7422c4dbd10b43ab361c396b7963f8c8141c8865e968e07a633e100af8f53e64"
+			}
+		},
+		{
+			"version": "1.10.0",
+			"published": "2025-02-09T23:35:43.159214Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d7/12/24b043147e124eae566c6a98c462b303d91ffbc3e1e7c658f1f9eb50f6a0/vsdehalo-1.10.0-py3-none-any.whl",
+				"hash": "61fa1437de3c625ca73b419deb6773017b9b4c27d6df74f01c65ccba32d80760"
+			}
+		},
+		{
+			"version": "1.9.2",
+			"published": "2024-12-06T07:08:34.267956Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/3c/65/aa666b3a33c773386c80d8fc6ef17eb1a9f9f4881a75b8b333a48a05d873/vsdehalo-1.9.2-py3-none-any.whl",
+				"hash": "9bd5d4297fbc980f7fd8de2c2eb4e7e473a8c7cbda8704b45fbdb6f83d5412ab"
+			}
+		},
+		{
+			"version": "1.9.1",
+			"published": "2024-10-10T17:56:27.475368Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/65/fb/3c520754ba260e397fca02bb9879ccaef84c9c89e87e991e21d3f9a1fe5e/vsdehalo-1.9.1-py3-none-any.whl",
+				"hash": "2b935afcbdcf2f8de52f2c2fb47030d4cc3265ab1849282ce31bf9211d37497e"
+			}
+		},
+		{
+			"version": "1.9.0",
+			"published": "2024-06-17T13:47:06.600183Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e5/87/95f995ea055a736cf3714fc41febec92d1c28bba15ab5ba9258e08cb834f/vsdehalo-1.9.0-py3-none-any.whl",
+				"hash": "290eb2f8a8702cb84e06d24b487ca0f2aa120fc2761996f41f2bef701055be87"
+			}
+		},
+		{
+			"version": "1.8.1",
+			"published": "2023-10-30T15:47:13.829199Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/86/80/361302ebc70635793099ed6f1ca384bf38072e00c0eb10ddb006afc0b67b/vsdehalo-1.8.1-py3-none-any.whl",
+				"hash": "4ea28e3bd6327a5e692893a289ba8bd2369d854500c227d5f29aacbde5c9b422"
+			}
+		},
+		{
+			"version": "1.8.0",
+			"published": "2023-10-29T18:36:34.529209Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/54/3b/eb93d888222d9d4ea749ff1cf7f263d9ecc583b43ff563dbc96aac334e06/vsdehalo-1.8.0-py3-none-any.whl",
+				"hash": "ae41c487ede0953333bd1ec4d044a385eb3bb2e19495e5d3578dbabb7828bc67"
+			}
+		},
+		{
+			"version": "1.7.2",
+			"published": "2023-06-20T15:27:18.853292Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/40/0c/412e5e3cc8144ee2ae70e3c56c1dd7d6a0a522135b95ca2307cd2f023641/vsdehalo-1.7.2-py3-none-any.whl",
+				"hash": "f5ada0e999e907a966f0d3046054243d1534ced9fffd975cd6c2aa89a1525a3c"
+			}
+		},
+		{
+			"version": "1.7.1",
+			"published": "2023-06-05T14:33:49.070785Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/41/7c/ea4d15f5977e4b918f6fbec7bb0ad4795baa6d40b1a936e54654bd649dc6/vsdehalo-1.7.1-py3-none-any.whl",
+				"hash": "ca60376ab10c40d4ed82a1cacb735471902e947df5dd5726bcfd763190d69212"
+			}
+		},
+		{
+			"version": "1.7.0",
+			"published": "2023-05-04T21:59:29.224124Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/69/82/5f2966f68e2f82dfbb2c63439236a6d4a8980464773d3aedb90cc231be98/vsdehalo-1.7.0-py3-none-any.whl",
+				"hash": "6335fbc09cba784497673ad237cd197bead104a4bea62446d9955212dde1f6c4"
+			}
+		},
+		{
+			"version": "1.6.2",
+			"published": "2023-03-26T17:40:25.838167Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c1/c5/f9f5f598bc7cd50af8de3c4d8cf9a8aa81a44c56033981b6a4a66385d914/vsdehalo-1.6.2-py3-none-any.whl",
+				"hash": "1967aa1503b03f67400deafcd594cff7c9a599f2e0a11b6359a148acdafe8e00"
+			}
+		},
+		{
+			"version": "1.6.1",
+			"published": "2023-03-02T19:49:09.657431Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/dc/24/61a6d79e480ceff080abc28c1c91f198b44be5d70edbeb666c0bfa347985/vsdehalo-1.6.1-py3-none-any.whl",
+				"hash": "8c10f7ccdb564a1777f6345142f2c9811b400af34bb96009befebfd4f725557f"
+			}
+		},
+		{
+			"version": "1.6.0",
+			"published": "2023-02-26T22:32:04.013898Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/2b/4e/18ed66adc69cdc2ac9d7eafee4f8ca0541b085c21ba28c1be36e58d36044/vsdehalo-1.6.0-py3-none-any.whl",
+				"hash": "f914f68ce3cb716fa8545661a756e27097486b337994171fc0f12bba95ad5ac2"
+			}
+		},
+		{
+			"version": "1.5.0",
+			"published": "2023-02-10T11:31:18.383575Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/61/04/15985fd912870e85086938ff0f90c939ac8d2ba1cc075d3c7f40723e8928/vsdehalo-1.5.0-py3-none-any.whl",
+				"hash": "b156b2c280a6b9462de618eb94cc300e3f848989996406c2e981dd5aea4087ef"
+			}
+		},
+		{
+			"version": "1.4.0",
+			"published": "2023-01-03T21:04:36.379746Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/99/71/198e494d95c9af9e28e69376eb6ecd0f54f360ad8904a2f46fa91e311fde/vsdehalo-1.4.0-py3-none-any.whl",
+				"hash": "07fbb6a4f9971525eb8bef5dcc697d8ae161f03dc0b8c0825e20fd7bf4cdfccd"
+			}
+		},
+		{
+			"version": "1.3.0",
+			"published": "2022-12-22T16:20:29.452787Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/77/26/063eaba3254b88b216643f9e4f5c8b46a31ac3d23a3abb120e538358a7f8/vsdehalo-1.3.0-py3-none-any.whl",
+				"hash": "3f9b90fb3fed9053fc5645fb7b898f4984953118565c60a721e123d8b4870752"
+			}
+		},
+		{
+			"version": "1.2.0",
+			"published": "2022-12-09T21:12:32.288467Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6c/a7/d47890f68732ffbaa8a3d199bd847f403d76fcce2ccd28848f145afad5b3/vsdehalo-1.2.0-py3-none-any.whl",
+				"hash": "db643c9661670b64c1c1e2f2c11d7c570d71ec12604b5c46631013af5b34ef1b"
+			}
+		},
+		{
+			"version": "1.1.1",
+			"published": "2022-11-22T12:46:54.838681Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/00/dd/a713e88134b8c918ba3ec51e5ba8924c0bea5903e1dda31adf0fc7171818/vsdehalo-1.1.1-py3-none-any.whl",
+				"hash": "0fccf3fc8e9ce8e7cbd234ffe682eff2baf608f9dbac5458c394587b2a139d71"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2022-11-21T00:28:45.095806Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/4d/e7/9d2fe325fa38cbc724a9e46dbfeec6dcfbe1dace59e387153e372538b05e/vsdehalo-1.1.0-py3-none-any.whl",
+				"hash": "925e079835e3afeb4201de5a332aee4bc1aff8fd2588f901900ff4167af69cfd"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2022-11-14T16:38:21.624872Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ab/7d/0cc4b162ce61624f9152e68d6e90dfc85c6a7a9f2f458768cefdcc5c8540/vsdehalo-1.0.0-py3-none-any.whl",
+				"hash": "39847eba68af5d4b657863393a4de1689ff2d8df40dc07f3ca172f627b5be820"
+			}
+		},
+		{
+			"version": "0.2.1",
+			"published": "2022-10-14T21:10:08.258903Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/25/c4/183dcb95f71fbcec57acab5a24b7bee2c4f4f42eba63a09f6a83c678b1a4/vsdehalo-0.2.1-py3-none-any.whl",
+				"hash": "f84a88fa4f0e0845b742e746cbefb203808bc0dd55bbf8bbc9bcb192b396ce64"
+			}
+		},
+		{
+			"version": "0.2.0",
+			"published": "2022-10-03T15:19:21.674218Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/55/14/704443f7884571860752d1ad5d00d00d525c39bb1190f8e206cc409d5acd/vsdehalo-0.2.0-py3-none-any.whl",
+				"hash": "64868f08df0f8214f7b066c045ad66b9f74ea69b3dd63a381683aff4cd981b70"
+			}
+		},
+		{
+			"version": "0.1.6",
+			"published": "2022-08-08T18:30:43.493359Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/21/10/0c95e4b580914d32eb505bb405a297ef868757a2a3bc8a0761692f5c2b8b/vsdehalo-0.1.6-py3-none-any.whl",
+				"hash": "c47009e3e6108e662837f0331c9f5132fbe6cd2d44951d4cf29dc830afbb749c"
+			}
+		},
+		{
+			"version": "0.1.5",
+			"published": "2022-07-29T23:11:23.351014Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/5a/a5/79a6330c32bbd49a4b1bf8474176d754d7e557fb9572d931171603e68f72/vsdehalo-0.1.5-py3-none-any.whl",
+				"hash": "ee776f49a5f2d08daf0fdd691f9e088dfe260d6a3482c015dd055c6075104d16"
+			}
+		},
+		{
+			"version": "0.1.4",
+			"published": "2022-07-26T14:44:29.490248Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fe/e9/843c301ed43cf75391293151012ad1bca67d0b587e2a8f08b855aa5343c3/vsdehalo-0.1.4-py3-none-any.whl",
+				"hash": "6a01b316f61b7e11d51ad8a7cac8c2eec5df4f263e27c35b655a2b0042ff0e7d"
+			}
+		},
+		{
+			"version": "0.1.3",
+			"published": "2022-07-15T13:54:27.631395Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/49/a7/4479b0b0230c0d5caffb7afc0183bde1710c52fd5ba6861b80dc7c1cb74e/vsdehalo-0.1.3-py3-none-any.whl",
+				"hash": "1cd0da5a174e54a9805a1484fc3b539009a19b4ef6fd595b2948257e7f3c2926"
+			}
+		},
+		{
+			"version": "0.1.2",
+			"published": "2022-07-12T12:40:47.268734Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/53/8a/9e13cfee6c1083733a7b92625acd97884a2f69161e6b8336a1df80da78fb/vsdehalo-0.1.2-py3-none-any.whl",
+				"hash": "ec558926d49a38136353b2af8b16a90912856479f4b8505848e6cb306e3f29eb"
+			}
+		},
+		{
+			"version": "0.1.1",
+			"published": "2022-06-30T10:55:42.619031Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/62/cf/4d0fc8714477d51b794271a44ad02033accfa4bfcf2e7ab5c01b595f01bc/vsdehalo-0.1.1-py3-none-any.whl",
+				"hash": "1a0689dcbd3c58c9a8454cc90d039d65bd5f1f41df100092e4d5cf3a1dac5b25"
+			}
+		},
+		{
+			"version": "0.1.0",
+			"published": "2022-06-22T20:59:04.904919Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/5c/a6/b31e2d5522bf0e318c1b5f82f46229f20f12f81003185cbcb1da112c3ec2/vsdehalo-0.1.0-py3-none-any.whl",
+				"hash": "37821d4e2e74355caee2ae61d414527d0613788956215ca0ebfc48d4465b9e6f"
+			}
+		}
+	]
+}

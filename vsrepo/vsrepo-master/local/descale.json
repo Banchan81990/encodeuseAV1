@@ -1,0 +1,222 @@
+{
+	"name": "Descale",
+	"type": "VSPlugin",
+	"description": "Undoes resizing",
+	"website": "https://github.com/Irrational-Encoding-Wizardry/descale",
+	"doom9": "https://forum.doom9.org/showthread.php?t=174570",
+	"category": "Resizing and Format Conversion",
+	"pypiname": "vapoursynth-descale",
+	"identifier": "tegaf.asi.xe",
+	"namespace": "descale",
+	"github": "https://github.com/Jaded-Encoding-Thaumaturgy/vapoursynth-descale",
+	"api": 4,
+	"ignore": [
+		"r12"
+	],
+	"releases": [
+		{
+			"version": "r11",
+			"published": "2025-04-03T16:09:08Z",
+			"win64": {
+				"url": "https://github.com/Jaded-Encoding-Thaumaturgy/vapoursynth-descale/releases/download/r11/descale-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"2de2b41300f2b35fe5203ac8402a6872115027993ec5083ef00937730010183d"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/tegaf.asi.xe/r11/linux-glibc-x86_64/2026-01-06T23.35.22%2B00.00Z/Descale-r11-linux-glibc-x86_64.zip",
+				"files": {
+					"libdescale.so": [
+						"libdescale.so",
+						"ca2006ae45a55dc58fa2fb96d77deaee9e7af69065dbbb4a41035e0c1a5de264"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/tegaf.asi.xe/r11/darwin-x86_64/2026-01-06T23.51.13%2B00.00Z/Descale-r11-darwin-x86_64.zip",
+				"files": {
+					"libdescale.dylib": [
+						"libdescale.dylib",
+						"6248d2d0aaddd81da4c23f6102ecbba3dbc54f08a86859fdafcd39ac797d055d"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/tegaf.asi.xe/r11/darwin-aarch64/2026-01-06T23.40.07%2B00.00Z/Descale-r11-darwin-aarch64.zip",
+				"files": {
+					"libdescale.dylib": [
+						"libdescale.dylib",
+						"af1e06298066721a2b0ec8705ca95f75608cf11041bb66eafb988ca79e2f9617"
+					]
+				}
+			}
+		},
+		{
+			"version": "r10",
+			"published": "2024-07-29T20:10:02Z",
+			"win64": {
+				"url": "https://github.com/Jaded-Encoding-Thaumaturgy/vapoursynth-descale/releases/download/r10/libdescale.dll",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"abe72e88fa2e183d178890f270306f8790272b7720c0aa1d17416e76c413e012"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/tegaf.asi.xe/r10/linux-glibc-x86_64/2024-09-30T20.52.40%2B00.00Z/Descale-r10-linux-glibc-x86_64.zip",
+				"files": {
+					"libdescale.so": [
+						"libdescale.so",
+						"d127cef6bbb568bb6645e93df1e591fbe0e39ec34c765b227bfdd0f1fd59ed82"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/tegaf.asi.xe/r10/darwin-x86_64/2024-09-30T20.54.49%2B00.00Z/Descale-r10-darwin-x86_64.zip",
+				"files": {
+					"libdescale.dylib": [
+						"libdescale.dylib",
+						"35fd0ae88bf8029989395d945fcff16ae7a540420aea2e03c8265a495ba2d098"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/tegaf.asi.xe/r10/darwin-aarch64/2024-09-30T20.53.06%2B00.00Z/Descale-r10-darwin-aarch64.zip",
+				"files": {
+					"libdescale.dylib": [
+						"libdescale.dylib",
+						"6c2f8b2bf365f970d640e93edbb8627eaab52472857d1d2868754562409365a8"
+					]
+				}
+			}
+		},
+		{
+			"version": "r9",
+			"published": "2023-11-29T22:00:25Z",
+			"win64": {
+				"url": "https://github.com/Jaded-Encoding-Thaumaturgy/vapoursynth-descale/releases/download/r9/libdescale.7z",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"52cff0a5b2bcbfc859e11f0e3c799194fae4e646f62108c0f5051e324077921d"
+					]
+				}
+			}
+		},
+		{
+			"version": "r8",
+			"published": "2022-04-02T10:00:54Z",
+			"win64": {
+				"url": "https://github.com/Irrational-Encoding-Wizardry/descale/releases/download/r8/vapoursynth-descale-r8-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"202e52e613ce5923783ed414765c02918f399daac822223d73ad8df2d37921fc"
+					]
+				}
+			}
+		},
+		{
+			"version": "r7",
+			"published": "2021-09-30T15:35:51Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/descale/releases/download/r7/vapoursynth-descale-r7-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"1bfec2f7c037b8e8385e17ee2cca243994c38f51553feb0bac47fa9198f0c16b"
+					]
+				}
+			}
+		},
+		{
+			"version": "r6",
+			"published": "2020-05-14T18:59:11Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r6/vapoursynth-descale-r6-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"90b793e5d74ccbae34093e8841028732ec14b2df77b2b24a09b8b22d1b1385f7"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5",
+			"published": "2020-05-12T00:20:45Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r5/vapoursynth-descale-r5-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"c05f38acf9dc3d4595a7d939f0b56f1913eacf64e3486c85e353ae1f173f4ccf"
+					]
+				}
+			}
+		},
+		{
+			"version": "r4",
+			"published": "2020-05-10T22:47:17Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r4/vapoursynth-descale-r4-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"3530917219242f6c94e80aa791c42e70cce2891603a0c05ee076b52997573309"
+					]
+				}
+			}
+		},
+		{
+			"version": "r3",
+			"published": "2020-04-16T21:12:46Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r3/vapoursynth-descale-r3-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"fc811408acf7b337f17e8b0d54fe1c6b8eaafb753265d2f8b5569c1f2673f154"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2017-05-09T09:18:57Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r2/vapoursynth-descale-r2-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"3b141f74e67449c0bb8c4c2fc009e0db2602e1eabb291e8e7e0ff3c39620586a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2017-05-02T21:31:09Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r1/vapoursynth-descale-r1-win64.zip",
+				"files": {
+					"libdescale.dll": [
+						"libdescale.dll",
+						"4d296a9e3d7d39d6cec0c701a95089a787c0d120ce372df38b12445a066f805f"
+					]
+				}
+			}
+		}
+	]
+}

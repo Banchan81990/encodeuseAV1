@@ -1,0 +1,62 @@
+{
+	"name": "DeDot",
+	"type": "VSPlugin",
+	"description": "Dedot is a temporal cross color (rainbow) and cross luminance (dotcrawl) reduction filter.",
+	"website": "https://github.com/dubhatervapoursynth/vapoursynth-dedot",
+	"category": "Dot Crawl and Rainbows",
+	"identifier": "com.nodame.dedot",
+	"namespace": "dedot",
+	"github": "https://github.com/dubhatervapoursynth/vapoursynth-dedot",
+	"pypiname": "vapoursynth-dedot",
+	"releases": [
+		{
+			"version": "v1",
+			"published": "2018-08-04T19:41:01Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-dedot/releases/download/v1/vapoursynth-dedot-v1-win32.7z",
+				"files": {
+					"libdedot.dll": [
+						"libdedot.dll",
+						"bb38fe5d4e7dd5c3f0137cb7ea7f0e159e91bfb3f33b2436143179053d835249"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-dedot/releases/download/v1/vapoursynth-dedot-v1-win64.7z",
+				"files": {
+					"libdedot.dll": [
+						"libdedot.dll",
+						"2f6cbf900d6557e2354acd2f0d22ce8736102eb7e08a88c21b84aa6a13a548c3"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.dedot/v1/linux-glibc-x86_64/2024-09-30T20.52.32%2B00.00Z/DeDot-v1-linux-glibc-x86_64.zip",
+				"files": {
+					"libdedot.so": [
+						"libdedot.so",
+						"ac3722a00684ad952ce5bcc721acf1c9a0db4e95ccb8c5a6bb9f56eef837d251"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.dedot/v1/darwin-x86_64/2024-09-30T20.54.34%2B00.00Z/DeDot-v1-darwin-x86_64.zip",
+				"files": {
+					"libdedot.dylib": [
+						"libdedot.dylib",
+						"b2dbb282bf01589767192cf6dfce69d43fde5ce18b58a67cb0380887b2b734ce"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.dedot/v1/darwin-aarch64/2024-09-30T20.52.57%2B00.00Z/DeDot-v1-darwin-aarch64.zip",
+				"files": {
+					"libdedot.dylib": [
+						"libdedot.dylib",
+						"e26197e8f4851a84e5540625f4d2e77b21918c21583166971de8d2ffb13fe7e0"
+					]
+				}
+			}
+		}
+	]
+}

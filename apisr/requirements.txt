@@ -1,0 +1,13 @@
+# Dependances reproductibles pour APISR x2 RRDB (PyTorch/CUDA)
+# Cible : Windows 11 64 bits - NVIDIA RTX 5060 Ti 8 Go (Blackwell, sm_120)
+#
+# Installation recommandee sous venv isole :
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+#   pip install -r requirements.txt
+
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch>=2.4.0,<=2.11.0+cu128
+numpy>=1.26.0,<=2.5.4
+pillow>=10.0.0,<=13.0.0
+filelock>=3.12.0
+typing_extensions>=4.10.0

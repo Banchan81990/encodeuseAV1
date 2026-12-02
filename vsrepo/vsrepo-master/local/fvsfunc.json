@@ -1,0 +1,175 @@
+{
+	"name": "fvsfunc",
+	"type": "PyScript",
+	"description": "Mostly wrapper functions or ports of AviSynth functions",
+	"website": "https://github.com/Irrational-Encoding-Wizardry/fvsfunc",
+	"category": "Scripts",
+	"identifier": "fvsfunc",
+	"modulename": "fvsfunc",
+	"github": "https://github.com/Irrational-Encoding-Wizardry/fvsfunc",
+	"updatemode": "git-commits",
+	"dependencies": [
+		"biz.srsfckn.subtext",
+		"com.deinterlace.nnedi3",
+		"com.holywu.dfttest",
+		"com.holywu.yadifmod",
+		"com.invalid.identifier.bilateral",
+		"com.mio.sangnom",
+		"com.nodame.mvtools",
+		"com.vapoursynth.ffms2",
+		"com.vapoursynth.removegrainvs",
+		"com.wolframrhodium.bilateralGPU",
+		"fmtconv",
+		"havsfunc",
+		"muvsfunc",
+		"mvsfunc",
+		"nnedi3_rpow2",
+		"systems.innocent.fft3dfilter",
+		"tegaf.asi.xe"
+	],
+	"releases": [
+		{
+			"version": "git:076dbde",
+			"published": "2022-10-13T23:15:12Z",
+			"script": {
+				"url": "https://api.github.com/repos/Irrational-Encoding-Wizardry/fvsfunc/zipball/076dbde68227f6cca91304a447b2a02b0e95413e",
+				"files": {
+					"fvsfunc.py": [
+						"Irrational-Encoding-Wizardry-fvsfunc-076dbde/fvsfunc.py",
+						"1e7f3d9bf293b9bd771bf0886b7ba3f3bed07c1eda47d384ed61fd363a2b715c"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:81d6d63",
+			"published": "2022-04-12T06:13:55Z",
+			"script": {
+				"url": "https://api.github.com/repos/Irrational-Encoding-Wizardry/fvsfunc/zipball/81d6d635f9dba9875402dc508dd0fcbedc0ab73f",
+				"files": {
+					"fvsfunc.py": [
+						"Irrational-Encoding-Wizardry-fvsfunc-81d6d63/fvsfunc.py",
+						"76e453b6beabb25d3fa2e03611cbfbee673290d72d500c76d367064decd97067"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:2f5b28d",
+			"published": "2021-08-03T12:00:05Z",
+			"script": {
+				"url": "https://api.github.com/repos/Irrational-Encoding-Wizardry/fvsfunc/zipball/2f5b28d5ee5c61e37249bca9b3e10a07f337e785",
+				"files": {
+					"fvsfunc.py": [
+						"Irrational-Encoding-Wizardry-fvsfunc-2f5b28d/fvsfunc.py",
+						"67eef3e58436d75f94942ab6d3ff86bef827b820bff06a8ead426348dd30511a"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:29ced90",
+			"published": "2021-06-16T00:27:54Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/29ced90a3f620844dea0efa8666542298f68f421/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"f133e3dba013a3958a11caf9d8d2531d6e558adfbf48045acc2ea50b0ceabcd7"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:96211df",
+			"published": "2020-10-12T08:29:30Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/96211df1eb46cda49ffbf1c930d627fe3a5d5d5a/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"9cf5ed76d71b2a97418c85936c580d6405a120b5500799dfe52becdf0ae4090a"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:ee35b63",
+			"published": "2020-05-09T19:26:16Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/ee35b634f49530cbc3810929f4fec0f4c8a72231/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"edd0e94ead05f08531acc105ee0c0707efb480b9a5b2e12a74db761c7347c691"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:a649fb9",
+			"published": "2020-05-02T18:12:47Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/a649fb925430c052e1bc74c10c89467726a20874/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"abd3b0a2e52bd8d6641e0437ecac04f6253a134efd7296fda27385e564ac4e8f"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:83f5705",
+			"published": "2019-04-30T21:05:48Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/83f57051a8c2f6fe66e3da97782602476f1bab6f/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"554aed42c2bb6e00df978bcba68adeb574df4f9271241b613d0b2595f4d2061c"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:9536ae7",
+			"published": "2019-04-14T22:26:17Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/9536ae74b140b2a80aeba9588b6a03e6e722985e/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"60641dc134b4658bb3e76b5de868c68f096194dd1455cdca65e37b55978f7d50"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:edb4ed9",
+			"published": "2018-10-25T03:55:17Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/edb4ed92f37d71629006526a355c726fabfa08f1/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"9504615cb11ab848fb8af1b8514c27641d9ff69a8aa7dfda457ca7983e10b8c6"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:cd6a442",
+			"published": "2018-07-07T10:03:22Z",
+			"script": {
+				"url": "https://raw.githubusercontent.com/Irrational-Encoding-Wizardry/fvsfunc/cd6a442b1940fe85e3e3f10dbebda83f421bf08b/fvsfunc.py",
+				"files": {
+					"fvsfunc.py": [
+						"fvsfunc.py",
+						"c44cebfd50903c8155187bb93b46843dca68dc6ad67dcb9287aacbb19f803ebd"
+					]
+				}
+			}
+		}
+	]
+}

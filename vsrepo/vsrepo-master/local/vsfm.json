@@ -1,0 +1,188 @@
+{
+	"name": "VSFilterMod",
+	"type": "VSPlugin",
+	"description": "VSFilterMod with VapourSynth interface added",
+	"website": "https://github.com/sorayuki/VSFilterMod",
+	"category": "Subtitles",
+	"identifier": "com.holywu.vsfiltermod",
+	"namespace": "vsfm",
+	"github": "https://github.com/sorayuki/VSFilterMod",
+	"releases": [
+		{
+			"version": "r5.2.6",
+			"published": "2022-05-21T17:28:16Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.6/VSFilterMod_bin.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"d1b219226e75f8889678c001597f942be64a056e4335915016ed0ee3cb12283b"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.6/VSFilterMod_bin.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"87a9c3c1ab7614eda22b8fb367840a87fd34c0c7fb92d7c4d3aa6bb0b2a6ee6b"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5.2.5",
+			"published": "2021-05-30T14:01:12Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.5/VSFilterMod_bin.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"8505e3bef1765ab1b9503bd2744632af6fd8f964f0a1c7cad88518e862902ccb"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.5/VSFilterMod_bin.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"e5cec1cc5243bddf91e7ba74b2fbdb3f28102461a6e74dcce16c3dec7616755c"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5.2.4",
+			"published": "2021-03-28T16:14:09Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.4/VSFilterMod_bin.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"0c8de0e99f62999d11f9db0dc384f4b546946f5c29af8eb5069c60c20a254bff"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.4/VSFilterMod_bin.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"7f469ac03af4ecc93076c777e548ac23ae1b66ec95d2f9264b92bdaefa97e588"
+					]
+				}
+			}
+		},
+		{
+			"version": "R5.2.3",
+			"published": "2020-08-09T04:21:31Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/R5.2.3/artifact.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"9b1f0bd0222faca32d6301eef8b592457e6745ff684de55cf998ebb79d73c372"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/R5.2.3/artifact.zip",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"73859a2535eb52a2d0437dad44c9f29accf91298af7825e449bf263717cd1ee4"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5.2.2",
+			"published": "2020-04-03T17:45:21Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.2/VSFilterMod_bin.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"9dd3ebcbdf191cd76978c9495d8d2a69a5269bd5be2b1952dd932a4b5cc06b15"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.2/VSFilterMod_bin.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"46dd9ddcefe89c2eda21fad34f6047b48e0d0e7a64a11aba9f59064667efa212"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5.2.1",
+			"published": "2019-07-09T15:16:41Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.1/VSFilterMod_bin.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"cbed6679978d4aa8537797dbfff101d1abb3fb0507d0a574b160289981623a4d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2.1/VSFilterMod_bin.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"94d6c3ab0effff2de3ddae14daecd2a3049e668345f3517ba42c63f67293187c"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5.2",
+			"published": "2018-08-15T04:06:34Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2/VSFilterMod_bin.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"x86/VSFilterMod.dll",
+						"db184342d7ca390c32510c4820f23eeb037c447e4a8be8eb51dc1539d4b52e48"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5.2/VSFilterMod_bin.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"x64/VSFilterMod.dll",
+						"34c25ad0461667ecc29b6500727064614961aca2a68d0d31f8bca83250ec910e"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5",
+			"published": "2018-04-09T16:50:39Z",
+			"win32": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5/VSFilterMod_x86.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"VSFilterMod.dll",
+						"6a050765f7556abcca5dc06ae28b93b4fc30f530bf4fdfe385a11f12e2d81708"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/sorayuki/VSFilterMod/releases/download/r5/VSFilterMod_x64.7z",
+				"files": {
+					"VSFilterMod.dll": [
+						"VSFilterMod.dll",
+						"3112446bb5954fa30363907422469c70e0c23fa0fd7c6e4ee411482170c811b4"
+					]
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,88 @@
+{
+	"name": "SmoothUV",
+	"type": "VSPlugin",
+	"description": "A spatial derainbow filter",
+	"website": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv",
+	"doom9": "https://forum.doom9.org/showthread.php?t=175520",
+	"category": "Dot Crawl and Rainbows",
+	"identifier": "com.nodame.smoothuv",
+	"namespace": "smoothuv",
+	"github": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv",
+	"releases": [
+		{
+			"version": "v3",
+			"published": "2022-06-01T16:40:59Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv/releases/download/v3/vapoursynth-smoothuv-v3-win32.7z",
+				"files": {
+					"libsmoothuv.dll": [
+						"libsmoothuv.dll",
+						"5442e557a9322313860c0e307c686669617968535085147a16cd102ff8a1a48d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv/releases/download/v3/vapoursynth-smoothuv-v3-win64.7z",
+				"files": {
+					"libsmoothuv.dll": [
+						"libsmoothuv.dll",
+						"865f07c2a114f1e8083fdad05d87b98bbe75f26a941886795f1299f77a3b4302"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.smoothuv/v3/linux-glibc-x86_64/2024-09-30T20.55.09%2B00.00Z/SmoothUV-v3-linux-glibc-x86_64.zip",
+				"files": {
+					"libsmoothuv.so": [
+						"libsmoothuv.so",
+						"d8ef03030bd8c5f981bf3d4fb4f02e2e35f42ab929ba4f45dfee7d9a6e05fd73"
+					]
+				}
+			}
+		},
+		{
+			"version": "v2",
+			"published": "2018-07-08T19:38:32Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv/releases/download/v2/vapoursynth-smoothuv-v2-win32.7z",
+				"files": {
+					"libsmoothuv.dll": [
+						"libsmoothuv.dll",
+						"509f77e76de9fb2a56b17111548615b20bb0611c166f1e24707410c3a76c8715"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv/releases/download/v2/vapoursynth-smoothuv-v2-win64.7z",
+				"files": {
+					"libsmoothuv.dll": [
+						"libsmoothuv.dll",
+						"83ded8f763e49155d9d0151a937731d318663f5bbf67003e1338c8bcae79523d"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1",
+			"published": "2018-06-10T20:18:39Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv/releases/download/v1/vapoursynth-smoothuv-v1-win32.7z",
+				"files": {
+					"libsmoothuv.dll": [
+						"libsmoothuv.dll",
+						"eeeba699b4b31ffb6da8a616bfe7028640591f60d0a491b9ba3b2f7abb00e3d3"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-smoothuv/releases/download/v1/vapoursynth-smoothuv-v1-win64.7z",
+				"files": {
+					"libsmoothuv.dll": [
+						"libsmoothuv.dll",
+						"9e67a7f769934b130b0ef4b9e4e32f77c1b6c55e663828e794968fa6b452881d"
+					]
+				}
+			}
+		}
+	]
+}

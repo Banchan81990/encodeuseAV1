@@ -1,0 +1,90 @@
+{
+	"name": "vs-noise",
+	"type": "VSPlugin",
+	"category": "Other",
+	"description": "Generates film like noise or other effects (like rain) by adding random noise to a video clip",
+	"github": "https://github.com/wwww-wwww/vs-noise",
+	"identifier": "moe.grass.addnoise",
+	"namespace": "noise",
+	"releases": [
+		{
+			"version": "r4",
+			"published": "2024-04-08T19:46:51Z",
+			"win64": {
+				"url": "https://github.com/wwww-wwww/vs-noise/releases/download/r4/addnoise.zip",
+				"files": {
+					"addnoise.dll": [
+						"addnoise.dll",
+						"a0d8e023b3bbdbc2d7ec54a7708ca3c47caa7b44f2960bdb8fadfc13923520c3"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/moe.grass.addnoise/r4/linux-glibc-x86_64/2024-09-30T20.54.27%2B00.00Z/vs-noise-r4-linux-glibc-x86_64.zip",
+				"files": {
+					"libaddnoise.so": [
+						"libaddnoise.so",
+						"62073ae7d5d94b50a17482bdecb617cf01a7fedc71a664f1dfec36d6dbbfcaf1"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/moe.grass.addnoise/r4/darwin-x86_64/2024-09-30T20.58.26%2B00.00Z/vs-noise-r4-darwin-x86_64.zip",
+				"files": {
+					"libaddnoise.dylib": [
+						"libaddnoise.dylib",
+						"436be9bbb3c739e50e5a53504afe9d2cf172dd23d04b4189ba2fed04d1db8923"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/moe.grass.addnoise/r4/darwin-aarch64/2024-09-30T20.55.09%2B00.00Z/vs-noise-r4-darwin-aarch64.zip",
+				"files": {
+					"libaddnoise.dylib": [
+						"libaddnoise.dylib",
+						"24ed635afb024eb6b7b0f43f7b0845be587bd118a9ab7d21819a280dee46f139"
+					]
+				}
+			}
+		},
+		{
+			"version": "r3",
+			"published": "2023-01-01T05:07:19Z",
+			"win64": {
+				"url": "https://github.com/wwww-wwww/vs-noise/releases/download/r3/addnoise.dll",
+				"files": {
+					"addnoise.dll": [
+						"addnoise.dll",
+						"cc67cda0c25536db0703e6dbb0987ab8c18032af987cbc9966f7fd48e75ec40a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2022-03-04T13:21:18Z",
+			"win64": {
+				"url": "https://github.com/wwww-wwww/vs-noise/releases/download/r2/addnoise.dll",
+				"files": {
+					"addnoise.dll": [
+						"addnoise.dll",
+						"0dc39a26d8dec5d5a4725e99d6467f5deb88fa61860373d97af7f02f850397c3"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2022-03-02T02:40:53Z",
+			"win64": {
+				"url": "https://github.com/wwww-wwww/vs-noise/releases/download/r1/addnoise.dll",
+				"files": {
+					"addnoise.dll": [
+						"addnoise.dll",
+						"789bc0be1e1961efc0d85bccc98fb6d6133da2c124a40ee7eac97ed911c7acda"
+					]
+				}
+			}
+		}
+	]
+}

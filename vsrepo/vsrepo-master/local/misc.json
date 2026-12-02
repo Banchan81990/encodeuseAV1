@@ -1,0 +1,88 @@
+{
+	"name": "Miscfilters (obsolete)",
+	"type": "VSPlugin",
+	"category": "Other",
+	"description": "Miscellaneous Filters is a random collection of filters that mostly are useful for Avisynth compatibility.",
+	"website": "https://github.com/vapoursynth/vs-miscfilters-obsolete/blob/master/docs/misc.rst",
+	"github": "https://github.com/vapoursynth/vs-miscfilters-obsolete",
+	"identifier": "com.vapoursynth.misc",
+	"namespace": "misc",
+	"api": 4,
+	"releases": [
+		{
+			"version": "git:07e0589",
+			"published": "2024-10-09T22:47:35Z",
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.misc/git-07e0589/linux-glibc-x86_64/2024-10-09T22.47.34%2B00.00Z/Miscfilters-git-07e0589-linux-glibc-x86_64.zip",
+				"files": {
+					"libmiscfilters.so": [
+						"libmiscfilters.so",
+						"35d199090730c3793da4291bac95edcd3958720d253f871115939d9a3b3c09fe"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.misc/git-07e0589/darwin-x86_64/2024-10-09T22.52.15%2B00.00Z/Miscfilters-git-07e0589-darwin-x86_64.zip",
+				"files": {
+					"libmiscfilters.dylib": [
+						"libmiscfilters.dylib",
+						"dd8051f83bf100dc6c04fd67df83357e1130047bf14389deb0f30e6183b21a7a"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.misc/git-07e0589/darwin-aarch64/2024-10-09T22.47.53%2B00.00Z/Miscfilters-git-07e0589-darwin-aarch64.zip",
+				"files": {
+					"libmiscfilters.dylib": [
+						"libmiscfilters.dylib",
+						"184595652dac9cd05db4b9e024d0ab601d45847226d73ef294ffc1b135b207c7"
+					]
+				}
+			}
+		},
+		{
+			"version": "R2",
+			"published": "2021-09-23T16:28:34Z",
+			"win32": {
+				"url": "https://github.com/vapoursynth/vs-miscfilters-obsolete/releases/download/R2/miscfilters-r2.7z",
+				"files": {
+					"MiscFilters.dll": [
+						"win32/MiscFilters.dll",
+						"287db2bbc7bec8530384f1f064f61a75ffa6ab0b98116b6064fbcf00d9a36669"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/vapoursynth/vs-miscfilters-obsolete/releases/download/R2/miscfilters-r2.7z",
+				"files": {
+					"MiscFilters.dll": [
+						"win64/MiscFilters.dll",
+						"33d911c2f5fd59d33cabb9056348f821421fd18afc0754e8a29ebfe3a35047ab"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1",
+			"published": "2021-09-09T18:13:40Z",
+			"win32": {
+				"url": "https://github.com/vapoursynth/vs-miscfilters-obsolete/releases/download/R1/miscfilters-r1.7z",
+				"files": {
+					"MiscFilters.dll": [
+						"win32/MiscFilters.dll",
+						"7e6f4ae626a0467245c824b4881b08d975da60c6ad0db219f33f681440f4b6ed"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/vapoursynth/vs-miscfilters-obsolete/releases/download/R1/miscfilters-r1.7z",
+				"files": {
+					"MiscFilters.dll": [
+						"win64/MiscFilters.dll",
+						"07f66a1677468b519f552be7f8ffae52d1ab6c0c0dee999459abf2b0f1787601"
+					]
+				}
+			}
+		}
+	]
+}

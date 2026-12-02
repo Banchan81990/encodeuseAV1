@@ -1,0 +1,102 @@
+{
+	"name": "Dpid",
+	"type": "VSPlugin",
+	"description": "Rapid, Detail-Preserving Image Downscaler",
+	"website": "https://github.com/WolframRhodium/VapourSynth-dpid",
+	"category": "Resizing and Format Conversion",
+	"identifier": "com.wolframrhodium.dpid",
+	"namespace": "dpid",
+	"github": "https://github.com/WolframRhodium/VapourSynth-dpid",
+	"releases": [
+		{
+			"version": "r6",
+			"published": "2022-09-19T03:09:23Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-dpid/releases/download/r6/dpid.dll",
+				"files": {
+					"dpid.dll": [
+						"dpid.dll",
+						"883ef75976ff83b1da53f24d79b40b5e17ee83f92b9b9103eaec8e06cd0ba72d"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5",
+			"published": "2022-01-21T03:04:59Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-dpid/releases/download/r5/VapourSynth-dpid.zip",
+				"files": {
+					"dpid.dll": [
+						"VapourSynth-dpid/dpid.dll",
+						"45997a1782f089ad43a7e143f5853c402198de528d3ea093206bd6dbd75cc6cb"
+					]
+				}
+			}
+		},
+		{
+			"version": "r4",
+			"published": "2019-10-04T14:29:24Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-dpid/releases/download/r4/vapoursynth-dpid-r4.zip",
+				"files": {
+					"vapoursynth-dpid.dll": [
+						"vapoursynth-dpid-r4/x64/vapoursynth-dpid.dll",
+						"bfe70b2917fdb5d4651d7a2d88618841a1d38af05086ab234057e31a928563b8"
+					]
+				}
+			}
+		},
+		{
+			"version": "r3",
+			"published": "2017-06-14T15:59:32Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-dpid/releases/download/r3/vapoursynth-dpid-r3.zip",
+				"files": {
+					"vapoursynth-dpid.dll": [
+						"vapoursynth-dpid-r3/x64/vapoursynth-dpid.dll",
+						"80b73afa754921005c501a97d17f16437a6a71fac998cfbc8815b0037d99f2ca"
+					],
+					"cudart64_80.dll": [
+						"vapoursynth-dpid-r3/x64/cudart64_80.dll",
+						"55d57e2854311915ae5fdcfd1673f92d5bb0cec42773fcda68f740befb655ed1"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2017-02-13T11:11:40Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-dpid/releases/download/r2/vapoursynth-dpid-r2.zip",
+				"files": {
+					"vapoursynth-dpid.dll": [
+						"vapoursynth-dpid-r2/x64/vapoursynth-dpid.dll",
+						"cff1d7da5ae888d3f848c5209098b4ad94f387631ec51f3e9f05f68705ea4abf"
+					],
+					"cudart64_80.dll": [
+						"vapoursynth-dpid-r2/x64/cudart64_80.dll",
+						"55d57e2854311915ae5fdcfd1673f92d5bb0cec42773fcda68f740befb655ed1"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2017-02-12T04:13:51Z",
+			"win64": {
+				"url": "https://github.com/WolframRhodium/VapourSynth-dpid/releases/download/r1/vapoursynth-dpid-r1.zip",
+				"files": {
+					"vapoursynth-dpid.dll": [
+						"vapoursynth-dpid-r1/x64/vapoursynth-dpid.dll",
+						"a748990974d5eef1cba86088276259af1a3a3f4bb7633f82cefbb6bc0b86565e"
+					],
+					"cudart64_80.dll": [
+						"vapoursynth-dpid-r1/x64/cudart64_80.dll",
+						"55d57e2854311915ae5fdcfd1673f92d5bb0cec42773fcda68f740befb655ed1"
+					]
+				}
+			}
+		}
+	]
+}

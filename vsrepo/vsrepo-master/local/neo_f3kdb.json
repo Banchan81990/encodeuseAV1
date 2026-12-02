@@ -1,0 +1,210 @@
+{
+	"name": "Neo f3kdb",
+	"type": "VSPlugin",
+	"description": "Basically like f3kdb but with legacy format support removed (in Avisynth) and with new sample modes.",
+	"github": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb",
+	"doom9": "https://forum.doom9.org/showthread.php?t=176553",
+	"category": "Other",
+	"identifier": "in.7086.neo_f3kdb",
+	"namespace": "neo_f3kdb",
+	"releases": [
+		{
+			"version": "r10",
+			"published": "2025-06-22T22:23:32Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r10/neo_f3kdb_r10.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x86/neo-f3kdb.dll",
+						"3b30de3499a821a7d9340121c1ad626d80e597b4d21407dcb9dc9b1d661c40c7"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r10/neo_f3kdb_r10.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x64/neo-f3kdb.dll",
+						"d998bb77655221949309235350bf811118c41c83f19f5de097a00bffe0afee32"
+					]
+				}
+			}
+		},
+		{
+			"version": "r9",
+			"published": "2022-12-16T03:41:35Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r9/neo_f3kdb_r9.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x86/neo-f3kdb.dll",
+						"5cebb507ec0f139e584d51b14ba33b364b8b9a1c2828a54f2564d56411dd5033"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r9/neo_f3kdb_r9.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x64/neo-f3kdb.dll",
+						"7aa7d8df1dfafafc4d7d719c5f7ad155860d26bde88ca0132e9c1b4d197125aa"
+					]
+				}
+			}
+		},
+		{
+			"version": "r8",
+			"published": "2022-09-12T15:07:31Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r8/neo_f3kdb_r8.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x86/neo-f3kdb.dll",
+						"15849a426e9167d46cb1c66a29fa2aaeb9e00a24b045814b5bc050cb08e24cf8"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r8/neo_f3kdb_r8.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x64/neo-f3kdb.dll",
+						"9134238b43efe4ddcfc02b8a6836f1376439b654b7cf08db2f93636f5f9442a8"
+					]
+				}
+			}
+		},
+		{
+			"version": "r7",
+			"published": "2021-07-05T11:03:26Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r7/neo_f3kdb_r7.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x86/neo-f3kdb.dll",
+						"8a1536ec2dd6f359a6e5c86c22fc507d8dd3aabc5f60c6e1ac9ad1b81bdffce0"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r7/neo_f3kdb_r7.7z",
+				"files": {
+					"neo-f3kdb.dll": [
+						"x64/neo-f3kdb.dll",
+						"e16a859881df805ad931f6954b7b603f5b5acb40b1b7b9a41e6a79fc649a7b6e"
+					]
+				}
+			}
+		},
+		{
+			"version": "r6",
+			"published": "2020-05-29T22:20:17Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r6/neo-f3kdb_r6.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x86/neo-f3kdb.dll",
+						"79bf0cbddede25e4f7ac26e730ecc05c8c1b6737d435abcfbcfb50ce2c199d0e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r6/neo-f3kdb_r6.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x64/neo-f3kdb.dll",
+						"5a456cc814dbb25b591e5d104a92f02def417769d3506df896731eb1654bcd94"
+					]
+				}
+			}
+		},
+		{
+			"version": "r5",
+			"published": "2020-04-13T05:46:10Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r5/neo-f3kdb_r5v2.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x86/neo-f3kdb.dll",
+						"b3f3b09d5ace8367a0e940a64882d9fff5bb78b7f77b0e7b23a1fe2887ab6f9a"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r5/neo-f3kdb_r5v2.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x64/neo-f3kdb.dll",
+						"8fe9e85d7b8148703598356549e23a5db2e25925b34e37151b4bad37373235e4"
+					]
+				}
+			}
+		},
+		{
+			"version": "r4",
+			"published": "2020-04-12T22:43:47Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r4/neo-f3kdb_r4.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x86/neo-f3kdb.dll",
+						"6d57e48423de2bede461a11c4d2b32d94e0742dfd9e3de92f72538ea1d3e36eb"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r4/neo-f3kdb_r4.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x64/neo-f3kdb.dll",
+						"62a7f1df76e0e5df29a51c0a75c73a52f3bdc306cd3b587047c54c0aa07dbb0c"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2019-09-21T01:54:32Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r2/neo-f3kdb_r2.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x86/neo-f3kdb.dll",
+						"e44dc770fb8948c6694235f6900e29b911dd9a2cfc4d1ed8e78314a87298e086"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r2/neo-f3kdb_r2.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x64/neo-f3kdb.dll",
+						"a82da1ccdc1fed38d9d991e8976e1a0f72d366269c68530d81141d5f5dc5b13a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2019-09-04T02:25:33Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r1/neo-f3kdb_r1-fix.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x86/neo-f3kdb.dll",
+						"fbc8bdb185ffec2d38689be15eac1ef178f6dd678caf3d222075daf1a2d1baa3"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_f3kdb/releases/download/r1/neo-f3kdb_r1-fix.zip",
+				"files": {
+					"neo-f3kdb.dll": [
+						"clang-x64/neo-f3kdb.dll",
+						"43d38606437cfa04d8cff4177f87a6057d745094a473666cb242f13910ee8479"
+					]
+				}
+			}
+		}
+	]
+}

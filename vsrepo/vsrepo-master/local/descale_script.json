@@ -1,0 +1,86 @@
+{
+	"name": "Descale Script",
+	"type": "PyScript",
+	"description": "Undoes resizing",
+	"website": "https://github.com/Irrational-Encoding-Wizardry/descale",
+	"doom9": "https://forum.doom9.org/showthread.php?t=174570",
+	"category": "Resizing and Format Conversion",
+	"identifier": "descale_script",
+	"modulename": "descale",
+	"github": "https://github.com/Irrational-Encoding-Wizardry/descale",
+	"dependencies": [
+		"tegaf.asi.xe"
+	],
+	"ignore": [
+		"r3",
+		"r4",
+		"r5"
+	],
+	"releases": [
+		{
+			"version": "r8",
+			"published": "2022-04-02T10:00:54Z",
+			"script": {
+				"url": "https://github.com/Irrational-Encoding-Wizardry/descale/releases/download/r8/vapoursynth-descale-r8-win64.zip",
+				"files": {
+					"descale.py": [
+						"descale.py",
+						"df856535b29d7141acf744c7b92fcbe2406ca3a5c629285eb71f2a69d3b63099"
+					]
+				}
+			}
+		},
+		{
+			"version": "r7",
+			"published": "2021-09-30T15:35:51Z",
+			"script": {
+				"url": "https://github.com/Irrational-Encoding-Wizardry/descale/releases/download/r7/vapoursynth-descale-r7-win64.zip",
+				"files": {
+					"descale.py": [
+						"descale.py",
+						"93e880fb25779de619c7bae5659c281c6d1121abc0954117fb95fc1b07ed9261"
+					]
+				}
+			}
+		},
+		{
+			"version": "r6",
+			"published": "2020-05-14T18:59:11Z",
+			"script": {
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r6/vapoursynth-descale-r6-win64.zip",
+				"files": {
+					"descale.py": [
+						"descale.py",
+						"e9dac524a21bdc781250d027914adb83b38450314876eb4ec6b92676a127c3d4"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2017-05-09T09:18:57Z",
+			"script": {
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r2/vapoursynth-descale-r2-win64.zip",
+				"files": {
+					"descale.py": [
+						"descale.py",
+						"34329b45a03a4ad787528a279ab5b36152cdab15eafcfcf1d189a0e0b745088e"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2017-05-02T21:31:09Z",
+			"script": {
+				"url": "https://github.com/Irrational-Encoding-Wizardry/vapoursynth-descale/releases/download/r1/vapoursynth-descale-r1-win64.zip",
+				"files": {
+					"descale.py": [
+						"descale.py",
+						"a91306d1c870d634896db55043c29599f20d0b5f25b4ab432f8a6760c015de51"
+					]
+				}
+			}
+		}
+	]
+}

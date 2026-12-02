@@ -1,0 +1,39 @@
+{
+	"name": "Scxvid",
+	"type": "VSPlugin",
+	"description": "Scene change detection plugin for VapourSynth, using xvidcore.",
+	"website": "https://github.com/dubhatervapoursynth/vapoursynth-scxvid",
+	"category": "Other",
+	"pypiname": "vapoursynth-scxvid",
+	"identifier": "com.nodame.scxvid",
+	"namespace": "scxvid",
+	"github": "https://github.com/dubhatervapoursynth/vapoursynth-scxvid",
+	"ignore": [
+		"v2",
+		"v3"
+	],
+	"releases": [
+		{
+			"version": "v1",
+			"published": "2014-12-24T21:23:24Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-scxvid/releases/download/v1/vapoursynth-scxvid-v1-win32.7z",
+				"files": {
+					"libscxvid.dll": [
+						"libscxvid.dll",
+						"de2162450b761cda91ef456b12c1d9cf873648d0204e0fc06d23b19b390b2984"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-scxvid/releases/download/v1/vapoursynth-scxvid-v1-win64.7z",
+				"files": {
+					"libscxvid.dll": [
+						"libscxvid.dll",
+						"f94ef977339bd36ee614b449b3ca47c1adae27c9aa7d1fcd3c74f46d81cd3587"
+					]
+				}
+			}
+		}
+	]
+}

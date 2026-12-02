@@ -1,0 +1,53 @@
+{
+	"name": "vsmask",
+	"type": "PyWheel",
+	"category": "Other",
+	"description": "VSMask aims to provide tools and functions to manage, create, and manipulate masks in VapourSynth",
+	"github": "https://github.com/Irrational-Encoding-Wizardry/vsmask",
+	"pypiname": "vsmask",
+	"identifier": "vsmask",
+	"modulename": "vsmask",
+	"wheelname": "vsmask",
+	"releases": [
+		{
+			"version": "0.5.1",
+			"published": "2022-12-04T00:30:46.821789Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/be/8c/68f000af0809abeeef7e2305ba193a2a72d8f88a6a37b29a22152b0a48ed/vsmask-0.5.1-py3-none-any.whl",
+				"hash": "0295d833410db06aeb8db4a47600a0f0a830e8de4ed72d20b34237503e8b8b28"
+			}
+		},
+		{
+			"version": "0.5.0",
+			"published": "2022-11-20T21:53:25.653458Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6a/34/c8f597bace9dfc7d841d5c59b3e6a924f342ccaa5cd533b4f51eb5716160/vsmask-0.5.0-py3-none-any.whl",
+				"hash": "d4316b5d59b1dd4872fa7c212a384c7c385bc84d26e5ad0b7e2c538fe942dd15"
+			}
+		},
+		{
+			"version": "0.4.0",
+			"published": "2022-06-08T17:47:25.294390Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/72/72/d080c6754fb62b230505536d74d245281f8cfbc24d410f9f82f62c877838/vsmask-0.4.0-py3-none-any.whl",
+				"hash": "612bb9e3959075c1e7ef34426fb330107c315c5d5f71c6dafc83437ddea40122"
+			}
+		},
+		{
+			"version": "0.3.0",
+			"published": "2022-01-03T20:03:50.359900Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c5/7c/90f97e7c2ef613098a79405b2c3629950c96608ec2ae1f5c0dde0e9bee3e/vsmask-0.3.0-py3-none-any.whl",
+				"hash": "8a7323851aca91732c156c3082bab28a1f95cd9bb8b069103337eff3a4368f2b"
+			}
+		},
+		{
+			"version": "0.1.0",
+			"published": "2021-12-29T23:46:58.984370Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/2e/ea/44f7a637bf1212795f82740863f022b692dca63bd0471d4a378649ed0a85/vsmask-0.1.0-py3-none-any.whl",
+				"hash": "4dd52bc54b881748f8a5ffe8172a26c02e4a4845490b58f95f54991a4d860a74"
+			}
+		}
+	]
+}

@@ -1,0 +1,126 @@
+{
+	"name": "TBilateral",
+	"type": "VSPlugin",
+	"description": "Bilateral spatial denoising filter",
+	"category": "Denoising",
+	"identifier": "com.nodame.tbilateral",
+	"namespace": "tbilateral",
+	"github": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral",
+	"releases": [
+		{
+			"version": "v4",
+			"published": "2021-03-27T20:27:38Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v4/vapoursynth-tbilateral-v4-win32.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"c18f01b76fa513e3d413f19153b6036f341efaaac8cdc4e77b6c751833318c1e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v4/vapoursynth-tbilateral-v4-win64.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"19500a3d614ae69c5ccec38f258b88abdb6080bc437b37465d8ba2872fc27a50"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.tbilateral/v4/linux-glibc-x86_64/2024-09-30T20.55.22%2B00.00Z/TBilateral-v4-linux-glibc-x86_64.zip",
+				"files": {
+					"libtbilateral.so": [
+						"libtbilateral.so",
+						"8bd086b6eb95e08b4f891f4a578dd8cf37b1c61663f2186e71cf07ae5f86aa17"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.tbilateral/v4/darwin-x86_64/2024-09-30T21.00.32%2B00.00Z/TBilateral-v4-darwin-x86_64.zip",
+				"files": {
+					"libtbilateral.dylib": [
+						"libtbilateral.dylib",
+						"71bc5605ac0f4e34c4bd5a7f712399d967615b4ce07e02511be23f6b430c9002"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.nodame.tbilateral/v4/darwin-aarch64/2024-09-30T20.56.16%2B00.00Z/TBilateral-v4-darwin-aarch64.zip",
+				"files": {
+					"libtbilateral.dylib": [
+						"libtbilateral.dylib",
+						"28e1672460b42c9f96dab38d1e419251c8168f0df6cef37e71c0b3d9ca4e1bce"
+					]
+				}
+			}
+		},
+		{
+			"version": "v3",
+			"published": "2019-10-25T15:10:16Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v3/vapoursynth-tbilateral-v3-win32.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"ae8449a5feeed151e44d1ac1472786262283434f9ce3bf95d1cce7a7fef1630e"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v3/vapoursynth-tbilateral-v3-win64.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"35f55c796056a2054905ea2d10b006bca5d076568930f9a0baee16a7edc5dac3"
+					]
+				}
+			}
+		},
+		{
+			"version": "v2",
+			"published": "2019-10-06T19:08:00Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v2/vapoursynth-tbilateral-v2-win32.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"b26873b91b20cc98349cf9f0008ab8aa9265659ae9735ef6eabda4f29ab3993c"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v2/vapoursynth-tbilateral-v2-win64.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"bd968e9b4af6437352a3f9b69eed7f855a107240a9edb35c00e73ef27bc4d442"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1",
+			"published": "2019-10-04T20:49:03Z",
+			"win32": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v1/vapoursynth-tbilateral-v1-win32.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"e0b49d898f7c0f96f3793cf6c5c0fb7adc49815e7b1810d092e4d81b3665666c"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/dubhatervapoursynth/vapoursynth-tbilateral/releases/download/v1/vapoursynth-tbilateral-v1-win64.7z",
+				"files": {
+					"libtbilateral.dll": [
+						"libtbilateral.dll",
+						"ea719ba2fda7758329c32fcfd92ee95e70b03b63f8170b9373477a0f2644cc07"
+					]
+				}
+			}
+		}
+	]
+}

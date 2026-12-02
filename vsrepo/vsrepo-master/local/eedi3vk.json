@@ -1,0 +1,59 @@
+{
+	"name": "EEDI3VK",
+	"type": "VSPlugin",
+	"category": "Deinterlacing",
+	"description": "EEDI3 Vulkan Port",
+	"github": "https://github.com/Sunflower-Dolls/Vapoursynth-EEDI3VK",
+	"identifier": "com.yuygfgg.eedi3vk",
+	"namespace": "eedi3vk",
+	"releases": [
+		{
+			"version": "R1.2",
+			"published": "2025-12-29T11:15:22Z",
+			"win64": {
+				"url": "https://github.com/Sunflower-Dolls/Vapoursynth-EEDI3VK/releases/download/R1.2/release-windows-amd64.zip",
+				"files": {
+					"libeedi3vk.dll": [
+						"release-windows-amd64/libeedi3vk.dll",
+						"35f0db97cdff1ca2061a41c965ec373e6dcdf00b2b664884e8c7a205cf90ba0e"
+					]
+				}
+			},
+			"linux-glibc-x86_64-v3": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.yuygfgg.eedi3vk/R1.2/linux-glibc-x86_64-v3/2026-01-17T00.06.31%2B00.00Z/EEDI3VK-R1.2-linux-glibc-x86_64-v3.zip",
+				"files": {
+					"libeedi3vk.so": [
+						"libeedi3vk.so",
+						"113da31672847be527cb2da2e5eb08066bb1137959d34797f961fe4eff50745f"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1.1",
+			"published": "2025-12-29T10:39:52Z",
+			"win64": {
+				"url": "https://github.com/Sunflower-Dolls/Vapoursynth-EEDI3VK/releases/download/R1.1/release-windows-amd64.zip",
+				"files": {
+					"libeedi3vk.dll": [
+						"release-windows-amd64/libeedi3vk.dll",
+						"38306e7fbfe88fe48ab35d80ff8c02d678a4eb5cc13801d82ec13b8ab274a61e"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1",
+			"published": "2025-12-29T06:08:50Z",
+			"win64": {
+				"url": "https://github.com/Sunflower-Dolls/Vapoursynth-EEDI3VK/releases/download/R1/release-windows-amd64.zip",
+				"files": {
+					"libeedi3vk.dll": [
+						"release-windows-amd64/libeedi3vk.dll",
+						"5c84d759eb47ea6147888d245707b7c99d5bf928ec3deb1c7932f8be333a50d4"
+					]
+				}
+			}
+		}
+	]
+}

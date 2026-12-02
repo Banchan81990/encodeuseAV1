@@ -1,0 +1,280 @@
+{
+	"name": "vs-exprtools",
+	"type": "PyWheel",
+	"category": "Other",
+	"description": "Helpers for writing RPN expressions",
+	"github": "https://github.com/Jaded-Encoding-Thaumaturgy/vs-exprtools",
+	"pypiname": "vsexprtools",
+	"identifier": "vsexprtools",
+	"modulename": "vsexprtools",
+	"wheelname": "vsexprtools",
+	"dependencies": [
+		"vsutil"
+	],
+	"releases": [
+		{
+			"version": "1.8.3",
+			"published": "2025-11-05T12:45:10.616961Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/0e/fa/716d70e221b9606fcf7f7e044dff867d9b4cd01219080d44df099a67e78c/vsexprtools-1.8.3-py3-none-any.whl",
+				"hash": "d999bef995d81934e0152b399b3ca032408d112ffd26429c9b45e792d82eee08"
+			}
+		},
+		{
+			"version": "1.8.2",
+			"published": "2025-02-13T14:29:56.556988Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/cd/81/a68544b9c45361648668053cf09e8a7cbb9185c0158c462273621ee34adc/vsexprtools-1.8.2-py3-none-any.whl",
+				"hash": "be9dbfdefa3f2183811a4070adafcda25a635ad4d5e6cc4eb076e51b3265ee14"
+			}
+		},
+		{
+			"version": "1.8.1",
+			"published": "2025-02-10T01:40:33.728475Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e4/20/52646fd9e7ea316fe8c765cb5b1357980913f0f17ee5cf0bcb84dcca3ee5/vsexprtools-1.8.1-py3-none-any.whl",
+				"hash": "8ad70634ec1479253f1721adb92b1c0d5642494ab3fcaeff4d10f33a631b7ffc"
+			}
+		},
+		{
+			"version": "1.8.0",
+			"published": "2025-02-09T23:36:48.168540Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f1/51/b3f99ed31a059080c307f641397cc2a839617636ba8ef365660144459f5a/vsexprtools-1.8.0-py3-none-any.whl",
+				"hash": "7bd17799e5eff0b3b32fc579b82bfdf725bc5f2f3ce6bd74d477491c053a37d2"
+			}
+		},
+		{
+			"version": "1.7.1",
+			"published": "2024-12-06T07:08:43.059237Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e4/09/417d454d2ed7813d6bb4bf23c06952a9a6c3b416db5137cb328d38b9e048/vsexprtools-1.7.1-py3-none-any.whl",
+				"hash": "e80fbc0ca58ad23d0c0bbe9d1f35f314d396e071bffcd8ec33b5b9d7a44fb549"
+			}
+		},
+		{
+			"version": "1.7.0",
+			"published": "2024-10-10T18:00:30.388838Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6c/d0/27d7bd3888e4006e841d5189b1cfed77b822fe60f9d25ef877583c73825a/vsexprtools-1.7.0-py3-none-any.whl",
+				"hash": "518d9b30b184752925ce2f22cb5fe040ac987119045153ae446764ff4cfc728a"
+			}
+		},
+		{
+			"version": "1.6.0",
+			"published": "2024-06-17T13:45:58.839876Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/af/14/6be082018a95cb04139d711209d0adc6d786f812449e365a06f3407e2aef/vsexprtools-1.6.0-py3-none-any.whl",
+				"hash": "b8567da49761952f012b0bf37642873465e2d894e47587d25d4014d171e12eb1"
+			}
+		},
+		{
+			"version": "1.5.1",
+			"published": "2023-10-30T15:45:50.321811Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/17/8b/57800a65d10b1c94d2990b3e78605d20eebac0ec79eedb2d70bc2ff33e62/vsexprtools-1.5.1-py3-none-any.whl",
+				"hash": "8de17a8b62a07f31fc2c6b333c9a5a52f7027b0d1cc52c227cde6ef1ca89dc3f"
+			}
+		},
+		{
+			"version": "1.5.0",
+			"published": "2023-10-29T18:35:44.071300Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/09/97/da0889efe449ac1d1af2246e41f015c47597e9087a4b255a81c66dbc60d4/vsexprtools-1.5.0-py3-none-any.whl",
+				"hash": "2f15ab20f0705f7adfd54cb3e11f38ca66e4ef507e2e434a11ba4bd1dade57fb"
+			}
+		},
+		{
+			"version": "1.4.6",
+			"published": "2023-06-20T14:31:36.565066Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c7/e0/ed8d0fa2e6ef46f859ee341b48583bce6d5ca00a88d60b709b7d2197f09c/vsexprtools-1.4.6-py3-none-any.whl",
+				"hash": "93b0b6ee4574f210ed6d69d3460f77378fade1f2a589d79dae021ead11a8c1e4"
+			}
+		},
+		{
+			"version": "1.4.5",
+			"published": "2023-06-05T13:58:55.823599Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/cb/4e/1f18786a2a4fc451681b88fa80ae870149bb264d1325b51eead7ee3c47e5/vsexprtools-1.4.5-py3-none-any.whl",
+				"hash": "0b2d62145a4525959118c0b840cb9a4d129e36a0fa5406e7fd7ba494958f3cec"
+			}
+		},
+		{
+			"version": "1.4.4",
+			"published": "2023-05-04T22:00:25.154512Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fa/9d/21400b6ac786b631d47b25dd32319d5ccd49a1a374adac0467ff222ec555/vsexprtools-1.4.4-py3-none-any.whl",
+				"hash": "3c9748ac8605b5e38df78efdcba09d482d6880636efd7fbbc64144d83052c410"
+			}
+		},
+		{
+			"version": "1.4.3",
+			"published": "2023-03-26T17:38:43.284900Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6f/f2/b90f5c1e106bab454ab0bf15af3395addff28a40c2669e65e2ef3db9291a/vsexprtools-1.4.3-py3-none-any.whl",
+				"hash": "6debf4d317c5b33cdc94c0cac75c85d9fefe8a84bd32e008a580eb66da81d470"
+			}
+		},
+		{
+			"version": "1.4.2",
+			"published": "2023-03-18T13:05:50.345568Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/b5/a1/2857da6839719620d307f637e409f2cdd2120781908f4e9c8848e957c32c/vsexprtools-1.4.2-py3-none-any.whl",
+				"hash": "39a0aaff1904eddf568a2d6970176dfc3f9b7854a56d1da170dc9b0837eb4268"
+			}
+		},
+		{
+			"version": "1.4.1",
+			"published": "2023-02-26T22:26:55.494041Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ae/a7/9a78b3d8aedaf4d37f9879138e82a5dae4d75ebc751f1be78f5a6242a7bb/vsexprtools-1.4.1-py3-none-any.whl",
+				"hash": "70f02877cdf77ed7f3d7a506b8d0b74098f3bac9f5d1f6710147ebd41b7fc3ec"
+			}
+		},
+		{
+			"version": "1.4.0",
+			"published": "2023-02-10T11:18:41.135107Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/0e/6f/b1c29b713fdba73ffb11b4c88a4b12221c3d76257cf67e571204d210fb14/vsexprtools-1.4.0-py3-none-any.whl",
+				"hash": "f550d05e0e18f86eeeae1a1117fbe0bb729cfc0ad28ca557d4b887c5320dd6d6"
+			}
+		},
+		{
+			"version": "1.3.2",
+			"published": "2023-01-04T13:57:41.738024Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d4/a6/e31724b3c618dd9559bb2fd4c83cf80fa08c67211ba12cd30ddb7731e0c2/vsexprtools-1.3.2-py3-none-any.whl",
+				"hash": "96f02a8a737e5cff06bd77cfe004cb99589658b4ab8303d62189fc26721d47e7"
+			}
+		},
+		{
+			"version": "1.3.1",
+			"published": "2023-01-03T20:56:53.582908Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/32/20/1e356f0c5467b96532fce4eaf23ce603bfcc17b4de84ebd9950907ab28dc/vsexprtools-1.3.1-py3-none-any.whl",
+				"hash": "d282cff5b5c42b4cd0eedb2af99fa6f00d91511f760748e2070e9ae0406dabaf"
+			}
+		},
+		{
+			"version": "1.3.0",
+			"published": "2022-12-22T16:34:06.951884Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/cf/a6/746ea92688b282d8f866dc2e2d716822cd6b307ba74cbb03991527b8d694/vsexprtools-1.3.0-py3-none-any.whl",
+				"hash": "044484d18a1e5f709a6bebc026326aa6534e0c710a26f8cb54a2d2924317010d"
+			}
+		},
+		{
+			"version": "1.2.8",
+			"published": "2022-12-14T20:58:56.278553Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fd/cd/b1944f6d7fe725891a6dba7622589ec28edaaea642eec030b185edb1622f/vsexprtools-1.2.8-py3-none-any.whl",
+				"hash": "f946935d56ed00208e51269d9ae8e84e6e50e89cf3b47baa5f253cdd2fa5ab75"
+			}
+		},
+		{
+			"version": "1.2.7",
+			"published": "2022-12-12T20:48:52.912669Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d3/ec/51176c770f4ecf384b70409e59551d87eb6dab8a8957f4c739e18a08303e/vsexprtools-1.2.7-py3-none-any.whl",
+				"hash": "407b13b5b1b15a1c07ce635d7fca979ee545f459f4cf00d919aa389a5e86b318"
+			}
+		},
+		{
+			"version": "1.2.6",
+			"published": "2022-12-05T13:34:01.192525Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f4/97/20791ce022a545112afafc64ab5671487051ccd85872bbb9f1706c61898b/vsexprtools-1.2.6-py3-none-any.whl",
+				"hash": "9886ca0e16d80ec5cc5eeb96b5299fbe76bfc057311da00026e3bbf0e9472e6b"
+			}
+		},
+		{
+			"version": "1.2.5",
+			"published": "2022-11-24T22:23:25.507642Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/49/b3/7e922b915be2e8b3b34ee56127e8cf60e4b5962ffd786513783f7b395f6d/vsexprtools-1.2.5-py3-none-any.whl",
+				"hash": "d37ab8f8504e4364c8148c67aaf2bbd384be7bfa789300504497f9d121e3202a"
+			}
+		},
+		{
+			"version": "1.2.4",
+			"published": "2022-11-24T19:02:02.997091Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d2/f6/5dc9a62a484ad0e753c103cef29f44c3695a33063fde46faad1327d1ab88/vsexprtools-1.2.4-py3-none-any.whl",
+				"hash": "db4a95e6bbcfd9862f1bf70efe1c3ee7c4ca607227bfcd6a1b29aaa9a9d5ede3"
+			}
+		},
+		{
+			"version": "1.2.3",
+			"published": "2022-10-18T14:45:58.537026Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/56/8f/19d529c75731cdf9a232d169946b042f433a1ad22122a9bdf0685bdc43cc/vsexprtools-1.2.3-py3-none-any.whl",
+				"hash": "5a35b29828bf267e6189f13fc2b7a5915c020444511da82facea8337c6dac126"
+			}
+		},
+		{
+			"version": "1.2.2",
+			"published": "2022-10-17T13:07:06.838418Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/dc/00/0a60e1cb4c7c1616b217993e047dd0fca348f434c2a1eed67856b07a0571/vsexprtools-1.2.2-py3-none-any.whl",
+				"hash": "f66b93e816e07f7be26a280556770857111f7875ec47429ba7f95743b5f8e34e"
+			}
+		},
+		{
+			"version": "1.2.1",
+			"published": "2022-10-14T21:00:39.171812Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/76/a3/814751bca53196534b9abf22a9a2bcc6a60eeccbbae11f423e8e3f8946c9/vsexprtools-1.2.1-py3-none-any.whl",
+				"hash": "b1626de62cdebbea18f6ab4aede09eeb2b45b9ac698367bfb113d161b9b5ddab"
+			}
+		},
+		{
+			"version": "1.2.0",
+			"published": "2022-10-06T10:59:03.781522Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/3a/68/5598722860c57313d1113e6d013ec99022c7cef4c31d323c24592940f1ad/vsexprtools-1.2.0-py3-none-any.whl",
+				"hash": "bcc6b5a5ff1a04c0fc9264b919f7bb83fdccbf3923ef2942579def8276cc4b39"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2022-10-02T19:39:45.721666Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/0b/d7/b97b3af28bc9f115e4d5babc1abb7550603234a00aff4b1f34d9bf233b9b/vsexprtools-1.1.0-py3-none-any.whl",
+				"hash": "a431ba3c7f31a59e5cbd0420fa90b10a7279badcdbcfa24186fd7b5a6d5c1550"
+			}
+		},
+		{
+			"version": "1.0.2",
+			"published": "2022-08-08T18:09:07.772727Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f5/b5/ec2e9c01ea880bc3b33d877ecf690533de6e527fd7ccd7c7f69bc6202eba/vsexprtools-1.0.2-py3-none-any.whl",
+				"hash": "c351869bb9a32b9c4516a05f7802eaf4e3fb28162dfa990b8979868c5060ad3c"
+			}
+		},
+		{
+			"version": "1.0.1",
+			"published": "2022-08-01T21:56:16.734014Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/12/8b/1698191f58b5999eaf4c9187f69580346ac19dc3ab5c0da58aa6e0c6e911/vsexprtools-1.0.1-py3-none-any.whl",
+				"hash": "32f0cdf5d60be66b27fb608d8b34d1e9f75018a1383a8155733d4d60af731cc6"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2022-07-29T22:52:10.701258Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/95/3e/95c35afb52f0f1ee8558b0df8b076d1063afc1e47bfbd026386ecf0cb829/vsexprtools-1.0.0-py3-none-any.whl",
+				"hash": "65cdf03e158ea5bc17f883fb30596f521ff63362e4e38cc274645b4d0a15213a"
+			}
+		},
+		{
+			"version": "0.0.2",
+			"published": "2022-07-26T14:34:34.309456Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/39/82/b95e67d082145fff2312fc1e977e8290fd8df820f6c53ec30cb913b7c5d3/vsexprtools-0.0.2-py3-none-any.whl",
+				"hash": "f562bb79df9be55f0f0f21094641249d04701c9c382edc951070aac3d7ac3b1d"
+			}
+		}
+	]
+}

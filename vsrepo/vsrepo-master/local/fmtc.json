@@ -1,0 +1,474 @@
+{
+	"name": "fmtconv",
+	"type": "VSPlugin",
+	"description": "High quality bitdepth, colorspace conversion and resizing",
+	"website": "https://github.com/EleonoreMizo/fmtconv",
+	"doom9": "https://forum.doom9.org/showthread.php?t=166504",
+	"category": "Resizing and Format Conversion",
+	"pypiname": "vapoursynth-fmtconv",
+	"identifier": "fmtconv",
+	"namespace": "fmtc",
+	"github": "https://github.com/EleonoreMizo/fmtconv",
+	"api": 4,
+	"releases": [
+		{
+			"version": "git:18a9cecb",
+			"published": "2024-10-10T14:44:44Z",
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/fmtconv/git-18a9cecb/linux-glibc-x86_64/2024-10-10T14.44.42%2B00.00Z/fmtconv-git-18a9cecb-linux-glibc-x86_64.zip",
+				"files": {
+					"libfmtconv.so": [
+						"libfmtconv.so",
+						"f2c7606362c9ff6d4dfab85ef3df67224d2f003c6888afa4532e806a4c62646c"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/fmtconv/git-18a9cecb/darwin-x86_64/2024-10-10T14.48.08%2B00.00Z/fmtconv-git-18a9cecb-darwin-x86_64.zip",
+				"files": {
+					"libfmtconv.dylib": [
+						"libfmtconv.dylib",
+						"2309153bb318c887eef4a77e400bb73b4840a7f4ab2fd5c3e4a9a11c9e8756ea"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/fmtconv/git-18a9cecb/darwin-aarch64/2024-10-10T14.43.54%2B00.00Z/fmtconv-git-18a9cecb-darwin-aarch64.zip",
+				"files": {
+					"libfmtconv.dylib": [
+						"libfmtconv.dylib",
+						"fb1445888bc13e74103a6c40ef581cd00a10e0913ff20037c9000b4d5c387bc2"
+					]
+				}
+			}
+		},
+		{
+			"version": "r30",
+			"published": "2022-08-31T06:58:58Z",
+			"win32": {
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r30/fmtconv-r30.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"74320bbf2e8cc0af59e225760aafd54894fdbb651b9bfd25c9dd91b56873dc4f"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r30/fmtconv-r30.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"ddbe77e0b09d745608202c9fbca2c70d0c26e0428b27b15b92dfd2cad87f1898"
+					]
+				}
+			}
+		},
+		{
+			"version": "r29",
+			"published": "2022-04-11T16:01:24Z",
+			"win32": {
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r29/fmtconv-r29.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"060446778787e55d8293d8488e304115bc9dfb92f6ed991eb70660e70fdc1522"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r29/fmtconv-r29.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"66f7b2ea35a6e3c4e57c8729eddaf01ec0bc293c064190bd0a02675709460994"
+					]
+				}
+			}
+		},
+		{
+			"version": "r28",
+			"published": "2021-11-20T09:40:53Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r28/fmtconv-r28.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"6fcf69169cd0880c7e48122f53e120a417df2aa6bc645261b1255a6655299d41"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r28/fmtconv-r28.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"39b8173959c15882955ed8f87c31c7ff51ee3200ca8f935479331d8280ac270a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r27",
+			"published": "2021-10-30T10:55:22Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r27/fmtconv-r27.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win32/fmtconv.dll",
+						"0ca4914a565f46b8407df07f178d5c582b85fe68ffa02ae0d6ae110ddea987f8"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r27/fmtconv-r27.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win64/fmtconv.dll",
+						"9ae63d83a6826433cfdc34a1a2ffa36730bd150a7248faa015ffa7358f9fc5e7"
+					]
+				}
+			}
+		},
+		{
+			"version": "r26",
+			"published": "2021-10-19T14:45:02Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r26/fmtconv-r26.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win32/fmtconv.dll",
+						"b1fad61e4a11d4f3b68ee6aa59c2e67380250cd4465b45e3b3c2cf2d182c379a"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r26/fmtconv-r26.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win64/fmtconv.dll",
+						"75045d0c3396b4812a843cae67fb293b1506841a2c2bf0185c3943f72e060e98"
+					]
+				}
+			}
+		},
+		{
+			"version": "r25",
+			"published": "2021-09-22T07:30:09Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r25/fmtconv-r25.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win32/fmtconv.dll",
+						"7f4036e4c3eb4e3528fca5f594188f87e0bbcffdcec36c7cadc167b4380112af"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r25/fmtconv-r25.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win64/fmtconv.dll",
+						"dfcf1a7ceacf486fc4ea30c587609170984fc782583b1dda4a4082f6fde03a2d"
+					]
+				}
+			}
+		},
+		{
+			"version": "r24",
+			"published": "2021-08-16T17:15:49Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r24/fmtconv-r24.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win32/fmtconv.dll",
+						"cab038fb2a357002924370fdba7af5b2af4082f7adefe54baa7befa8b0b3e3e6"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r24/fmtconv-r24.zip",
+				"files": {
+					"fmtconv.dll": [
+						"vapoursynth/win64/fmtconv.dll",
+						"f0fcfbb7ebf09b196126436976ed2b11fcf072ead0785b7178b19d247a763283"
+					]
+				}
+			}
+		},
+		{
+			"version": "r23",
+			"published": "2021-07-14T13:01:36Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r23/fmtconv-r23.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"2b78720148cdc6b13731d4bd9db7f111a4a6bd5b69faa6abddff9db710c23075"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r23/fmtconv-r23.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"fc3e12600242272f5612c69e1686530e2b9c6de67e4e3fb06de1012815e6a32a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r22",
+			"published": "2019-12-11T14:33:39Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r22/fmtconv-r22.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"5d83733dad88d9854e8498ef655f72f048fe7f8c759b9bcc6cf3057b9312c47f"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r22/fmtconv-r22.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"f18026f65cb9b8f04913ec9609f5077b3fd2a768725ccfb4996a64e14f66cacc"
+					]
+				}
+			}
+		},
+		{
+			"version": "r21",
+			"published": "2019-12-08T15:57:25Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r21/fmtconv-r21.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"b9bbcdbc63423ae68c9d9a24a2d56e46503f589dd80ed6973d2fa2ebd3e0a755"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r21/fmtconv-r21.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"9df29c4b6e68dba0b0f5cdbf2a9f9b5d758034fe4d990062b4bbaf8d26d09646"
+					]
+				}
+			}
+		},
+		{
+			"version": "r20",
+			"published": "2016-03-25T15:11:30Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r20/fmtconv-r20.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"2abdd9f966b63c235ada526bb3c58fc98258a3cd53a5f3c7a5cd56f00bda9464"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r20/fmtconv-r20.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"8dc6011e3c5b8589c616d318954d897f2c74272a8e2a303288fb09de84313ebf"
+					]
+				}
+			}
+		},
+		{
+			"version": "r19",
+			"published": "2016-03-19T11:03:46Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r19/fmtconv-r19.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"9260227215e104b92d113f337ec9629dff601007a2633c3b4199b7610abcec67"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r19/fmtconv-r19.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"646666517513886175c6333acdd06ab2263a9104d37ae6e96d45bb4aaf0a33c8"
+					]
+				}
+			}
+		},
+		{
+			"version": "r18",
+			"published": "2016-03-08T20:49:39Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r18/fmtconv-r18.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"03a76dc521d3542a60b8fec0c6b70ad5a084c63dcc48ec71d706764fb725a02d"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r18/fmtconv-r18.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"66d4071d78a64e86de88a713f5840444a04ac99b83ffaece5fef261279b017f9"
+					]
+				}
+			}
+		},
+		{
+			"version": "r17",
+			"published": "2015-07-08T17:09:28Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r17/fmtconv-r17.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"6c27f11a7615c025d6fb2b50f09e96554b8fbfacbd9155e8b46d722770793086"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r17/fmtconv-r17.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"affa70886167bbf4e9c7d2e848d973723d80a062dc7f94c7ad7231dfa411fd2e"
+					]
+				}
+			}
+		},
+		{
+			"version": "r16",
+			"published": "2015-07-01T13:51:45Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r16/fmtconv-r16.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"9e0c14f29a47ea5196dd939c19a27e4db3973726c6ed989be0ad1f226beef029"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r16/fmtconv-r16.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"f7f4c39aa10eba4c03858a11e4098c8061f4b46748af6b57290797d6b4f78e46"
+					]
+				}
+			}
+		},
+		{
+			"version": "r15",
+			"published": "2015-05-22T19:00:13Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r15/fmtconv-r15.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"76b3ec834686594ae514bf2d5a2cc34786fc2a3a9e3a5c146d0cb9812f7973cd"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r15/fmtconv-r15.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"47e8e32826a36538a7fe7b1db904af89138155ec6fc0c7eb1b7d753e3780c00b"
+					]
+				}
+			}
+		},
+		{
+			"version": "r14",
+			"published": "2015-05-20T20:34:20Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r14/fmtconv-r14.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"24a2f1518547c7ba93b4c2514576071676d179414a2e5a5212592ecaf0e07f2f"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r14/fmtconv-r14.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"90a6b7621790101f74cb39944ab3e457e8725f97edbc0b61089f868c06e9115a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r13",
+			"published": "2015-05-18T17:12:37Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r13/fmtconv-r13.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win32/fmtconv.dll",
+						"c6391ec3bf3b84f42fcb78435846b322c2e597435d7024c07eb2fb2500e5f66b"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/EleonoreMizo/fmtconv/releases/download/r13/fmtconv-r13.zip",
+				"files": {
+					"fmtconv.dll": [
+						"win64/fmtconv.dll",
+						"25dbab8f32a7ce4486e31dbe05875fbdb369b55a9050d39800956ee463ba0c07"
+					]
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,81 @@
+{
+	"name": "vsTAAmbk",
+	"type": "PyScript",
+	"description": "AA-script",
+	"website": "https://github.com/HomeOfVapourSynthEvolution/vsTAAmbk",
+	"category": "Scripts",
+	"identifier": "vstaambk",
+	"modulename": "vsTAAmbk",
+	"github": "https://github.com/HomeOfVapourSynthEvolution/vsTAAmbk",
+	"dependencies": [
+		"com.deinterlace.nnedi3",
+		"com.holywu.eedi2",
+		"com.holywu.eedi3",
+		"com.holywu.nnedi3cl",
+		"com.holywu.tcanny",
+		"com.mio.sangnom",
+		"com.nodame.awarpsharp2",
+		"com.nodame.msmoosh",
+		"com.nodame.mvtools",
+		"com.vapoursynth.eedi3",
+		"com.vapoursynth.removegrainvs",
+		"fmtconv",
+		"havsfunc",
+		"mvsfunc",
+		"xxx.abc.znedi3"
+	],
+	"releases": [
+		{
+			"version": "v0.8.2",
+			"published": "2023-02-13T16:39:01Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/vsTAAmbk/zipball/v0.8.2",
+				"files": {
+					"vsTAAmbk.py": [
+						"HomeOfVapourSynthEvolution-vsTAAmbk-2749197/vsTAAmbk.py",
+						"a54ffc5f9cc88ce000f32b1b62fd5696516390889cb83f97cf80e8b7d67e2900"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.8.1",
+			"published": "2021-09-10T15:01:11Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/vsTAAmbk/zipball/v0.8.1",
+				"files": {
+					"vsTAAmbk.py": [
+						"HomeOfVapourSynthEvolution-vsTAAmbk-9d0e19d/vsTAAmbk.py",
+						"1337c38185d34d48daf6c66a388f05f28834232fe38844d1fd77c2a040550f66"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.8.0",
+			"published": "2018-05-11T06:01:23Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/vsTAAmbk/zipball/v0.8.0",
+				"files": {
+					"vsTAAmbk.py": [
+						"HomeOfVapourSynthEvolution-vsTAAmbk-b1938f6/vsTAAmbk.py",
+						"d55ba729d7aef35482f2171c67db3e4ed68ade1f3542e51e2309c6d61e5ee256"
+					]
+				}
+			}
+		},
+		{
+			"version": "v0.7.6",
+			"published": "2018-05-11T05:43:00Z",
+			"script": {
+				"url": "https://api.github.com/repos/HomeOfVapourSynthEvolution/vsTAAmbk/zipball/v0.7.6",
+				"files": {
+					"vsTAAmbk.py": [
+						"HomeOfVapourSynthEvolution-vsTAAmbk-18c3f0c/vsTAAmbk.py",
+						"8b2a776b1edec5e55cf3395e3f7ec87d45eac9037b1f0e87ea84fb09517ede2c"
+					]
+				}
+			}
+		}
+	]
+}

@@ -1,0 +1,204 @@
+{
+	"name": "FFmpegSource2",
+	"type": "VSPlugin",
+	"description": "A general source plugin based on FFmpeg",
+	"website": "https://github.com/FFMS/ffms2",
+	"doom9": "https://forum.doom9.org/showthread.php?t=127037",
+	"category": "Source/Output",
+	"identifier": "com.vapoursynth.ffms2",
+	"namespace": "ffms2",
+	"github": "https://github.com/FFMS/ffms2",
+	"pypiname": "vapoursynth-ffms2",
+	"ignore": [
+		"ffms-2.17",
+		"2.18",
+		"2.19.1"
+	],
+	"releases": [
+		{
+			"version": "5.0",
+			"published": "2024-05-28T19:53:13Z",
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/5.0/ffms2-5.0-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-5.0-msvc/x64/ffms2.dll",
+						"970d3f8d170fd13a2dd8a7e8a7f56b0ce5a1dc7eea79d1774bbb2c2cab47e3f0"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/ffms2-257712fe8f3f103bfc94d236e8efb02dd18f1bcd/FFmpegSource2-5.0-darwin-aarch64.zip",
+				"files": {
+					"libffms2.dylib": [
+						"libffms2.dylib",
+						"d5932c47ee6e857f426dc4e40f8c4d38a27d91821637b31aad58831d9997e55a"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/ffms2-fb5016322ab87a120fcc750c6571e4cf5c9e1a5e/FFmpegSource2-5.0-darwin-x86_64.zip",
+				"files": {
+					"libffms2.dylib": [
+						"libffms2.dylib",
+						"2d45455dbfc34ef634fcd0627aa1c94a95d8204f97100bae2b9b0b33f600e9b0"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/ffms2-227a29cbcd8ac0fc2926a266d099a3c9feeda493/FFmpegSource2-5.0-linux-glibc-x86_64.zip",
+				"files": {
+					"libffms2.so": [
+						"libffms2.so",
+						"7c51de8036d1c62b9bca23b1ed9cc90ec118f361d4ff3c7c5ac0ef6acf554a02"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.40",
+			"published": "2020-08-22T11:29:17Z",
+			"win32": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.40/ffms2-2.40-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.40-msvc/x86/ffms2.dll",
+						"92267954edd18b8da5d1c851e527fe6a2763d651f4bd0ed81689657d78da7e65"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.40/ffms2-2.40-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.40-msvc/x64/ffms2.dll",
+						"b4a68d176afdcd0beb578222f084c682876f8279eac0fc970278e7a721bb60d3"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.23",
+			"published": "2016-10-18T17:29:21Z",
+			"win32": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.23/ffms2-2.23.1-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.23.1-msvc/x86/ffms2.dll",
+						"2557f058ba0e4c6535def49c3911618e2502f06f5a161b0ddcf2b3294b0f4488"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.23/ffms2-2.23.1-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.23.1-msvc/x64/ffms2.dll",
+						"efaf8ee93f318bba9eefd007dbde8ea430f06a60e5cbc5ed5ee32a13d2ab1b61"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.22",
+			"published": "2015-10-12T21:30:23Z",
+			"win32": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.22/ffms2-2.22-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.22-msvc/x86/ffms2.dll",
+						"a229f661cbd1a57589c5f7ad66137d3516151715164cb643353bdfe1ac21a956"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.22/ffms2-2.22-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.22-msvc/x64/ffms2.dll",
+						"cbeea2c85e11b63464d351eab41da12340896334d1c6b4165c50dcefc1db5904"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.21",
+			"published": "2015-05-16T21:16:18Z",
+			"win32": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.21/ffms2-2.21-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.21-msvc/x86/ffms2.dll",
+						"66c1bb4aacb763842deb48f1e7c9532f9f43bdaa09aacc8d0811d4e0115b1326"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.21/ffms2-2.21-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.21-msvc/x64/ffms2.dll",
+						"cab72f6b5e6afeb4c207d5947ff55861cd6faa28624f6480c990f99b24b2000d"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.20",
+			"published": "2014-06-20T16:12:07Z",
+			"win32": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.20/ffms2-2.20-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.20-msvc/x86/ffms2.dll",
+						"22c002e506cb86a211b715a923b3733e7b7d5a3067f2d12f7833964f9638bd8d"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.20/ffms2-2.20-msvc.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.20-msvc/x64/ffms2.dll",
+						"d5b7cc3fd1f369423ccd221bda26c3470132e068cd6aa9c96258c57616f49087"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.19",
+			"published": "2013-09-07T20:29:11Z",
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.19/ffms2-2.19.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.19/x64/ffms2.dll",
+						"5e17c52486134fc288ffe8e1215b0203e5b55111d707b3c63428fa84d749600f"
+					]
+				}
+			}
+		},
+		{
+			"version": "2.18-rc1",
+			"published": "2013-08-19T15:55:06Z",
+			"win32": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.18-rc1/ffms2-2.18-rc1.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.18-rc1/x86/ffms2.dll",
+						"43ce505d4963089fe0484d1568851028e50428673dc0f629a628a5d6eafce0fb"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/FFMS/ffms2/releases/download/2.18-rc1/ffms2-2.18-rc1.7z",
+				"files": {
+					"ffms2.dll": [
+						"ffms2-2.18-rc1/x64/ffms2.dll",
+						"b366a84d8f9f4efad24513e2d79f2c3bacecf7dd5f23de121405f60fb3c7467b"
+					]
+				}
+			}
+		}
+	]
+}

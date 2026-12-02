@@ -1,0 +1,75 @@
+{
+	"name": "RemoveGrain",
+	"type": "VSPlugin",
+	"category": "Denoising",
+	"description": "RemoveGrain is a spatial denoising filter with various filtering modes.",
+	"website": "https://github.com/vapoursynth/vs-removegrain/blob/master/docs/rgvs.rst",
+	"github": "https://github.com/vapoursynth/vs-removegrain",
+	"identifier": "com.vapoursynth.removegrainvs",
+	"namespace": "rgvs",
+	"api": 4,
+	"releases": [
+		{
+			"version": "git:89ca38a",
+			"published": "2024-10-09T22:47:45Z",
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.removegrainvs/git-89ca38a/linux-glibc-x86_64/2024-10-09T22.47.43%2B00.00Z/RemoveGrain-git-89ca38a-linux-glibc-x86_64.zip",
+				"files": {
+					"libremovegrain.so": [
+						"libremovegrain.so",
+						"5f5ea8248e7752fc5964ac8cef87248d912d75fc046bdc15ce96e790281ef165"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.removegrainvs/git-89ca38a/darwin-x86_64/2024-10-09T22.52.26%2B00.00Z/RemoveGrain-git-89ca38a-darwin-x86_64.zip",
+				"files": {
+					"libremovegrain.dylib": [
+						"libremovegrain.dylib",
+						"1383538a702277d50edd669b2a692c5ceb16a0935ed0fb42972cdd9020de5510"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.removegrainvs/git-89ca38a/darwin-aarch64/2024-10-09T22.47.59%2B00.00Z/RemoveGrain-git-89ca38a-darwin-aarch64.zip",
+				"files": {
+					"libremovegrain.dylib": [
+						"libremovegrain.dylib",
+						"d925c3f25c0ec6d4f102b0248b8706cb309e99f580937de234e21c60c2512697"
+					]
+				}
+			},
+			"linux-glibc-x86_64-v3": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.vapoursynth.removegrainvs/git-89ca38a/linux-glibc-x86_64-v3/2026-01-12T12.48.55%2B00.00Z/RemoveGrain-git-89ca38a-linux-glibc-x86_64-v3.zip",
+				"files": {
+					"libremovegrain.so": [
+						"libremovegrain.so",
+						"a31f41a5cf12444e70266ce8c6a14551c484dad4dd9d5959b9a4626df3b5c534"
+					]
+				}
+			}
+		},
+		{
+			"version": "R1",
+			"published": "2021-09-09T18:21:31Z",
+			"win32": {
+				"url": "https://github.com/vapoursynth/vs-removegrain/releases/download/R1/removegrain-r1.7z",
+				"files": {
+					"RemoveGrainVS.dll": [
+						"win32/RemoveGrainVS.dll",
+						"38f32d460e72d91812a27e33018eaf03abc4d054c5ef54599daacd80a34d9f2c"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/vapoursynth/vs-removegrain/releases/download/R1/removegrain-r1.7z",
+				"files": {
+					"RemoveGrainVS.dll": [
+						"win64/RemoveGrainVS.dll",
+						"eed537d5f0de88fc4d5acac1d3dde16b3c81524565fd1fe5e4322bd91117c3fe"
+					]
+				}
+			}
+		}
+	]
+}

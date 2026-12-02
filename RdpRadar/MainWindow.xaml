@@ -1,0 +1,90 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="RDP Radar" Width="1080" Height="720" MinWidth="840" MinHeight="560"
+        WindowStartupLocation="CenterScreen" Background="#101827" Foreground="#E8EEF8" FontFamily="Segoe UI">
+  <Window.Resources>
+    <Style TargetType="Button">
+      <Setter Property="Background" Value="#26364D"/><Setter Property="Foreground" Value="White"/>
+      <Setter Property="Padding" Value="16,9"/><Setter Property="Margin" Value="0,0,8,0"/>
+      <Setter Property="BorderThickness" Value="0"/><Setter Property="Cursor" Value="Hand"/>
+      <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+        <Border x:Name="Chrome" Background="{TemplateBinding Background}" CornerRadius="6" Padding="{TemplateBinding Padding}">
+          <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+        <ControlTemplate.Triggers>
+          <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Chrome" Property="Opacity" Value="0.8"/></Trigger>
+          <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Chrome" Property="Opacity" Value="0.4"/></Trigger>
+        </ControlTemplate.Triggers>
+      </ControlTemplate></Setter.Value></Setter>
+    </Style>
+    <Style TargetType="TextBox">
+      <Setter Property="Background" Value="#1C293C"/><Setter Property="Foreground" Value="White"/>
+      <Setter Property="CaretBrush" Value="White"/><Setter Property="BorderBrush" Value="#3C4C63"/>
+      <Setter Property="Padding" Value="10,8"/><Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+    <Style TargetType="DataGridColumnHeader">
+      <Setter Property="Background" Value="#25354B"/><Setter Property="Foreground" Value="#BAC8DE"/>
+      <Setter Property="Padding" Value="12,10"/><Setter Property="BorderThickness" Value="0"/>
+    </Style>
+    <Style TargetType="DataGridCell">
+      <Setter Property="Padding" Value="10,8"/><Setter Property="BorderThickness" Value="0"/>
+      <Setter Property="VerticalContentAlignment" Value="Center"/>
+    </Style>
+  </Window.Resources>
+  <Grid Margin="28">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+    </Grid.RowDefinitions>
+    <StackPanel Margin="0,0,0,24">
+      <TextBlock Text="RDP Radar" FontSize="30" FontWeight="SemiBold"/>
+      <TextBlock Text="Vos postes du réseau local, à portée de clic." Foreground="#9AAFCB" Margin="0,6,0,0"/>
+    </StackPanel>
+    <Grid Grid.Row="1" Margin="0,0,0,18">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="95"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+      <StackPanel Margin="0,0,12,0"><TextBlock Text="RÉSEAU IPv4 / CIDR" FontSize="11" Foreground="#9AAFCB" Margin="0,0,0,6"/>
+        <TextBox x:Name="Network" ToolTip="Exemple : 192.168.1.0/24. Plages /20 à /32."/></StackPanel>
+      <StackPanel Grid.Column="1" Margin="0,0,12,0"><TextBlock Text="PORT" FontSize="11" Foreground="#9AAFCB" Margin="0,0,0,6"/>
+        <TextBox x:Name="Port" Text="3389"/></StackPanel>
+      <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Bottom">
+        <Button x:Name="Scan" Content="Scanner le réseau" Background="#2563EB"/>
+        <Button x:Name="Stop" Content="Arrêter" IsEnabled="False"/>
+      </StackPanel>
+    </Grid>
+    <Grid Grid.Row="2" Margin="0,0,0,14">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="*"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+      <Grid>
+        <TextBox x:Name="Search" ToolTip="Rechercher par nom ou adresse IP"/>
+        <TextBlock Text="Rechercher un nom ou une adresse IP…" Foreground="#8395AF" Margin="11,0,0,0" VerticalAlignment="Center" IsHitTestVisible="False">
+          <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/>
+            <Style.Triggers><DataTrigger Binding="{Binding Text, ElementName=Search}" Value=""><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers>
+          </Style></TextBlock.Style>
+        </TextBlock>
+      </Grid>
+      <CheckBox x:Name="OnlyFavorites" Grid.Column="1" Content="Favoris uniquement" Foreground="#E8EEF8" VerticalAlignment="Center" Margin="20,0,0,0"/>
+    </Grid>
+    <DataGrid x:Name="Hosts" Grid.Row="3" AutoGenerateColumns="False" IsReadOnly="True" SelectionMode="Single"
+              CanUserAddRows="False" CanUserDeleteRows="False" HeadersVisibility="Column" RowHeaderWidth="0"
+              Background="#172336" Foreground="#E8EEF8" RowBackground="#172336" AlternatingRowBackground="#1C293C"
+              BorderBrush="#34435A" GridLinesVisibility="None" HorizontalScrollBarVisibility="Auto" RowHeight="38">
+      <DataGrid.Columns>
+        <DataGridTextColumn Header="Favori" Binding="{Binding Star}" Width="65"/>
+        <DataGridTextColumn Header="Nom du PC" Binding="{Binding Name}" Width="*" MinWidth="210"/>
+        <DataGridTextColumn Header="Adresse IP" Binding="{Binding Address}" Width="150"/>
+        <DataGridTextColumn Header="Port" Binding="{Binding Port}" Width="75"/>
+        <DataGridTextColumn Header="État" Binding="{Binding Status}" Width="190"/>
+      </DataGrid.Columns>
+    </DataGrid>
+    <StackPanel Grid.Row="4" Orientation="Horizontal" Margin="0,18,0,18">
+      <Button x:Name="Connect" Content="Se connecter" Background="#2563EB"/>
+      <Button x:Name="Favorite" Content="Ajouter / retirer favori"/>
+      <Button x:Name="Manual" Content="Ajouter une IP"/>
+    </StackPanel>
+    <StackPanel Grid.Row="5">
+      <ProgressBar x:Name="Progress" Height="5" Foreground="#3B82F6" Background="#26364D" BorderThickness="0"/>
+      <TextBlock x:Name="Status" Text="Prêt. Lancez un scan pour découvrir les postes." Margin="0,10,0,6" Foreground="#BAC8DE"/>
+      <TextBlock Text="Port TCP ouvert : service potentiel. L’accès RDP dépend du service, du pare-feu et de vos droits."
+                 Foreground="#8395AF" FontSize="11" TextWrapping="Wrap"/>
+    </StackPanel>
+  </Grid>
+</Window>

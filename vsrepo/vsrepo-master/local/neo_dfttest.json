@@ -1,0 +1,148 @@
+{
+	"name": "Neo DFTTest",
+	"type": "VSPlugin",
+	"description": "A 2D/3D Frequency Domain denoiser",
+	"website": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest",
+	"doom9": "https://forum.doom9.org/showthread.php?t=181294",
+	"category": "Denoising",
+	"identifier": "in.7086.neo_dfttest",
+	"namespace": "neo_dfttest",
+	"github": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest",
+	"dependencies": [
+		"org.fftw.fftw3"
+	],
+	"releases": [
+		{
+			"version": "r12",
+			"published": "2026-03-19T20:16:27Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r12/neo_DFTTest-r12.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x86/neo-dfttest.dll",
+						"0be953f240fab0594273a6ea763fd50c41bd837a838208b5563f808ad6974363"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r12/neo_DFTTest-r12.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x64/neo-dfttest.dll",
+						"85d602689e21f852a90c228e2093c14655eec0b9e0a07291882e8cac7595052f"
+					]
+				}
+			}
+		},
+		{
+			"version": "r11",
+			"published": "2025-12-07T00:55:53Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r11/neo_DFTTest-r11.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x86/neo-dfttest.dll",
+						"8dc11975b415b33aa45f3ff69f45ab44a7f376c468d3adf3b0ba276d4ef4bc68"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r11/neo_DFTTest-r11.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x64/neo-dfttest.dll",
+						"acfe8d60204e12c0e3fcb19614d1b6b8222a1879b128ae3b3379aa640676bcbc"
+					]
+				}
+			}
+		},
+		{
+			"version": "r10",
+			"published": "2025-12-05T03:53:04Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r10/neo_DFTTest-r10.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x86/neo-dfttest.dll",
+						"8548f3a9ced8b8295c20ae21dfdeb8e50d06215b1ee1383e8e6d0c74797453da"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r10/neo_DFTTest-r10.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x64/neo-dfttest.dll",
+						"6ce9c7c6e0f59f2ab9c6de791b73342d312db3518dc6da057adcdd2697285ee1"
+					]
+				}
+			}
+		},
+		{
+			"version": "r9",
+			"published": "2025-12-01T01:02:31Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r9/neo_DFTTest-r9.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x86/neo-dfttest.dll",
+						"fcc0f3ebcc0fe58b516efc72032d0da922cdf9528edda32d7a680d6fb38c6d94"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r9/neo_DFTTest-r9.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x64/neo-dfttest.dll",
+						"28ad799f747320f9b60b8750cccf9475039a45be24bc303a5006202ea5b5527a"
+					]
+				}
+			}
+		},
+		{
+			"version": "r8",
+			"published": "2022-08-30T00:08:02Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r8/neo_DFTTest-r8.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x86/neo-dfttest.dll",
+						"5810fb248205d12b64ee8ecb18a5f0b3ac88403db6d2fd89f02a97480ffde9e8"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r8/neo_DFTTest-r8.7z",
+				"files": {
+					"neo-dfttest.dll": [
+						"x64/neo-dfttest.dll",
+						"9444bb434ea58303c6fae466708fe46100a4aad04bb212f8be503e15d8102363"
+					]
+				}
+			}
+		},
+		{
+			"version": "r7",
+			"published": "2020-04-16T04:37:38Z",
+			"win32": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r7/neo-dfttest_r7.zip",
+				"files": {
+					"neo-dfttest.dll": [
+						"clang-x86/neo-dfttest.dll",
+						"7807db04ce1f4c5ad910ff674461d44eb41967e44387fb475948807043220b16"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfAviSynthPlusEvolution/neo_DFTTest/releases/download/r7/neo-dfttest_r7.zip",
+				"files": {
+					"neo-dfttest.dll": [
+						"clang-x64/neo-dfttest.dll",
+						"73897e0529ce100a2d33b5d5f157c3e384b04117e9f3bb62bffea79958fde518"
+					]
+				}
+			}
+		}
+	]
+}

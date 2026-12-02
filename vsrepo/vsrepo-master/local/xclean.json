@@ -1,0 +1,159 @@
+{
+	"name": "xClean",
+	"type": "PyScript",
+	"category": "Denoising",
+	"description": "3-pass denoiser",
+	"doom9": "https://forum.doom9.org/showthread.php?t=183245",
+	"github": "https://github.com/mysteryx93/xClean",
+	"identifier": "xClean",
+	"modulename": "xclean",
+	"updatemode": "git-commits",
+	"dependencies": [
+		"com.Khanattila.KNLMeansCL",
+		"com.nodame.awarpsharp2",
+		"com.nodame.mvsf",
+		"com.nodame.mvtools",
+		"com.vapoursynth.bm3d",
+		"com.vapoursynth.removegrainsf",
+		"com.vapoursynth.removegrainvs",
+		"com.wolframrhodium.bm3dcpu",
+		"com.wolframrhodium.bm3dcuda_rtc",
+		"fmtconv",
+		"in.7086.neo_f3kdb",
+		"in.7086.neo_tmedian",
+		"info.akarin.vsplugin",
+		"nnedi3_resample"
+	],
+	"releases": [
+		{
+			"version": "git:3d7f5c1",
+			"published": "2026-01-07T12:48:59Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/3d7f5c11b7601ae4d7f011f5bd49859568c688f4",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-3d7f5c1/xClean.py",
+						"0942faae4ed48712ba1511260ef861f2e49d7feeb121f0717b1a5480cdc44fea"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:24bdfd2",
+			"published": "2025-01-24T09:34:58Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/24bdfd23a5133bdf34904de12e0792ea5dbe5750",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-24bdfd2/xClean.py",
+						"73764cdc5a97690bc3fc7f0c560fb3348a642e055cf2d3f3a57d89371f99ad7d"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:2ece7a3",
+			"published": "2022-05-16T07:29:03Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/2ece7a3683dd55ea3465703cc9ee9a6981cb091c",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-2ece7a3/xClean.py",
+						"f8e058599febd87abdf2aa5aab31aee1702f2e54bde6e5eb20e6d615ba81dc76"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:404e8b9",
+			"published": "2022-03-29T08:45:06Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/404e8b99a6f29903c2742aa255b7b832918120c5",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-404e8b9/xClean.py",
+						"1b0d4f62f1dfc65c30aaddca8d556b0d349bcf7bddf60e09832194cebaae2411"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:9e8bdb5",
+			"published": "2021-11-11T02:01:50Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/9e8bdb5645d8e655db60c6ddec3df23e7689a7a5",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-9e8bdb5/xClean.py",
+						"498b3ff99e2f9f6a816a7136a71a6af6d36945b6394291247095822dbfc8d267"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:7604233",
+			"published": "2021-10-27T21:37:36Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/7604233008f223bb212a338eb4eaa7efdd4e4f91",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-7604233/xClean.py",
+						"d6dafd5833bbed90a98e85e31baac73ad81bdaa80fed3538819650047786eb58"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:7868cf6",
+			"published": "2021-10-19T16:37:03Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/7868cf675f9da539903f235ef744d1eec290431b",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-7868cf6/xClean.py",
+						"201fe9c005a9653318ea959db41fa7b773cd644744a82169db26dfe0cba2b644"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:e763e3f",
+			"published": "2021-10-13T18:44:35Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/e763e3ff9ebcdf03c34d9ba82f86c2ab52857d74",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-e763e3f/xClean.py",
+						"0df34743f2cefd68baa691e28e1c146feff39046287ebe54429f6e655bbb4fa3"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:c28f516",
+			"published": "2021-10-13T06:36:26Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/c28f5160427190524bb2ca81575ba9bb83bd0fa1",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-c28f516/xClean.py",
+						"032758b24d975b8660cc07fdf16cba57791e961baf6fc6b423e6bdd049da0e48"
+					]
+				}
+			}
+		},
+		{
+			"version": "git:b1d4835",
+			"published": "2021-10-05T04:46:58Z",
+			"script": {
+				"url": "https://api.github.com/repos/mysteryx93/xClean/zipball/b1d4835c60826c305e5bc98751686864039e6c85",
+				"files": {
+					"xClean.py": [
+						"mysteryx93-xClean-b1d4835/xClean.py",
+						"3e043bf60b11fcba982c17b09f6699239b6df753ee818262e28af53878643f97"
+					]
+				}
+			}
+		}
+	]
+}

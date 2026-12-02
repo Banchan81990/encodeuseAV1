@@ -1,0 +1,92 @@
+{
+	"name": "vsfieldkit",
+	"type": "PyWheel",
+	"category": "Deinterlacing",
+	"description": "Collection of functions for working with interlaced content in VapourSynth.",
+	"website": "https://vsfieldkit.justinarthur.com",
+	"doom9": "https://forum.doom9.org/showthread.php?t=184063",
+	"github": "https://github.com/JustinTArthur/vsfieldkit",
+	"pypiname": "vsfieldkit",
+	"identifier": "vsfieldkit",
+	"modulename": "vsfieldkit",
+	"wheelname": "vsfieldkit",
+	"dependencies": [
+		"com.nodame.fillborders",
+		"the.weather.channel",
+		"xxx.abc.znedi3"
+	],
+	"releases": [
+		{
+			"version": "2.1.0",
+			"published": "2023-10-07T21:41:34.444163Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/55/33/a4a2cd1ebf2cf71d1880d87642d4fed7fcb29ec399a7ec8cf45f0983d289/vsfieldkit-2.1.0-py3-none-any.whl",
+				"hash": "bbf8be369b827cd284df712f5a5a292ae6c821e12ae73837b5e691c46cc24b98"
+			}
+		},
+		{
+			"version": "2.0.1",
+			"published": "2023-03-26T08:27:04.476023Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/91/9c/bfc4d3c6138a8bd5ebcb171c18306109acab01b5aa2b988dcb2c5a188dba/vsfieldkit-2.0.1-py3-none-any.whl",
+				"hash": "2598c66aeb0c7a3b9bee9dbc0ea40ac46e14a50cc6f770256fa2d4ec0ec72249"
+			}
+		},
+		{
+			"version": "2.0.0",
+			"published": "2023-03-13T05:51:28.868749Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d0/63/c0fc23c244787172026eaef69b01c913243960e2a2278f8b04764ea3f33d/vsfieldkit-2.0.0-py3-none-any.whl",
+				"hash": "b92f84f7badd38e859e0486b02608e9d76b459626b70a1d3cf8b23bb9fb74a4c"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2022-11-28T05:11:33.098484Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f1/1e/f9ac582440c1480ea1534d198fe4f2dacebc7a3ead4d8ddee1bb9bb3cc0d/vsfieldkit-1.1.0-py3-none-any.whl",
+				"hash": "0f91dc7594ed0cdcb1322a47b19d4d97612419bd0746636685a1c7e262965be7"
+			}
+		},
+		{
+			"version": "1.0.2",
+			"published": "2022-07-18T05:18:20.960639Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/79/c0/0319a2445407749c416468c7e2913058a9ee767cdb1f7cd089d8791fb3a0/vsfieldkit-1.0.2-py3-none-any.whl",
+				"hash": "a649ceca04e5069d345696a7d6b6ebc25daaba466cb7a96bd31e59dd85945eb6"
+			}
+		},
+		{
+			"version": "1.0.1",
+			"published": "2022-05-12T07:18:46.095771Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f8/30/961f0ccdcfbaf72bc386d56dc7e4834c845e9fbfc361be0deb5653ed78b5/vsfieldkit-1.0.1-py3-none-any.whl",
+				"hash": "cfa38ec6791c5443d155fd6f2d084ec328fd7f1c93f157323be077492a7ec97a"
+			}
+		},
+		{
+			"version": "0.3.0",
+			"published": "2022-04-17T07:56:02.509405Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/4f/3b/945389db8c50028eea3fc1d73fa1b4eef9891a648486b75266c5790d2c4e/vsfieldkit-0.3.0-py3-none-any.whl",
+				"hash": "249abf55e52f44115fc556800e1462a1fec54ffca3b6d5dbc96de241040532bf"
+			}
+		},
+		{
+			"version": "0.2.0",
+			"published": "2022-02-24T11:24:45.552955Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/cc/df/6baeb0829e712a16667429c3dc9e7413198316787eccda2941aee45bc347/vsfieldkit-0.2.0-py3-none-any.whl",
+				"hash": "b33efb1947608a37c3a6c2ab391a821ee5b0f4901095efe2f646b1de48c4c045"
+			}
+		},
+		{
+			"version": "0.1.0",
+			"published": "2022-02-14T06:36:07.293577Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/75/6b/ff8ca356301dc860e5fc8383395e968336f5f7473d52ed76576edc6721eb/vsfieldkit-0.1.0-py3-none-any.whl",
+				"hash": "815a40087eda9141fdc4a122111e3ed8b2b50713b34be28e2b41b0fb77f3687a"
+			}
+		}
+	]
+}

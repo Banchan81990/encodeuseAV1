@@ -1,0 +1,347 @@
+{
+	"name": "TCanny",
+	"type": "VSPlugin",
+	"description": "Canny edge detection",
+	"website": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny",
+	"doom9": "https://forum.doom9.org/showthread.php?t=172158",
+	"category": "Other",
+	"identifier": "com.holywu.tcanny",
+	"namespace": "tcanny",
+	"github": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny",
+	"api": 4,
+	"releases": [
+		{
+			"version": "git:14ac2ce",
+			"published": "2024-10-12T16:53:42Z",
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.tcanny/git-14ac2ce/linux-glibc-x86_64/2024-10-12T16.53.40%2B00.00Z/TCanny-git-14ac2ce-linux-glibc-x86_64.zip",
+				"files": {
+					"libtcanny.so": [
+						"libtcanny.so",
+						"5cf72b89c3857f72b941e02685360337914834d77fcc0a8710a0f47a32fbba15"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.tcanny/git-14ac2ce/darwin-x86_64/2024-10-12T16.55.48%2B00.00Z/TCanny-git-14ac2ce-darwin-x86_64.zip",
+				"files": {
+					"libtcanny.dylib": [
+						"libtcanny.dylib",
+						"305b12d6ef5dcc73056d57bebc5ce21202e0e58d4b561334d885e3ac13fab05c"
+					]
+				}
+			},
+			"darwin-aarch64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.tcanny/git-14ac2ce/darwin-aarch64/2024-10-12T16.53.45%2B00.00Z/TCanny-git-14ac2ce-darwin-aarch64.zip",
+				"files": {
+					"libtcanny.dylib": [
+						"libtcanny.dylib",
+						"c4d7e10f077bda87c12225f00d437c78b7e4b23a85ca038400d6a0e34641be10"
+					]
+				}
+			}
+		},
+		{
+			"version": "r14",
+			"published": "2022-01-15T04:00:06Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r14/TCanny-r14-win64.7z",
+				"files": {
+					"TCanny.dll": [
+						"TCanny.dll",
+						"372d0399d9806026e5e3631a957525364c5bf06fd43766f111505769ca0c1aca"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.tcanny/r14/linux-glibc-x86_64/2024-09-30T20.55.31%2B00.00Z/TCanny-r14-linux-glibc-x86_64.zip",
+				"files": {
+					"libtcanny.so": [
+						"libtcanny.so",
+						"481f1b4026d815256a1f44f826964e95c09c85a83c8da12c40dc50275d59283a"
+					]
+				}
+			},
+			"darwin-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/com.holywu.tcanny/r14/darwin-x86_64/2024-09-30T21.00.45%2B00.00Z/TCanny-r14-darwin-x86_64.zip",
+				"files": {
+					"libtcanny.dylib": [
+						"libtcanny.dylib",
+						"d2124036f3ad8ea4dfb1f064f87f64d6cff4111b602f375bdb1c72ad63c2d5b2"
+					]
+				}
+			}
+		},
+		{
+			"version": "r13",
+			"published": "2021-11-04T11:21:41Z",
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r13/TCanny-r13-win64.7z",
+				"files": {
+					"TCanny.dll": [
+						"TCanny.dll",
+						"d685a75581d73eacf5f67d97b9f0132eb69202d6a3e9d6e713db87c1c36a607e"
+					]
+				}
+			}
+		},
+		{
+			"version": "r12",
+			"published": "2019-02-05T10:01:28Z",
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r12/TCanny-r12.7z",
+				"files": {
+					"TCanny.dll": [
+						"plugins64/TCanny.dll",
+						"ce9bb45071b326c6c8e626da2b94ea2b86fe2ee39a1be5bd14a065ac42547121"
+					]
+				}
+			}
+		},
+		{
+			"version": "r11",
+			"published": "2018-12-02T16:31:02Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r11/TCanny-r11.7z",
+				"files": {
+					"TCanny.dll": [
+						"plugins64/TCanny.dll",
+						"8f25f1e6fc7e70a71fae20169e5efe49232363efd3e6bafd7eca44be145adcc4"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r11/TCanny-r11.7z",
+				"files": {
+					"TCanny.dll": [
+						"plugins64/TCanny.dll",
+						"8f25f1e6fc7e70a71fae20169e5efe49232363efd3e6bafd7eca44be145adcc4"
+					]
+				}
+			}
+		},
+		{
+			"version": "r10",
+			"published": "2017-07-30T07:39:49Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r10/TCanny-r10.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"92a7b9dff0754a15eb30da7a073720066be82c844c1d99223ef6eecbb5868bf3"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r10/TCanny-r10.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"dc29ec7746f60030e4d9e625d28052f62f7ecf9c35176398f54ca98ec9a43439"
+					]
+				}
+			}
+		},
+		{
+			"version": "r9",
+			"published": "2017-02-26T14:46:18Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r9/TCanny-r9.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"13d12d32ff4c32015df0f6bf3ed8feec3d36c8e1b7553c584cdc98b6958a5cc5"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r9/TCanny-r9.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"28394df3c6739ff9ede9930c5bc7bd9ddce77901fc51ffe7a5a6578154413eef"
+					]
+				}
+			}
+		},
+		{
+			"version": "r8",
+			"published": "2016-09-09T16:10:46Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r8/TCanny-r8.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"093eeb4df19889b45a06c909511e31dc2023ea1c811d1bd76ca08614debb4033"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r8/TCanny-r8.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"8c3ed3cc0c91d19f313849af558bb83900e41b2e49b99a7085919fcb9ac17f09"
+					]
+				}
+			}
+		},
+		{
+			"version": "r7",
+			"published": "2016-08-26T08:23:25Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r7/TCanny-r7.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"7f51962aea1c9e36e50dbc21487fc1db8d0e48e6980615afc9bdf69592f5a417"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r7/TCanny-r7.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"c1ab6b1edbb93895620d091bc020176218b269a23bf0dddae16fcc3dfdb583f0"
+					]
+				}
+			}
+		},
+		{
+			"version": "r6",
+			"published": "2016-08-14T09:40:21Z"
+		},
+		{
+			"version": "r5",
+			"published": "2016-03-18T16:56:22Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r5/TCanny-r5.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"f108db646806eea634009f09aea784dbbce9e0d9f745ab196c3bf27406bc9ab6"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r5/TCanny-r5.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"b5ca9a5910625264e6fa31981915fa241ce91b4c53d8a4a838fe37bc0321c317"
+					]
+				}
+			}
+		},
+		{
+			"version": "r4",
+			"published": "2016-03-12T13:40:09Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r4/TCanny-r4.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"3682313cb946b8a8286143da875e74b294f7002495067ce9997aa967246694f2"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r4/TCanny-r4.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"402000dd0b9e78037b407bdc85b8ac6152baa2ef7f762e29abf8cd7030756a51"
+					]
+				}
+			}
+		},
+		{
+			"version": "r3",
+			"published": "2015-06-28T06:03:18Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r3/TCanny-r3.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"1d3a876a9e547b4aecdaa539c853ac78cbffdad3f8e72bc3108e78bdcd2380fa"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r3/TCanny-r3.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"04d88bfaacd392efd8d5219ed9832c5125b9f23326c8910f998288dbfc8a2ca5"
+					]
+				}
+			}
+		},
+		{
+			"version": "r2",
+			"published": "2015-05-22T14:46:15Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r2/TCanny-r2.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"4653ff84e117be41ecad21da036ca9c315a1553f9047e431521e7f954010b0f3"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r2/TCanny-r2.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"f38e65230fbe53e4d1af076d95eeae16c4f0c268c6f468e716663e591a16e267"
+					]
+				}
+			}
+		},
+		{
+			"version": "r1",
+			"published": "2015-05-21T15:44:07Z",
+			"win32": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r1/TCanny-r1.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win32/TCanny.dll",
+						"1e0069e0736a49e1fd0b5fd6350aa798994b3daa7ca18205193783c012a29966"
+					]
+				}
+			},
+			"win64": {
+				"api": 3,
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-TCanny/releases/download/r1/TCanny-r1.7z",
+				"files": {
+					"TCanny.dll": [
+						"Win64/TCanny.dll",
+						"df7a3c1a39f56e9078d79189b3b559ccc59a5fc37684b84f12d95aeb19fe740c"
+					]
+				}
+			}
+		}
+	]
+}

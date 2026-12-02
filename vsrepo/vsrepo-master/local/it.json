@@ -1,0 +1,73 @@
+{
+	"name": "IT",
+	"type": "VSPlugin",
+	"description": "Port of the inverse telecine filter for Avisynth",
+	"website": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT",
+	"doom9": "https://forum.doom9.org/showthread.php?t=171246",
+	"category": "Inverse Telecine",
+	"identifier": "in.7086.it",
+	"namespace": "it",
+	"github": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT",
+	"ignore": [
+		"v0.1",
+		"v0.2",
+		"v0.3",
+		"v0.4",
+		"v1.0"
+	],
+	"releases": [
+		{
+			"version": "v1.2",
+			"published": "2014-10-15T08:08:55Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT/releases/download/v1.2/it_release_v1.2.zip",
+				"files": {
+					"vs_it.dll": [
+						"msvc/x86/Release SSE/vs_it.dll",
+						"0bab5291eee2043598ab1957d85fdbf6e1d28b61481dc91c1958133fc07d5fdb"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT/releases/download/v1.2/it_release_v1.2.zip",
+				"files": {
+					"vs_it.dll": [
+						"msvc/x64/Release SSE/vs_it.dll",
+						"35a004bafcb3047db562219a22b5f10be926ccca250c9f035a82e2025ab36599"
+					]
+				}
+			},
+			"linux-glibc-x86_64": {
+				"url": "https://github.com/Stefan-Olt/vs-plugin-build/releases/download/vsplugin/in.7086.it/v1.2/linux-glibc-x86_64/2024-09-30T20.53.49%2B00.00Z/IT-v1.2-linux-glibc-x86_64.zip",
+				"files": {
+					"libit.so": [
+						"libit.so",
+						"e939e283c7530479abc801105be436817778d2c1ae05cf1af94334d3340f77f9"
+					]
+				}
+			}
+		},
+		{
+			"version": "v1.1",
+			"published": "2014-10-08T12:15:53Z",
+			"win32": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT/releases/download/v1.1/it_release_v1.1.zip",
+				"files": {
+					"vs_it.dll": [
+						"msvc/x86/Release SSE/vs_it.dll",
+						"64ab36d78d11957ccb66e01ad6a1cac9f21ec23454aea29a9dc61c72935c020a"
+					]
+				}
+			},
+			"win64": {
+				"url": "https://github.com/HomeOfVapourSynthEvolution/VapourSynth-IT/releases/download/v1.1/it_release_v1.1.zip",
+				"files": {
+					"vs_it.dll": [
+						"msvc/x64/Release SSE/vs_it.dll",
+						"56f4b7d68412b84a4a0a94f3f426454438e665459d6e1d52ca2a6e9361211de2"
+					]
+				}
+			}
+		}
+	]
+}

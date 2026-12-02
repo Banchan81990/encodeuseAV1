@@ -1,0 +1,309 @@
+{
+	"name": "vs-scale",
+	"type": "PyWheel",
+	"category": "Resizing and Format Conversion",
+	"description": "Wrappers for scaling and descaling functions.",
+	"github": "https://github.com/Jaded-Encoding-Thaumaturgy/vs-scale",
+	"pypiname": "vsscale",
+	"identifier": "vsscale",
+	"modulename": "vsscale",
+	"wheelname": "vsscale",
+	"dependencies": [
+		"vsutil",
+		"vsmask",
+		"vskernels",
+		"vsexprtools",
+		"vsrgtools",
+		"vsaa"
+	],
+	"releases": [
+		{
+			"version": "2.3.3",
+			"published": "2025-11-05T12:45:27.679058Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/80/28/7c9968c09eef9b5772452f1e0a3eb4b9096fb9e5b5e10f7b833cf1de9763/vsscale-2.3.3-py3-none-any.whl",
+				"hash": "49c20d82d70e944f25bccc41fe8ab39af129d7d569d2ca1f5f555294b0cb5e9d"
+			}
+		},
+		{
+			"version": "2.3.2",
+			"published": "2025-02-13T14:30:01.315205Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/04/ef/90cfd3044123a91379612060fa5d850abbae61a5d50bd8a0a17ae8b5917d/vsscale-2.3.2-py3-none-any.whl",
+				"hash": "6a3e0320bedbf1488d7bb09f21ce2deb25e71ac002e6f909095c3a6773c35a91"
+			}
+		},
+		{
+			"version": "2.3.1",
+			"published": "2025-02-10T02:04:05.469504Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/2a/95/04f9aeb5ce16017c7be0404c31024815e2cda8cb5b9b20d807248b934e05/vsscale-2.3.1-py3-none-any.whl",
+				"hash": "5fa653f817a5347c53d241aaaeae7f8661a85bdd72caea84b3b118f4aa445225"
+			}
+		},
+		{
+			"version": "2.3.0",
+			"published": "2025-02-09T23:40:34.859417Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/0e/9a/264d15d42471435e01817d83ecc7f44a66301330acf047fb1a07801a3b68/vsscale-2.3.0-py3-none-any.whl",
+				"hash": "500417eef708acc5686f7c38ad894a17e0d320190461014b5f78777979b61b9b"
+			}
+		},
+		{
+			"version": "2.2.1",
+			"published": "2024-12-06T07:09:13.851676Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/49/16/f79e83868faf0fc0e78ea50c7fd5003916bde47d57376f97b611e80748a0/vsscale-2.2.1-py3-none-any.whl",
+				"hash": "813782bd384ec652f3a8dfd96d0d71df5d88769c4d254268336382633b0bb264"
+			}
+		},
+		{
+			"version": "2.2.0",
+			"published": "2024-10-10T18:07:46.599163Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/17/b7/762dd6cf5ba5e734099e7bba9f2993c4223a0ffe0d2a4f958a41349130c9/vsscale-2.2.0-py3-none-any.whl",
+				"hash": "17713cfb8345b1b1493dee285597075eecdb78a1fe1f1a2a0e057526d3b7c236"
+			}
+		},
+		{
+			"version": "2.1.0",
+			"published": "2024-06-17T13:46:43.761731Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/6a/55/c43b390a74775d97aa343979f14fb36f5847d1ec45bee8b196ccce99ada5/vsscale-2.1.0-py3-none-any.whl",
+				"hash": "c5799925b261c8c7a6da015e8b2bd25fa71b0a929d1fc330e4b336d12415c2fc"
+			}
+		},
+		{
+			"version": "2.0.1",
+			"published": "2023-10-30T15:46:40.482300Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/5f/3a/58dc89e7a0af3abb522d21a84e6487d75a960de7ff0fe44b5fc53a930415/vsscale-2.0.1-py3-none-any.whl",
+				"hash": "c26d7e9ccd0cb492beecf6a2097067ba307b89ffc42900f316d94c3a1a802931"
+			}
+		},
+		{
+			"version": "2.0.0",
+			"published": "2023-10-29T18:36:16.656878Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/4a/72/39b66de35082c9d59326b0448715195ecefeb2e47819923a117c12cf4fc2/vsscale-2.0.0-py3-none-any.whl",
+				"hash": "6301ae9692bf5636525a0b89b5d2f19f1fcb30812e1e1c4ca81e8136a9318179"
+			}
+		},
+		{
+			"version": "1.9.1",
+			"published": "2023-06-20T14:59:23.264686Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/a4/73/5e51a4aa607d059e7540118fcde261988c38072b80ed75e55bc56013b73e/vsscale-1.9.1-py3-none-any.whl",
+				"hash": "e5203f8929ec9ccc3fca216b17c00834c0113726f75d524473e326797fdb931b"
+			}
+		},
+		{
+			"version": "1.9.0",
+			"published": "2023-06-05T14:03:05.221562Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c2/62/3890471eda8c5a76d86142fbb8b6764144e107a860acdf824a9d121b45ac/vsscale-1.9.0-py3-none-any.whl",
+				"hash": "0595e2f071f0a689efdee810f28f7f5fc978619349d3c05165a183166e95118d"
+			}
+		},
+		{
+			"version": "1.8.0",
+			"published": "2023-05-04T21:59:01.229517Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/36/3a/902e232c34fc6023127a0337b353c28ccbbcb18a877089e6be6471adbe4a/vsscale-1.8.0-py3-none-any.whl",
+				"hash": "91f33118d8fa3eadb7a2ec80c6fe52272ef193471a3d61bb124cbbcda02974af"
+			}
+		},
+		{
+			"version": "1.7.3",
+			"published": "2023-03-26T17:39:59.617410Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/42/91/5c88012cabba3c426638fccfddcb215da28278ef38b1c4cbefc9e44578b3/vsscale-1.7.3-py3-none-any.whl",
+				"hash": "142cef825ee98291bf7671ac5b9251d87997b3d925b38d1b8c598cac2668bae3"
+			}
+		},
+		{
+			"version": "1.7.2",
+			"published": "2023-03-18T13:07:45.063136Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d0/17/2b270d2ec11352e8ccd0bb916162def14b4e86cfecc738651c6486f17466/vsscale-1.7.2-py3-none-any.whl",
+				"hash": "7cf9f0f02bb749f2b0a69d160ebe59c48f6ab07a748dfa786900bd1f406327bc"
+			}
+		},
+		{
+			"version": "1.7.1",
+			"published": "2023-02-26T22:30:16.444847Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/d3/a4/6f393a8de5d86e998315c31b5d5478f2c130dcf245ea159d6535ccd67ceb/vsscale-1.7.1-py3-none-any.whl",
+				"hash": "4a66d87bb881465b657d5eb244c3cd2eee6a37a771ab43deabfd5fd97ad52765"
+			}
+		},
+		{
+			"version": "1.7.0",
+			"published": "2023-02-10T11:31:12.641444Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/26/9e/12b04407822ea8871405ae8552c1cbe899a6ad8e4f897890f1e55e8e6ae4/vsscale-1.7.0-py3-none-any.whl",
+				"hash": "d4b5378174744b633254f800d8201d2c2551d83a4c6c8817dc15eb23c11b4a70"
+			}
+		},
+		{
+			"version": "1.6.1",
+			"published": "2023-01-30T19:02:24.274828Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/66/f8/6e21c069e3b4c34d6c3812b62fd9f9eb1b3a8d94eb9a1570fac0b05aee54/vsscale-1.6.1-py3-none-any.whl",
+				"hash": "884280f1ac0fbec7d54be9c202eda288933ac2378b657d6342215c9f772c8278"
+			}
+		},
+		{
+			"version": "1.6.0",
+			"published": "2023-01-30T09:28:33.832013Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f2/3e/4eb184ebbbc93e5ca59cf4203aa4f132fd82e4c3cbf96da05e1100b7f73b/vsscale-1.6.0-py3-none-any.whl",
+				"hash": "f674794cd917689fa7551c43e02806cfad228f91d7cc4f2abd874dcf7cc9076d"
+			}
+		},
+		{
+			"version": "1.5.0",
+			"published": "2023-01-03T21:01:46.403540Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/3c/8a/f6729fce298129b89eea2a84683915bf0c33bbaf75e368a9a85ea50e7cdf/vsscale-1.5.0-py3-none-any.whl",
+				"hash": "9a4754e69d8a63b4e6fe3166404003027d5e0d437ad6f075d6406a1249f181e5"
+			}
+		},
+		{
+			"version": "1.4.1",
+			"published": "2022-12-22T17:40:14.104621Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/af/8f/0429ac96a8a7e5252f74719b5a52bc072d285f65989ae8feaa524628953c/vsscale-1.4.1-py3-none-any.whl",
+				"hash": "b162dcd5c948a073c2ae8f8b4921819c92538c40dd4c4e42758cf026e5d8d401"
+			}
+		},
+		{
+			"version": "1.4.0",
+			"published": "2022-12-22T16:17:41.679549Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/19/4f/0b9859a9908ed55adcc5c7c43498c1403bae3acd707000e7c01d0d5fb691/vsscale-1.4.0-py3-none-any.whl",
+				"hash": "87211b63bd7515b80cb19393f73ee8799dfd26f8e0332fbb7a10c3df8d2615d6"
+			}
+		},
+		{
+			"version": "1.3.4",
+			"published": "2022-12-01T14:35:53.685283Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/aa/9c/6945a9ded47449557bb11ad91ed091194a5ede0abef1ffae6d64cd648ffd/vsscale-1.3.4-py3-none-any.whl",
+				"hash": "bda5d9510f10373539928ac8816c0c358ac856565e9a3fba277f22048cf75d43"
+			}
+		},
+		{
+			"version": "1.3.3",
+			"published": "2022-11-21T18:03:08.004794Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c1/dc/62ce2eee133c745e6114e0328029b6ee07f86cace8bb6df3a38d2f15e5b8/vsscale-1.3.3-py3-none-any.whl",
+				"hash": "30cf6f7ece4568ef1e5d2a511c5b90d61d1a8c551443a6484a90e1685ff0380f"
+			}
+		},
+		{
+			"version": "1.3.2",
+			"published": "2022-11-21T00:27:24.939472Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/9c/c0/bd3489e7896f972faba29d06ade15e014d378eaa5ffae12db9bd7392ef68/vsscale-1.3.2-py3-none-any.whl",
+				"hash": "ba1e2b0f035c7c5fd2ca323b177dea668b85b45bebbe1c8560579a20f85bd693"
+			}
+		},
+		{
+			"version": "1.3.1",
+			"published": "2022-11-12T10:45:42.785344Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/bf/d8/0cecd138d678d4065322130d491606d10b9b9aa22579d73e39f2927b65f2/vsscale-1.3.1-py3-none-any.whl",
+				"hash": "ab329f51b3037a5663c98142a76bad828fd64e7d7f5eb2df3184ab27cc9aa215"
+			}
+		},
+		{
+			"version": "1.3.0",
+			"published": "2022-10-27T22:09:24.846867Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/50/21/baa3dd4fab2dd932151671f86ce79881627dce9662c6a2f1c9769d5aa685/vsscale-1.3.0-py3-none-any.whl",
+				"hash": "85a56d666f952d9292e09deee1b63144d28ff22ecff82cf64280936738069efd"
+			}
+		},
+		{
+			"version": "1.2.3",
+			"published": "2022-10-27T13:54:01.340074Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f0/d5/600bec1137197cfcf40dbc454495f3ad4337c2acfa952f7cc14f20cc3e23/vsscale-1.2.3-py3-none-any.whl",
+				"hash": "e8bedc97e9095e7f4cf1db2d3e2ec31a0eb4255e7caa85a5481b102667f33d67"
+			}
+		},
+		{
+			"version": "1.2.2",
+			"published": "2022-10-24T09:01:17.726243Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/9d/d8/14dedac52a53ad2d2a7626aefc39d44b133ba4e239fecea0294b6b532e10/vsscale-1.2.2-py3-none-any.whl",
+				"hash": "ba4e133115b9e29717292275d0595dc2defc87041fb3659e5f694516f4c1eab9"
+			}
+		},
+		{
+			"version": "1.2.1",
+			"published": "2022-10-20T09:16:30.021506Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/3e/e2/b50abe15cef9643d664a3ac4f1c2eb972c8e2fd415507d5d5fdf00bf07ba/vsscale-1.2.1-py3-none-any.whl",
+				"hash": "a03edffa2cdea42e8fad0fce02926e13500dff8b2c17aa11e6711e9bf41c0873"
+			}
+		},
+		{
+			"version": "1.2.0",
+			"published": "2022-10-17T10:44:35.894976Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/57/36/d30601ce5df1e6acfb56cd8af22964db89ea2b4f1ed4259fa8448c500106/vsscale-1.2.0-py3-none-any.whl",
+				"hash": "9d877c11ea331340a3b3933800fa1a6c10b3cba4c727b21addf2f60124d3a917"
+			}
+		},
+		{
+			"version": "1.1.1",
+			"published": "2022-10-14T21:17:36.573912Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/4f/d6/7ce91bb0eb4111263d044ce6bf49549dc9147f18498e269e1bdac87f290a/vsscale-1.1.1-py3-none-any.whl",
+				"hash": "63f12564e58d7dd301b0d6250217fa70a0d981fd01d3fc63c4a8aaf78c9b56b9"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2022-10-06T11:45:07.364780Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/af/a1/0d70761fa5299d0e83d3190a8b2075088223eac36bcf35ff67a8b2f0236b/vsscale-1.1.0-py3-none-any.whl",
+				"hash": "3ea0cf160b0062c97088ae76e8d25aabe97afa61b6b2fd7371cec9723b70c0d2"
+			}
+		},
+		{
+			"version": "1.0.1",
+			"published": "2022-09-08T16:36:36.613034Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/a6/51/12aeb261b21a25f6e944fc1f211e812fff9be04c7fe38e1cab0ee5174a80/vsscale-1.0.1-py3-none-any.whl",
+				"hash": "6adf5047ae36e4c25185f42a3a39acca16e73f3cc916788f8e32ea276c98454e"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2022-08-08T18:37:26.284884Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/7a/41/a76f7b1e5b3060fed1e6d363af559855d4d9602017906bcaa40e661f3c54/vsscale-1.0.0-py3-none-any.whl",
+				"hash": "30b1e5a7e91374237ff8c28734ba2e37c52351780f1aa76e9d0011ffc40e322a"
+			}
+		},
+		{
+			"version": "0.1.0",
+			"published": "2022-07-29T23:33:12.912802Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f2/46/3b2ce6f7e30d9eeabf0ce28e072e6a2c582fddcaf3713aa89cdb6f698da9/vsscale-0.1.0-py3-none-any.whl",
+				"hash": "a99be053161c841d705b694013918d76881b4303efda5d17de80e442a8d8d613"
+			}
+		},
+		{
+			"version": "0.0.0",
+			"published": "2022-07-29T23:33:09.453290Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/1b/9b/a88565a407d3bce5779d414114eb30f932750b97bb5e9261611780909617/vsscale-0.0.0-py3-none-any.whl",
+				"hash": "ffef65a82d269b4aa3f65b54fdfd0f233776f7dedd7168d5d9e69ac8d14c4d9b"
+			}
+		}
+	]
+}

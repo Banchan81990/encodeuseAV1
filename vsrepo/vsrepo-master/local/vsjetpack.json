@@ -1,0 +1,301 @@
+{
+	"name": "vs-jetpack",
+	"type": "PyWheel",
+	"category": "Other",
+	"description": "vs-jetpack provides a collection of Python modules for filtering video using VapourSynth. These include modules for scaling, masking, denoising, debanding, dehaloing, deinterlacing, and antialiasing, as well as general utility functions.",
+	"github": "https://github.com/Jaded-Encoding-Thaumaturgy/vs-jetpack",
+	"pypiname": "vsjetpack",
+	"identifier": "vsjetpack",
+	"modulename": "vsjetpack",
+	"wheelname": "vsjetpack",
+	"releases": [
+		{
+			"version": "1.4.1",
+			"published": "2026-04-19T03:36:25.445781Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/73/17/e1a319240a409c618b61f61673e2fce5d3543b6fd44ac9dbc974e01a2d12/vsjetpack-1.4.1-py3-none-any.whl",
+				"hash": "1a12f0835c88b0d7738e196df3a09a9e132e4875b5d964bef383af60f60d7446"
+			}
+		},
+		{
+			"version": "1.4.0",
+			"published": "2026-04-18T16:46:39.546756Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/88/87/68a0af7a1e33a21cd2bd7969f5965ecbe311281c77051cde2b2328b45530/vsjetpack-1.4.0-py3-none-any.whl",
+				"hash": "e9cafcdb422c7e9bc24b816323a43daaaa68dc6918295d208745d7a5679a9647"
+			}
+		},
+		{
+			"version": "1.3.1",
+			"published": "2026-03-15T22:55:30.220212Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/03/21/fbeec924c2021568725ae8b3683280cbcdb7391dfd084adf61ac8b567f50/vsjetpack-1.3.1-py3-none-any.whl",
+				"hash": "e059f5ba2e1a732f0752f424b0d0f944b0502e9b89aa878e7bac67c1e0f86440"
+			}
+		},
+		{
+			"version": "1.3.0",
+			"published": "2026-03-10T15:42:20.868557Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/11/a9/79ef6eb9a927a341ab68309d3f8458da57e8d42f2105ff84c98167f1cb9c/vsjetpack-1.3.0-py3-none-any.whl",
+				"hash": "0761a4013a5df06447bc464b7f75b2f0cfcc6c1e8ba94a882b8cb7551a047a23"
+			}
+		},
+		{
+			"version": "1.2.1",
+			"published": "2026-03-02T02:42:33.469122Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/87/54/72eda2144397708d6566b8ae4b462a1f820ddcf6776de400108739619f75/vsjetpack-1.2.1-py3-none-any.whl",
+				"hash": "fc1c9c78019ddfdfc641694dadda6b616a0b39c6a923ddc6f88ff2b4670948b6"
+			}
+		},
+		{
+			"version": "1.2.0",
+			"published": "2026-03-01T19:45:40.567170Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ec/8e/551e58a448e3a1eaa0e5c9cde62e509778ce599deb1fa6cfae8d805f51e0/vsjetpack-1.2.0-py3-none-any.whl",
+				"hash": "f10816d535f13f0bbc6311e5b3946d03db55dfea0dd4cb09abb0a3027c1fabd3"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2026-01-27T19:47:02.100316Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/39/1c/8dac7e6b551f5cbe36bdad25e658c393c46988db2af43bb3be0be6bd2c49/vsjetpack-1.1.0-py3-none-any.whl",
+				"hash": "8d3885de680990141e8e9942629ef60a3170eb2b424779edd47a12635e788989"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2025-11-26T20:15:39.211251Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/a8/fb/9ca63556b0751a8b0b468ea1c35eda7c81807526830f089e09707d13cb5d/vsjetpack-1.0.0-py3-none-any.whl",
+				"hash": "4782851b0e8fadf9209410474a9e4e30483317890f26be8050cc737146713f19"
+			}
+		},
+		{
+			"version": "1.0.0rc1",
+			"published": "2025-11-21T23:12:42.165452Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/85/5d/3d75b81fe13de60e54daac754edf5aff903118df54d5c516d50f62760bac/vsjetpack-1.0.0rc1-py3-none-any.whl",
+				"hash": "4d0ca39b84ddd613d60e70f4b0cd0bae7c0fc7b8cbbf7cf4ebdc407d58bb4bf3"
+			}
+		},
+		{
+			"version": "0.8.5",
+			"published": "2025-10-26T18:41:07.539718Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/dc/f0/24db5cde84ff519075bb4ff07f81a500efeac64749a845b1ab4e6459a7dc/vsjetpack-0.8.5-py3-none-any.whl",
+				"hash": "1e1f533e69c2f579cfcd2826decb275f4335bad31b43d31ceefbe2d37385f843"
+			}
+		},
+		{
+			"version": "0.8.4",
+			"published": "2025-10-26T15:27:06.032000Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f5/d2/699ba0bff0cc48b489b8cfbdb6e8e63f25c8a38ce54c659346fdee738e52/vsjetpack-0.8.4-py3-none-any.whl",
+				"hash": "8cc549a5cb68b31e3238c860117dd7f95df08b3aae15afc938b61211e3653080"
+			}
+		},
+		{
+			"version": "0.8.3",
+			"published": "2025-10-23T14:57:48.840040Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/e5/ea/eb904fb3a59831b6f149e30de35de31bbb9348d125a0685336ed4542edca/vsjetpack-0.8.3-py3-none-any.whl",
+				"hash": "134634588a61ed6e1bf8b4072402d2930b2059a562518e563eaf244917078868"
+			}
+		},
+		{
+			"version": "0.8.2",
+			"published": "2025-10-10T20:47:55.348408Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/66/32/82a33ec45945246a837e7c6d98d7b0ff8f4d2150121785a434effcf1d6a9/vsjetpack-0.8.2-py3-none-any.whl",
+				"hash": "31c884396e80cd00e8633393193d56cc373e5c1c8445e685cc459b24985da718"
+			}
+		},
+		{
+			"version": "0.8.1",
+			"published": "2025-10-08T21:47:46.091815Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/75/19/f1afb6959a637ac4fb7e087f89cb181df40d18f184aac1f0bc4be22a614c/vsjetpack-0.8.1-py3-none-any.whl",
+				"hash": "f97f97e19fa59e7b27059a6652167c870549c6540061148a2a5eecb478fccf12"
+			}
+		},
+		{
+			"version": "0.8.0",
+			"published": "2025-10-08T15:52:47.138175Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c3/31/bc8c572d76f698dffbd4c00ad1f77070eabd84ad5e3c2f095b1effc11c88/vsjetpack-0.8.0-py3-none-any.whl",
+				"hash": "b9c894f95fdfb5b15bcd134e7d0a06721519b3c6fbd64ae884d75e294ef13458"
+			}
+		},
+		{
+			"version": "0.7.2",
+			"published": "2025-09-08T20:25:45.638558Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fb/b7/b39aedd6a5d451c73a9a7c9a71259e4e387fb308b82c1901d05aab3ad4da/vsjetpack-0.7.2-py3-none-any.whl",
+				"hash": "f2fd2e2fa11609eeaef131e961abcdfff7e0c624100d9398be1383f840e6ebb1"
+			}
+		},
+		{
+			"version": "0.7.1",
+			"published": "2025-09-05T22:22:05.591303Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/fe/25/b62d23b106c1ecc9b0c741c5aa2312935880f0f2bd5e59f2260944ebab9e/vsjetpack-0.7.1-py3-none-any.whl",
+				"hash": "4d7341d8ec81ba2820fcf7035f8226272a7fe14bef353d535bb0fc7e42e7dc44"
+			}
+		},
+		{
+			"version": "0.7.0",
+			"published": "2025-09-05T14:56:04.630029Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c1/df/f42336ef6360b3920ddb823db0700bc98011f04e20195abd5691cafc2dfd/vsjetpack-0.7.0-py3-none-any.whl",
+				"hash": "b68c709ad40a81ec3ccce27e814c2494166fda421d58f53a33f10b9a1e9ad90a"
+			}
+		},
+		{
+			"version": "0.6.2",
+			"published": "2025-08-17T19:25:25.990834Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/0e/49/3d1f91ed546201f646af2d2ecfb8f79b216b76e349645a45da6fb3a9f501/vsjetpack-0.6.2-py3-none-any.whl",
+				"hash": "288b3574d61ff600d8bffb0c598b37212d69a0a0bfaa39b64880467884a9ebc1"
+			}
+		},
+		{
+			"version": "0.6.1",
+			"published": "2025-08-10T15:16:29.244670Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/01/5c/f3bdf2297e1cf978ae2cfabe1afd12d500d12638f66ede9c656034559d3e/vsjetpack-0.6.1-py3-none-any.whl",
+				"hash": "cecb0f91a9b95f43013e083b98563f473ef0ddba914b23d69dedd863a7af09b2"
+			}
+		},
+		{
+			"version": "0.6.0",
+			"published": "2025-08-07T21:04:42.082784Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/31/b5/30b054ff91fe90b495a83d39e766e279aeaa67026c0664aa4bdd65228bc9/vsjetpack-0.6.0-py3-none-any.whl",
+				"hash": "bf286027c696f65653f0d1ae5fe58f771aa2c4c135a5e267425be57bc570134a"
+			}
+		},
+		{
+			"version": "0.5.3",
+			"published": "2025-07-24T23:26:20.123592Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/08/67/0ef18ca5c69b486a22fe6d9b0e1237981da446ed424bb21915ca4eeac30a/vsjetpack-0.5.3-py3-none-any.whl",
+				"hash": "ea24c62d9fca1dc46d5cc82328326a843c525b3a02ed3a0e05b675c755d387b9"
+			}
+		},
+		{
+			"version": "0.5.2",
+			"published": "2025-07-12T01:30:04.716295Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/77/58/d1480df3af65ae79ea9fba5696a0c8e6a9c449289a155bbdd50fe29ea873/vsjetpack-0.5.2-py3-none-any.whl",
+				"hash": "1268369d85919030ac405f8c326fc161a31f22d41b70fdf4cbd39abfe6136f64"
+			}
+		},
+		{
+			"version": "0.5.1",
+			"published": "2025-07-08T23:54:47.625445Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/a0/1d/98c2fb6b7078ace9425e8dfe8c75a14c747e662f3940fc5e1af83513cf60/vsjetpack-0.5.1-py3-none-any.whl",
+				"hash": "a8ca7313f82bcec584c7eb0578bb6079b5213a46507180c0bde1d08ae0ad52ab"
+			}
+		},
+		{
+			"version": "0.5.0",
+			"published": "2025-07-08T00:21:57.649454Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/19/b9/a1da96a58a7092a7c23bd8f708ea0f140a59a7548bd190499e8448b67811/vsjetpack-0.5.0-py3-none-any.whl",
+				"hash": "05d1d1479060f5791930fc428c2aa712ea652df2389dc058bd0f67bf6fb8dd2f"
+			}
+		},
+		{
+			"version": "0.4.0",
+			"published": "2025-05-06T20:13:40.747236Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/77/93/e1063c6f2782e6ba64eed4d7181dc765ee4907886d0b78786853755525d5/vsjetpack-0.4.0-py3-none-any.whl",
+				"hash": "4d96ed0114998b341209a9aba0d9941f5374d9d30bd237038e412ffaf1c71a58"
+			}
+		},
+		{
+			"version": "0.3.5",
+			"published": "2025-05-03T02:25:44.613134Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/2b/6f/606c1e7461001d24fd70b39a7fd2ddd620ee25143722f5dacbf9c8097041/vsjetpack-0.3.5-py3-none-any.whl",
+				"hash": "0e0747a37a63d6327b6b3445a80ff3fa909b00a57d8891b463cbb9f186a910dd"
+			}
+		},
+		{
+			"version": "0.3.4",
+			"published": "2025-04-07T22:39:07.569428Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/52/08/13125a3b9dbc46da5a34433c89fa5c673529df736d29f8147a86094e4c79/vsjetpack-0.3.4-py3-none-any.whl",
+				"hash": "cff60f1ffe129486a5c4fb86aff5fe8fd60f98673b6d3fa3c61bbbcabbaea239"
+			}
+		},
+		{
+			"version": "0.3.3",
+			"published": "2025-04-07T16:49:38.231011Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/bb/85/d8e5c0c4b85ad80b11845321a153bbd32f067d4a25f222def1980aefe36a/vsjetpack-0.3.3-py3-none-any.whl",
+				"hash": "46c2931ca4bfe70d21fdd9705106fc80630dc573962e356fb3bd9c4a04a4f37f"
+			}
+		},
+		{
+			"version": "0.3.2",
+			"published": "2025-04-06T15:18:09.824935Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ba/f9/5547ecba1c4c1f9fbe0ea272178f8b17bef8665052e45c3803ec030b5d98/vsjetpack-0.3.2-py3-none-any.whl",
+				"hash": "d923420dc1b458d5691188deb3779731f1d93fc7078c18111a997295f07b8c57"
+			}
+		},
+		{
+			"version": "0.3.1",
+			"published": "2025-04-05T22:10:04.843525Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/aa/e7/c8f6d47d005ecb014ff19a45d21950b9eb9c0f29e94fb6f3301b7f87ac35/vsjetpack-0.3.1-py3-none-any.whl",
+				"hash": "f2f3edab4e039463153ef1d350cb9f460c87f1a49e08ea640e4dbb00643f0467"
+			}
+		},
+		{
+			"version": "0.3.0",
+			"published": "2025-04-04T20:52:01.879595Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/49/1b/9b011ad087dba45d6e2d8249d4b3fb4db00bb96d9bc2d02db8e20e40387c/vsjetpack-0.3.0-py3-none-any.whl",
+				"hash": "e91a5fb6db993ea2cf5540bd85d087ca1d89cb2d75899a89cd1f52f565a4fe7e"
+			}
+		},
+		{
+			"version": "0.2.2",
+			"published": "2025-02-19T12:19:50.218166Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/5b/08/5059bb464113071fb8319a370761ea9bdfe2e855232a16734bcd3b810581/vsjetpack-0.2.2-py3-none-any.whl",
+				"hash": "9ed10736c1ec26a0c08a9d87c67ab8cc94570d4eb7cb12ea201fbe2d2848d16e"
+			}
+		},
+		{
+			"version": "0.2.1",
+			"published": "2025-02-13T20:24:28.842018Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/04/5b/62931a007886620c10df354d07fb4275075d15489685c72bf255f6b489c9/vsjetpack-0.2.1-py3-none-any.whl",
+				"hash": "ea33da0b606861486f6e992380ab49c78565c0fe35554450c902413800e4f918"
+			}
+		},
+		{
+			"version": "0.2.0",
+			"published": "2025-02-13T19:42:51.096200Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/df/5e/87d3d17bb46e84fb605223c0aa25d1d6387d5210cc0ec1ddb4ad789c772a/vsjetpack-0.2.0-py3-none-any.whl",
+				"hash": "13dd3644d5b8c43c8c3efb1610355be73d6a9698adbb58b510754f594effede9"
+			}
+		},
+		{
+			"version": "0.1.1",
+			"published": "2025-02-12T22:36:07.019326Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/9b/66/26d80ddda56dfc35d5939107aaed2226db9325402c8812d26d8144bd58db/vsjetpack-0.1.1-py3-none-any.whl",
+				"hash": "accf1d0e6a5789f1f8d7a96abe70aac6d56d82be5ae0a918d67b311925c7edce"
+			}
+		}
+	]
+}

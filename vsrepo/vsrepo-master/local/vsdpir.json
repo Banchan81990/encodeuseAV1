@@ -1,0 +1,198 @@
+{
+	"name": "Depir",
+	"type": "PyWheel",
+	"category": "Other",
+	"description": "DPIR function for VapourSynth, based on https://github.com/cszn/DPIR.",
+	"github": "https://github.com/HolyWu/vs-dpir",
+	"pypiname": "vsdpir",
+	"identifier": "vsdpir",
+	"modulename": "vsdpir",
+	"wheelname": "vsdpir",
+	"api": 4,
+	"releases": [
+		{
+			"version": "4.3.0",
+			"published": "2025-03-10T10:44:44.410851Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/78/da/eb7382d984e7b909069895a2967ee5153bdba5d88e75ba544a989865ac06/vsdpir-4.3.0-py3-none-any.whl",
+				"hash": "5df8d1db39a195135975a9b55132116b47ba43b37964f9f6e3635b2c02654770"
+			}
+		},
+		{
+			"version": "4.2.0",
+			"published": "2024-12-01T07:22:50.348037Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/bd/c5/6080e8efd176761e9d9d30bb809a4d82f9324e4a36583440c89179e59c6b/vsdpir-4.2.0-py3-none-any.whl",
+				"hash": "a84b43ae9f38c53f846dc2f7b4601591f97f9be7e0c72ccd8b66bed47adafa58"
+			}
+		},
+		{
+			"version": "4.1.0",
+			"published": "2024-05-19T06:32:35.279045Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/c7/39/a510c4a7a4554473b6b373c9be950938b27ad165cce2fd1e57e15fb23095/vsdpir-4.1.0-py3-none-any.whl",
+				"hash": "ae29587aef4f060a84421f514a978a93ebbd4874e801752178135679f5d921a3"
+			}
+		},
+		{
+			"version": "4.0.0",
+			"published": "2024-05-12T14:29:25.835936Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/b0/e7/14b9ebddbadd92df3ddf27882a2a18df768802b222948f1515126f3d2683/vsdpir-4.0.0-py3-none-any.whl",
+				"hash": "18cf8ad867d6bf211e352ec4c8f8da483655c0d1d850f85d880dad85909067bb"
+			}
+		},
+		{
+			"version": "3.1.1",
+			"published": "2023-05-21T06:59:45.584158Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/50/6b/51086093dd0ca63704f09fda0c02ae2a41c7e3907aa1d652f1b9f452dbb7/vsdpir-3.1.1-py3-none-any.whl",
+				"hash": "c47c856345118b7145e0455438cc623f583640ab244b08ea2cfc3c5ce6b198e6"
+			}
+		},
+		{
+			"version": "3.1.0",
+			"published": "2023-05-21T06:17:04.650640Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/5c/a7/7b20dd0edc0604faf5d5d39a7fc28f761dcc038a956bc68debdf13c2a383/vsdpir-3.1.0-py3-none-any.whl",
+				"hash": "cec9b34d5cda8b856e1c9eafab53c7475130d8c70996e0cc027e035623920ba3"
+			}
+		},
+		{
+			"version": "3.0.1",
+			"published": "2023-03-12T07:15:53.863622Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/16/b2/7b430a53144a4f9be4a7294f4642c281db6f77640b326a4a6aff10177702/vsdpir-3.0.1-py3-none-any.whl",
+				"hash": "36fcab82ddaa3d0191858060d059e7f42727b7f54fcd6fc2fa427ad7dedc4002"
+			}
+		},
+		{
+			"version": "3.0.0",
+			"published": "2023-02-12T15:43:36.279255Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ce/84/13a5f351b2f4ec4a8c1f2093bf0058d8927cf48d1b6093e8e860b70e33c0/vsdpir-3.0.0-py3-none-any.whl",
+				"hash": "af0dc9d7c1e609f6d67bdd0173fbdadbbf2748a247bdd36fbfdde5e3316b094b"
+			}
+		},
+		{
+			"version": "2.3.0",
+			"published": "2022-06-25T16:25:32.675756Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/ed/1b/71b4ea7fdb35b2b2914742d465c5f44910ed421903a6d5ace7633a096e06/vsdpir-2.3.0-py3-none-any.whl",
+				"hash": "8a9ad1db543fe7cd57cb1ba9926d339f3cc7e54ed87ca8e76b2b72e1332df245"
+			}
+		},
+		{
+			"version": "2.2.0",
+			"published": "2022-06-19T05:27:08.986919Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/b5/37/66736377c8a697ebedbe27ff507c683322ba44a264f7521aad7773f8125c/vsdpir-2.2.0-py3-none-any.whl",
+				"hash": "e10c4cab6f0d8c64f87627423f99922c5bbeabb9d5330110c53333d758b9067e"
+			}
+		},
+		{
+			"version": "2.1.0",
+			"published": "2022-03-25T16:35:59.433264Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/27/30/d771622ef930496e1ae38a77f54c094851f10225f7ff8b7eef95b5ef4f51/vsdpir-2.1.0-py3-none-any.whl",
+				"hash": "5518e161c3960becd71e67429e5fb4d81df77aa8b0e59671c1c5951f25c23a51"
+			}
+		},
+		{
+			"version": "2.0.0",
+			"published": "2022-03-19T15:51:10.381999Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/f2/f7/9ed036417037395471a26d5847f08e2f5e4688bb2288f7cd8fc7862cfd9b/vsdpir-2.0.0-py3-none-any.whl",
+				"hash": "f53eee5d10e5f942b15f1efc7a7e95ceb21f060d326c222252d9ce0e5f667f27"
+			}
+		},
+		{
+			"version": "1.7.1",
+			"published": "2021-11-08T16:58:43.080396Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/7e/86/cb5ac5bcf59b470e7c1f1b70bdc7a51339a31fbd52c7375d612ba359d516/vsdpir-1.7.1-py3-none-any.whl",
+				"hash": "df593bf2c2769593e2b7b2c9fca17f36f97046627d65a293d8c762f000482f5a"
+			}
+		},
+		{
+			"version": "1.7.0",
+			"published": "2021-11-08T12:41:54.021166Z",
+			"wheel": {
+				"url": "https://files.pythonhosted.org/packages/78/1f/b96dfa781844f62b4c6bd467beccd2cbe4b543fb63f632fecf753133d108/vsdpir-1.7.0-py3-none-any.whl",
+				"hash": "3f51cd6948123af26ae8e9dc7747ea012385f415d8ab4c34f8c6cc2cbbaa4695"
+			}
+		},
+		{
+			"version": "1.6.0",
+			"published": "2021-09-26T10:02:46.301792Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/a7/8d/bcdaaf4e77a1fe72ba571c67e2be6c9b7430fddcac424d9f2a9484053638/vsdpir-1.6.0-py3-none-any.whl",
+				"hash": "240cce818a8ca3d2cf6edc75fa11aef2ab5cc4d2627b1034ee1a685d021c434d"
+			}
+		},
+		{
+			"version": "1.5.0",
+			"published": "2021-09-25T04:43:29.273574Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/4a/0c/88bab343abc657c2360aad79bffacf6bb467f3556e49d0691af4cbdd22b9/vsdpir-1.5.0-py3-none-any.whl",
+				"hash": "be5cce9a1c7ae695e8c950db3c8b1c7bc2df3e68306f6074f6a7f3887f12fccc"
+			}
+		},
+		{
+			"version": "1.4.1",
+			"published": "2021-09-11T10:26:21.512030Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/c6/f9/2b4be86b62dcb947bca6f64020113c9f9610a9be9e1d5d3cd4559006e7ab/vsdpir-1.4.1-py3-none-any.whl",
+				"hash": "e8abd010392ffe334d50c06ddb776794150e9be862bd9e63d64c397047df3750"
+			}
+		},
+		{
+			"version": "1.4.0",
+			"published": "2021-09-11T09:30:48.513195Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/43/7f/a03dc27879627797cc6a2cad98e234ce121d205a5ae663e1f137fdefc634/vsdpir-1.4.0-py3-none-any.whl",
+				"hash": "367a7f3018088b9949de601cf3cc0a282c33e53184a67e88230090833f66ce30"
+			}
+		},
+		{
+			"version": "1.3.0",
+			"published": "2021-09-08T12:14:37.987836Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/54/22/16d4089711d43253aff8902c6c7a93e0bcfa2153f92738ad48e62e849aa0/vsdpir-1.3.0-py3-none-any.whl",
+				"hash": "47027156c3c23bdbba6ac96c6548ad3e48001e00f5fda111b999a27308e17780"
+			}
+		},
+		{
+			"version": "1.2.0",
+			"published": "2021-09-02T01:25:38.713020Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/b3/ff/51ec36adfe6461608343e3b390836fa3f518df6b87738f198730d0ed9c47/vsdpir-1.2.0-py3-none-any.whl",
+				"hash": "889ba5abae2e4b41c5ea6911a32b923edf4dd44a13ba608ebe70b9a47c1a8dc1"
+			}
+		},
+		{
+			"version": "1.1.0",
+			"published": "2021-07-26T10:33:25.866673Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/4c/92/93cf0d2225fdf6d60b5a85888d1cfec3fbaa5aa49a156ee3c0367441f5f5/vsdpir-1.1.0-py3-none-any.whl",
+				"hash": "9b5faa5eb34529a7e6cf5922971226ae12db3d120e923a15c0de78420845a4c5"
+			}
+		},
+		{
+			"version": "1.0.0",
+			"published": "2021-07-25T08:22:02.926597Z",
+			"wheel": {
+				"api": 3,
+				"url": "https://files.pythonhosted.org/packages/76/c9/05330ab947676b5a8d14dcf70a33e5a6c7a09ceaaba446d84eb6967dec7b/vsdpir-1.0.0-py3-none-any.whl",
+				"hash": "febbe7ae455bfde7aedac5d725b25e820b3a0547720250366e5f5f737220a396"
+			}
+		}
+	]
+}
